@@ -1,0 +1,3612 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T04:44:44.747902+00:00",
+ "window_hours": 24,
+ "top_count": 5,
+ "translator": "Argos Translate",
+ "embedder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "warnings": [],
+ "topics": [
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "europa",
+   "label": "Europa"
+  },
+  {
+   "id": "weltpolitik",
+   "label": "Weltpolitik"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft & Finanzen"
+  },
+  {
+   "id": "wissenschaft",
+   "label": "Wissenschaft"
+  },
+  {
+   "id": "technologie",
+   "label": "Technologie & KI"
+  },
+  {
+   "id": "klima",
+   "label": "Klima & Umwelt"
+  },
+  {
+   "id": "gesundheit",
+   "label": "Gesundheit"
+  },
+  {
+   "id": "kultur",
+   "label": "Kultur"
+  },
+  {
+   "id": "sport",
+   "label": "Sport"
+  }
+ ],
+ "stories": [
+  {
+   "rank": 1,
+   "topic": "weltpolitik",
+   "title": "Netanjahu bietet Eisenkot ersten Platz bei Rotation an",
+   "summary": [
+    "Vier Wochen nach der Wahl in Israel lenkt Benjamin Netanjahu ein: In einer Einheitsregierung soll Rivale Eisenkot zuerst regieren.",
+    "Die Opposition wirft ihm Täuschungsmanöver vor."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 4,
+   "region_count": 4,
+   "published": "2026-11-28T19:59:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-netanjahu-eisenkot-wechselnde-regierung-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2047699/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot"
+    }
+   ],
+   "details": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+     "title": "Netanjahu bietet Rotation israelischen Premiership mit Gadi Eisenkot",
+     "text": [
+      "Der hoffnungsvolle Eisenkot und der Geschäftsführer Netanjahu stimmen zu, sich am Sonntag zu Koalitionsgesprächen zu treffen."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
+     "title": "Netanjahu und Eisenkot vereinbaren Koalitionsgespräche am Sonntag",
+     "text": [
+      "Das vorgeschlagene Abkommen zur Teilung der Macht kommt, während Israel nach den unschlüssigen Wahlen im Oktober darum kämpft, eine neue Regierung zu bilden, wobei sich die Koalitionsverhandlungen einem entscheidenden Termin nähern."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2047699/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot",
+     "title": "Bei Gefahr, Macht zu verlieren, macht Netanjahu Long-Shot-Einheit Appell an Rivalen Eisenkot",
+     "text": [
+      "Der israelische Premierminister Benjamin Netanjahu sagte am Samstag, er wäre bereit, seine Rolle in einer Einheitsregierung aufzugeben, die zuerst von Gadi Eisenkot geführt wird, das jüngste Zeichen, dass der ehemalige Militärchef kurz davor steht, eine von der Opposition unterstützte Koalition zu bilden, die Netanjahu verdrängen will.",
+      "Netanyahus Ankündigung unterstreicht den Druck, unter dem Israels dienstältester Führer steht, da Eisenkot Unterstützung von potenziellen Partnern gewinnt, die ihm eine Regierungsmehrheit geben oder ihm erlauben könnten, eine Koalitionsregierung zu bilden.",
+      "Netanjahu bot an, in einer Rotationsvereinbarung mit Eisenkot in einer vorgeschlagenen Einheitsregierungsvereinbarung zwischen ihren beiden Parteien an zweiter Stelle zu stehen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "topic": "europa",
+   "title": "Spanien vor historischem Machtwechsel?",
+   "summary": [
+    "Ein Weckruf für Linke auch hierzulande.",
+    "Sie zeigen, dass sich linke Zögerlichkeit an der Regierung rächen kann.",
+    "Die Konservativen gehen als Favorit in die spanischen Parlamentswahlen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 4,
+   "region_count": 3,
+   "published": "2026-11-28T22:31:17+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/spanien-parlamentswahl-sanchez-feijoo-extreme-rechte-100.html"
+    },
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Spanien-vor-der-Wahl/!6233831/"
+    },
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/11/28/spain-wraps-up-its-campaign-sanchez-appeals-for-a-progressive-majority-feijoo-for-change?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/ausland/spanien-parlamentswahl-sanchez-feijoo-extreme-rechte-100.html",
+     "title": "",
+     "text": [
+      "Erstmals seit dem Ende der Diktatur könnten sie eine Allianz mit der extremen Rechten eingehen."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "NPR",
+     "country": "USA",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+     "title": "Warum Spaniens bevorstehende Wahlen für die Welt wichtig sind",
+     "text": [
+      "Spanier gehen am Sonntag bei einer der umstrittensten - und polarisierten - Wahlen in letzter Zeit zur Wahl."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Spanien-vor-der-Wahl/!6233831/",
+     "title": "Spanien vor der Wahl: Bittere Lehrstunde für die Linke?",
+     "text": [
+      "Umfragen sehen Rechte und extrem Rechte vorn."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "url": "https://en.mercopress.com/2026/11/28/spain-wraps-up-its-campaign-sanchez-appeals-for-a-progressive-majority-feijoo-for-change?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "title": "Spanien beendet seine Kampagne: Sánchez appelliert an eine \"progressive Mehrheit\", Feijóo an \"Veränderung\"",
+     "text": [
+      "Die Hauptkandidaten der Parlamentswahlen in Spanien am Sonntag schlossen ihren Wahlkampf am Freitag mit gepackten Kundgebungen ab, bei denen der sozialistische Premierminister Pedro Sánchez für eine \"progressive Mehrheit\" plädierte und der Vorsitzende der Volkspartei, Alberto Núñez Feijóo, sogar die linken Wähler aufforderte, \"Veränderung\" zu unterstützen.",
+      "Die letzten veröffentlichten Umfragen gaben der PP und Vox eine kombinierte Mehrheit."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "topic": "weltpolitik",
+   "title": "Australiens Labor erleidet eine Erdrutschniederlage bei den Wahlen in Victoria",
+   "summary": [
+    "Die oppositionelle liberal-nationale Koalition gewinnt mindestens 49 Sitze im 88-köpfigen Unterhaus in einer Labour-Hochburg.",
+    "Victorias Landtagswahl könnte der Labour-Partei des Premierministers, die die Region seit 12 Jahren regiert, einen Schlag versetzen, zugunsten der Konservativen des Landes."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-11-29T01:53:50+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/11/28/australias-conservatives-hope-for-victory-in-trendsetting-state"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/11/28/australias-conservatives-hope-for-victory-in-trendsetting-state",
+     "title": "Australiens Konservative hoffen auf Sieg im zukunftsweisenden Staat",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "topic": "gesundheit",
+   "title": "Eine Explosion in einer Schule im Osten Afghanistans tötet 10, Wunden 110",
+   "summary": [
+    "Ein Krankenhaus in Kabul, das mindestens 35 der verletzten Studenten aufnahm, sagte, alle Patienten seien zwischen 10 und 14 Jahre alt.",
+    "Eine Explosion in der Nähe einer Schule in Afghanistans nordöstlicher Provinz Kunar tötete am Samstag sieben Studenten und verletzte bis zu 99 weitere, sagte ein Sprecher des afghanischen Innenministeriums der Taliban.",
+    "Lokale Beamte sagten, die Explosion schien in einem benachbarten Depot für den Abbau von Sprengstoffen entstanden zu sein."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-11-28T11:54:51+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2047678/afghanistan-school-blast-kills-7-students-injures-up-to-99"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2047678/afghanistan-school-blast-kills-7-students-injures-up-to-99",
+     "title": "Afghanistan Schulexplosion tötet 7 Schüler, verletzt bis zu 99",
+     "text": [
+      "Vorläufige Berichte zeigten, dass die Explosion in einem Depot entstand, in dem Sprengstoffe von Bergbauunternehmen in der Nähe der Schule gelagert wurden, sagte Sprecher Abdul Mateen Qani in einer Erklärung.",
+      "Die Provinz Kunar, die an Pakistan grenzt, beherbergt eine Reihe von Bergbaubetrieben.",
+      "Die Explosion ereignete sich im Andarsir-Gebiet des Bezirks Asadabad, sagte Qani und fügte hinzu, dass die Behörden nachforschten und weitere Details veröffentlichen würden, sobald sie ihre Untersuchung abgeschlossen hätten.",
+      "Die Explosion, die unbeabsichtigt verursacht wurde, ereignete sich in einem Haus in der Nähe der Shagai Middle School, als Sprengstoff für den Bergbau und das Sprengen von Gestein vorbereitet wurde, sagte Sami-ul-Haq Haq Bayan, Leiter der Abteilung für Information und Kultur von Kunar."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "topic": "technologie",
+   "title": "Rechtsstreit mit Apple: OpenAI reicht Gegenklage ein",
+   "summary": [
+    "Im Juli hatte Apple den ChatGPT-Entwickler wegen des Diebstahls von Geschäftsgeheimnissen vor Gericht gebracht.",
+    "Jetzt kontert das KI-Unternehmen mit dem gleichen Vorwurf."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 3,
+   "published": "2026-11-28T17:46:47+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Rechtsstreit-mit-Apple/!6234025/"
+    },
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues",
+     "title": "OpenAI und Apple beschuldigen sich gegenseitig, Geschäftsgeheimnis-Diebstahl begangen zu haben.",
+     "text": [
+      "OpenAI wirft Apple vor, Geschäftsgeheimnisse durch einen ehemaligen Mitarbeiter gestohlen zu haben, Monate nachdem Apple eine ähnliche Klage gegen den ChatGPT-Anbieter eingeleitet hat."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "title": "Die neue Gegenklage von OpenAI wirft Apple vor, „unrechtmäßig Anbieter unter Druck gesetzt zu haben",
+     "text": [
+      "Nachdem Apple OpenAI in diesem Sommer verklagt hatte, hat OpenAI mit einer eigenen Gegenklage zurückgeschossen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "topic": "weltpolitik",
+   "title": "El-Nino-Hochwasser treffen Peru und Ecuador und zwingen Rettungen und Evakuierungen",
+   "summary": [
+    "Überschwemmungen haben seit August mindestens 34 Menschen in Ecuador getötet, und Prognosen warnen, dass starker Regen anhalten wird.",
+    "Überlaufende Flüsse haben Hunderte von Menschen aus ihren Häusern vertrieben, Straßen beschädigt und die Vorbereitungen für die Kommunalwahlen in Ecuador unterbrochen, wobei Prognosen vor weiteren schweren Regenfällen warnten."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-11-28T22:52:21+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+     "title": "Überschwemmungen treffen Peru und Ecuador, während der mächtige El Niño sintflutartigen Regen bringt",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "topic": "weltpolitik",
+   "title": "New York holt 100. Thanksgiving-Parade nach",
+   "summary": [
+    "Thanksgiving-Parade - wegen Stürmen mit zwei Tagen Verspätung.",
+    "Riesige Ballons und Festwagen zogen durch die Stadt."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-11-28T21:38:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/panorama/new-york-thanksgiving-parade-100.html"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/11/28/new-york-city-macys-100th-thanksgiving-day-parade-takes-place-after-historic-weather-delay"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/panorama/new-york-thanksgiving-parade-100.html",
+     "title": "",
+     "text": [
+      "New York veranstaltete seine 100."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/11/28/new-york-city-macys-100th-thanksgiving-day-parade-takes-place-after-historic-weather-delay",
+     "title": "New York City: Macy's 100th Thanksgiving Day Parade findet nach historischer Wetterverzögerung statt",
+     "text": [
+      "Starker Regen und starker Wind zwangen die Organisatoren, die legendäre New Yorker Parade zum ersten Mal in ihrer Geschichte zu verschieben und die Vorbereitungen für die 100."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "topic": "weltpolitik",
+   "title": "Familien in Bajaur beschweren sich über \"Verzögerung\" in der Boots-Tragödie-Sonde",
+   "summary": [
+    "Familienmitglieder sagten, dass sie ihre mitglieder seit dem 21 november nicht kontaktieren konnten.",
+    "Drängen Regierung, Team nach Libyen zu schicken, um vermisste Mitglieder aufzuspüren Sie sagten, dass sie besorgt auf genaue Informationen über den Vorfall gewartet hätten.",
+    "Die Familien sagten, dass das Ermittlungsteam nicht nur auf den Ort des Bootsunfalls beschränkt werden sollte, sondern auch libysche Regierungsbeamte und zuständige Behörden treffen sollte, um zuverlässige Informationen über die Tragödie zu erhalten."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-29T04:04:40+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2047717/families-in-bajaur-complain-of-delay-in-boat-tragedy-probe"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2047717/families-in-bajaur-complain-of-delay-in-boat-tragedy-probe",
+     "title": "",
+     "text": [
+      "BAJAUR: Familienmitglieder von 25 jungen Männern, die bei einem mutmaßlichen Kentern von Booten im Mittelmeer am Samstag ums Leben kamen, äußerten sich besorgt über eine \"Verzögerung der Untersuchung\" und forderten die Entsendung eines hochrangigen Ermittlungsteams nach Libyen, um den Aufenthaltsort der Opfer zu ermitteln.",
+      "Die Forderung kam einen Tag, nachdem das Auswärtige Amt sagte, dass Berichte über ein Boot mit pakistanischen Migranten, die vor der libyschen Küste kentern, nicht bestätigt wurden.",
+      "Es hatte auch gesagt, dass die pakistanische Botschaft in Tripolis den Vorfall überprüfte, insbesondere ob pakistanische Staatsangehörige an Bord des gemeldeten Bootes waren."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "topic": "weltpolitik",
+   "title": "Nigerianer sind höchste Bewerber für Grenada ₦328m Staatsbürgerschaft",
+   "summary": [
+    "Es ist ein ruhigerer Teil der nigerianischen Migrationsgeschichte, der ausschließlich wohlhabenden Bürgern inmitten der „Japa-Welle vorbehalten ist."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-29T04:00:43+00:00",
+   "links": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/foreign/world-foreign/928677-nigerians-are-highest-applicants-for-grenadas-%e2%82%a6328m-citizenship.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 10,
+   "topic": "weltpolitik",
+   "title": "Falkland Legislative Assembly begrüßt Entscheidung des Tribunals: \"Ein guter Tag für die Falklandinseln\"",
+   "summary": [
+    "Die gesetzgebende Versammlung der Falklandinseln begrüßte am Samstag die Entscheidung des Internationalen Seegerichtshofs, die vorläufigen Maßnahmen abzulehnen, die Argentinien versucht hatte, das Ölprojekt Sea Lion zu stoppen, und forderte Buenos Aires auf, die \"demokratischen Wünsche\" der Inselbewohner zu respektieren."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T13:22:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/11/28/falklands-legislative-assembly-welcomes-tribunal-decision-a-good-day-for-the-falkland-islands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 11,
+   "topic": "weltpolitik",
+   "title": "US-Militär feuert auf ein Schiff, das die Blockade iranischer Häfen verletzt hat",
+   "summary": [
+    "Das US-Militär hielt eine \"strenge\" Blockade der iranischen Häfen aufrecht, indem es am Donnerstag auf ein Schiff schoss, das die Eindämmung der Marine verletzte."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T06:55:55+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 12,
+   "topic": "deutschland",
+   "title": "Nach BSW-Austritten: Wagenknecht verteidigt \"Magdeburger Weg\"",
+   "summary": [
+    "Das BSW billigt die Zusammenarbeit mit der AfD in Sachsen-Anhalt.",
+    "Das Votum für sachbezogene Zusammenarbeit mit der AfD spaltet das BSW auf seinem Parteitag.",
+    "Im ZDF verteidigt Sahra Wagenknecht ihren Kurs und bestätigt ein Treffen mit Chrupalla."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-11-28T19:08:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/interview-sahra-wagenknecht-bsw-parteitag-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/BSW-Bundesparteitag-in-Dresden/!6234008/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Bundesparteitag-des-BSW-in-Dresden/!6234033/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/BSW-Bundesparteitag-in-Dresden/!6234008/",
+     "title": "BSW-Bundesparteitag in Dresden: AfD-Zoff bei Wagenknechts",
+     "text": [
+      "Im Streit über den „Magdeburger Weg“ geht es beim BSW ruppig zu.",
+      "Als sich das Lager durchsetzt, das mit der AfD zusammenarbeiten will, folgen Austritte."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Bundesparteitag-des-BSW-in-Dresden/!6234033/",
+     "title": "Bundesparteitag des BSW in Dresden: Das BSW will mit der AfD zusammenarbeiten",
+     "text": [
+      "Die AfD sei indes kein „langfristiger strategischer Partner“, sagt Gründerin Wagenknecht."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "topic": "deutschland",
+   "title": "Jusos fordern Parteichefin und Abkehr von Doppelspitze",
+   "summary": [
+    "Die Jusos fordern eine Frau als alleinige SPD-Chefin ohne Regierungsamt - ein Seitenhieb gegen Lars Klingbeil.",
+    "SPD-Chef Klingbeil soll durch Manuela Schwesig ersetzt werden.",
+    "Der bisher einzige Kandidat Hubertus Heil erntete Kritik."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-11-28T17:01:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/jusos-bundeskongress-spd-vorsitzende-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Juso-Bundeskongress/!6234042/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Juso-Bundeskongress/!6234042/",
+     "title": "Juso-Bundeskongress: Wut auf Klingbeil",
+     "text": [
+      "Die Jung­so­zia­lis­t:in­nen sehen die SPD am Abgrund – und wollen ihre Partei nach links rücken."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "topic": "deutschland",
+   "title": "Rente: Höhere Hürden für Frührente und neues Rentenalter",
+   "summary": [
+    "Für sein Festhalten an der „Rente ab 63“ erhält der Arbeitsminister heftige Schelte aus der Union und von Arbeitgebern.",
+    "Die Frührente soll im Kern bleiben, aber mit verschärften Regeln: Ein Überblick über den Reformplan zur Rente von Arbeitsminister Schweitzer.",
+    "Die SPD-Bundestagsfraktion stellt sich hinter ihn."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-11-28T13:44:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-entwurf-faq-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Geplante-Rentenreform/!6234030/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Geplante-Rentenreform/!6234030/",
+     "title": "Geplante Rentenreform: Kritik an Schweitzers Gesetzentwurf",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "topic": "technologie",
+   "title": "Iran soll Starlink bei militärischen Operationen gegen die USA eingesetzt haben",
+   "summary": [
+    "Klingt wie SpaceX CEO Elon Musk war nicht glücklich, als er herausfand."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T22:28:01+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 16,
+   "topic": "technologie",
+   "title": "US-Militär bestritt Probleme mit Computer-Plattform nach Hack berichtet",
+   "summary": [
+    "Ohne zu leugnen, gehackt worden zu sein, sagte das US-Militär, seine Cloud One-Computerplattform sei nach Medienberichten über den Hack der US-Luftwaffe-Plattform gesichert."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T11:06:45+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 17,
+   "topic": "sport",
+   "title": "Jeder F1-Fahrer wird gezwungen sein, zweimal in Katar zu fahren",
+   "summary": [
+    "Die Fahrer dürfen während des Katar Grand Prix keine Reifen mehr als 27 Runden verwenden.",
+    "Die Formel-1-Fahrer George Russell und Lando Norris wurden in einen unangenehmen Moment mit dem Präsidenten des Motorsport-Direktoriums verwickelt, nachdem sie gefragt worden waren, ob Katar \"gefährlicher\" sei als andere Austragungsorte."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-29T02:35:25+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-11-29/every-f1-driver-will-be-forced-to-pit-twice-in-qatar-grand-prix/106998764"
+    },
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-11-29/george-russell-and-lando-norris-qatar-fia-president/107439594"
+    }
+   ],
+   "details": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "url": "https://www.abc.net.au/news/2026-11-29/george-russell-and-lando-norris-qatar-fia-president/107439594",
+     "title": "F1-Fahrer verließen Schafe, nachdem sie gefragt wurden, ob Katar \"gefährlicher\" sei",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "topic": "technologie",
+   "title": "Anthropic bestreitet, dass Claude „zur Sabotagearbeit ausgebildet ist",
+   "summary": [
+    "Anthropic hat versucht, Vorwürfe zu beantworten, dass der Chatbot Claude des Unternehmens bestimmte Arten von Arbeit sabotiert."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T20:45:00+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 19,
+   "topic": "gesundheit",
+   "title": "US-Hotline meldet Kartellaktivitäten als ausländische Einmischung Mexikos",
+   "summary": [
+    "Die mexikanische Präsidentin Claudia Sheinbaum verurteilte am Freitag die US-Hotline wegen der Meldung von Drogenkartellaktivitäten als ausländische Einmischung."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T08:39:14+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/11/28/us-hotline-to-report-cartel-activities-slammed-as-foreign-interference-by-mexico"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 20,
+   "topic": "technologie",
+   "title": "Diese neue Sport-App wurde speziell für Frauensportarten entwickelt",
+   "summary": [
+    "Eine neue Sport-App soll die Art und Weise verändern, wie Fans sich mit Frauensport beschäftigen - ohne Echtgeld-Glücksspiel."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T16:43:39+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 21,
+   "topic": "sport",
+   "title": "Hahnen reisen nach England für World Club Challenge",
+   "summary": [
+    "Die Sydney Roosters werden versuchen, Australiens jüngste überraschende Dürre in der World Club Challenge zu beenden, wenn die NRL-Champions nächstes Jahr nach England reisen, um den Super League-Sieger Wakefield Trinity zu besiegen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T23:05:42+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-11-29/roosters-will-travel-to-england-for-world-club-challenge/107439476"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 22,
+   "topic": "technologie",
+   "title": "Der CEO von Sakana AI sagt, dass es bei seinen heimischen Modellen um mehr geht als um die nationale Sicherheit Japans",
+   "summary": [
+    "Sakana AI zielt darauf ab, Japans industrielle Wettbewerbsfähigkeit mit heimischen KI-Modellen zu stärken."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T14:00:00+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 23,
+   "topic": "deutschland",
+   "title": "Wie Sahra Wagenknecht Herrn Rudolph aus Sachsen verlor",
+   "summary": [
+    "Mehr als 30 BSW-Mitglieder wollen aus Protest gegen den Rechtskurs der Partei austreten."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T22:59:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/bsw-sahra-wagenknecht-mitgliederaustritt-100.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/deutschland/bsw-sahra-wagenknecht-mitgliederaustritt-100.html",
+     "title": "",
+     "text": [
+      "Die Geschichte eines Enttäuschten."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "topic": "sport",
+   "title": "Das Motorrad des ausscheidenden Weltmeisters fängt an seinem letzten Rennwochenende Feuer",
+   "summary": [
+    "Der ausscheidende MotoGP-Weltmeister Marc Marquez ist gezwungen, vor dem Start des letzten Sprints seiner Karriere von seiner Ducati zu springen, nachdem das Motorrad in Brand geraten war, als die Startlichter nicht ausgingen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T21:45:09+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-11-29/marc-marquez-bike-fire-motogp-sprint-race/107439470"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 25,
+   "topic": "europa",
+   "title": "Frankreich, Großbritannien, sechs weitere Länder fordern palästinensische Wahlen Anfang 2027",
+   "summary": [
+    "Letzten Monat hat der palästinensische Präsident Mahmoud Abbas die Parlamentswahlen auf September nächsten Jahres verschoben.",
+    "Frankreich, Großbritannien und sechs weitere Länder gaben am Samstag eine gemeinsame Erklärung heraus, in der sie eine Verschiebung der palästinensischen Parlamentswahlen in den ersten drei Monaten des Jahres 2027 forderten.",
+    "Israel, das Ende letzten Monats seine eigenen Wahlen abhielt, wies jede Verantwortung für die Verzögerung zurück."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T18:18:12+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2047703/france-uk-six-other-countries-call-for-palestinian-elections-in-early-2027"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2047703/france-uk-six-other-countries-call-for-palestinian-elections-in-early-2027",
+     "title": "",
+     "text": [
+      "Die Abstimmung sei \"wesentlich\" für eine \"demokratische Erneuerung\" in den palästinensischen Gebieten und \"untrennbar von der Erhaltung der Zwei-Staaten-Lösung, der wir uns weiterhin unerschütterlich verpflichtet fühlen\".",
+      "Die anderen Länder hinter der gemeinsamen Erklärung waren Kanada, Australien, Belgien, Luxemburg, Norwegen und Polen.",
+      "Die ersten Parlamentswahlen seit 2006, für die sich die internationale Gemeinschaft stark eingesetzt hat, waren für den 28. November geplant, wobei Anfang 2027 eine Präsidentschaftswahl erwartet wurde."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "topic": "sport",
+   "title": "Manchester United erleidet unerwünschte Rekorde nach 4-0-Niederlage gegen Brentford",
+   "summary": [
+    "Manchester United Manager Mauricio Pochettinos Hoffnungen auf einen Sieg bei seinem Heimdebüt verdampfen mit einer Vier-Tor-Niederlage."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T20:35:04+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-11-29/manchester-united-lose-to-brentford-epl/107439410"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 27,
+   "topic": "wirtschaft",
+   "title": "Autoimporte steigen inmitten mangelnder Klarheit über Autopolitik",
+   "summary": [
+    "Die Gesamtimportrechnung für Autoteile und Zubehör belief sich im Geschäftsjahr 26 auf 2,1 Milliarden US-Dollar, verglichen mit 1,1 Milliarden US-Dollar im Geschäftsjahr 25.",
+    "Diese Entwicklungen würden den Marktanteil der etablierten Akteure untergraben, glaubte er und fügte hinzu, dass nur ein chinesischer Hersteller 1.500 Fahrzeuge pro Monat importierte, während Gebrauchtwagenimporte bei 2.500 Einheiten pro Monat standen.",
+    "Die Importe im Geschäftsjahr 26 beliefen sich auf 377 Millionen US-Dollar, ein Plus von 92 Prozent gegenüber dem Vorjahr."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-29T00:23:19+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2047770/car-imports-surge-amid-lack-of-clarity-on-auto-policy"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2047770/car-imports-surge-amid-lack-of-clarity-on-auto-policy",
+     "title": "",
+     "text": [
+      "KARACHI: Inmitten der Unsicherheit über die verspätete Ankündigung und die anschließende Nichtumsetzung der neuen Autopolitik kauften die Käufer weiterhin neue und gebrauchte Autos sowie lokal montierte Fahrzeuge und trieben die Importe von Autoteilen und vollständig gebauten (CBU) Einheiten voran.",
+      "Unterdessen starteten neue Marktteilnehmer weiterhin importierte Modelle, bevor sie sich auf eine vollwertige lokale Montage zubewegten.",
+      "Nach Angaben des pakistanischen Statistikamts stiegen die Importe von halb geklopften (SKD) und vollständig geklopften (CKD) Kits durch lokale Montagebetriebe in den ersten vier Monaten des Geschäftsjahres 27 um 25 Prozent auf 785 Millionen US-Dollar.",
+      "In ähnlicher Weise stiegen die Importe von Neu- und Gebrauchtwagen im gleichen Zeitraum um 52 Prozent auf 172 Millionen Dollar."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "topic": "wirtschaft",
+   "title": "Ehemaliger Minister in Paraguays jüngstem Fallout der Ueno Bank verhaftet",
+   "summary": [
+    "Ein ehemaliger Wirtschaftsminister wurde wegen Finanzverbrechen im Zusammenhang mit dem Zusammenbruch der Ueno Bank in Paraguay festgenommen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T19:17:10+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 29,
+   "topic": "deutschland",
+   "title": "\"Vermurkster Versuch\": Kritik an Schweitzers Rentenentwurf",
+   "summary": [
+    "Union und Arbeitgeber kritisieren vor allem den Erhalt der \"Rente mit 63\".",
+    "Der Rentenentwurf von Arbeitsminister Schweitzer sorgt für Ärger in der Koalition."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T18:02:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-vorschlag-reaktionen-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 30,
+   "topic": "wirtschaft",
+   "title": "Kinnow-Export beginnt",
+   "summary": [
+    "Die Behörden haben ein saisonales Ziel von 200.000 Tonnen Kinnow festgelegt, das voraussichtlich etwa 100 Millionen Dollar Devisen generieren wird.",
+    "Pakistan produziert typischerweise etwa 1,7 bis 2,7 Millionen Tonnen Kinnow pro Jahr, wobei Schätzungen oft um 2,5 Millionen Tonnen zitiert werden und die Ernte 2025-26 auf etwa 2,7 Millionen Tonnen geschätzt wird (gegenüber etwa 1,7 Millionen Tonnen in der Vorsaison).",
+    "Kinnow, ein Mandarinen-Hybrid, wird überwiegend in der Region Sargodha angebaut."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-29T00:23:19+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2047763/kinnow-exports-begin"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2047763/kinnow-exports-begin",
+     "title": "",
+     "text": [
+      "LAHORE: Die nationale Exportsaison für Zitrusfrüchte begann letzte Woche nach der Genehmigung der Regierung und der Erteilung von Freigaberichtlinien für Flughäfen, Seehäfen und Grenzübergänge im ganzen Land.",
+      "Laut Chaudhry Shoaib Ahmed Basra, Senior Vice Chairman der All Pakistan Fruit and Vegetable Exporters Association (PFVA) und ehemaliger Präsident der Handels- und Industriekammer Sargodha, haben Verarbeitungsanlagen und Sortieranlagen in ganz Sargodha die Vorbereitungen für den internationalen Versand abgeschlossen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "topic": "wirtschaft",
+   "title": "NPA fordert Journalisten auf, die datengesteuerte Berichterstattung im maritimen Sektor zu vertiefen",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T20:12:38+00:00",
+   "links": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/business/business-news/928670-npa-charges-journalists-to-deepen-data-driven-reporting-in-maritime-sector.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 32,
+   "topic": "sport",
+   "title": "Piastri hat beste Qualifikation seit September, Weltmeister verärgert mit Team",
+   "summary": [
+    "Oscar Piastri startet am Montag den Qatar Grand Prix in zweiter Reihe mit seinem McLaren-Teamkollegen, da Mercedes das Qualifying dominiert."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T19:44:03+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-11-29/oscar-piastri-qualifies-fourth-for-f1-qatar-grand-prix/106998762"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 33,
+   "topic": "sport",
+   "title": "Matildas 'Sieg genau das Tonikum, das nötig ist, als der kolumbianische Superstar die Kiefer fallen lässt",
+   "summary": [
+    "In einer starken zweiten Halbzeit haben die Matildas in Canberra einen vielversprechenden 3:1-Sieg über Kolumbien in einem fesselnden und manchmal feurigen internationalen Freundschaftsspiel errungen.",
+    "Die Matildas sind beide majestätisch mit Mittelklasse gegen Kolumbien und kommen mit einem 3-1 Freundschaftssieg - das ist nur das Tonikum auf dem Weg zur Weltmeisterschaft im nächsten Jahr."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T19:28:07+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-11-29/matildas-with-just-the-tonic-against-colombia/107438532"
+    },
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-11-28/matildas-live-updates-australia-vs-colombia-in-canberra/107435020"
+    }
+   ],
+   "details": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "url": "https://www.abc.net.au/news/2026-11-28/matildas-live-updates-australia-vs-colombia-in-canberra/107435020",
+     "title": "Matildas grüßen stilvoll für Catleys 150.",
+     "text": [
+      "Folgen Sie live."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "topic": "deutschland",
+   "title": "\"Rote Linien überschritten\": Ernst und Thyrêt zu BSW-Austritt",
+   "summary": [
+    "Nach der Entscheidung gegen eine stärkere Abgrenzung von der AfD haben 30 BSW-Mitglieder ihren Austritt aus der Partei erklärt - auch Mitgründer Klaus Ernst.",
+    "Nach dem Parteitagsbeschluss in Dresden wollen Klaus Ernst und Josephine Thyrêt das BSW verlassen.",
+    "Im ZDF warnen sie, die Partei mache die AfD hoffähig und sich selbst erpressbar."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T15:49:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/interview-bsw-ernst-thyret-austritt-parteitag-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/bsw-afd-sachsen-anhalt-100.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/bsw-afd-sachsen-anhalt-100.html",
+     "title": "BSW für AfD-Zusammenarbeit - 30 Mitglieder erklären Austritt",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "topic": "wissenschaft",
+   "title": "Kapstadts Paviane - die steigenden Kosten für Entscheidungen ohne unabhängige ethische Überprüfung",
+   "summary": [
+    "Wir argumentieren, dass dies die Kosten dafür sind, dass es kein vereinbartes, offenes Verfahren für Entscheidungen von diesem moralischen Gewicht gibt, und dass die Behörden von einem mehr profitieren können als von jedem anderen.",
+    "Dieser Artikel folgt unserem ersten Artikel, in dem wir argumentiert haben, dass Ethik am Anfang einer Entscheidung steht.",
+    "Während die Seaforth-Truppe noch in Simons Town ist, schlagen wir ein solches Verfahren vor."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T05:30:00+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-28-cape-towns-baboons-the-rising-cost-of-deciding-without-independent-ethical-review/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-28-cape-towns-baboons-the-rising-cost-of-deciding-without-independent-ethical-review/",
+     "title": "",
+     "text": [
+      "Zwei Wochen nach der Einnahme der Wasserfalltruppe stehen die Behörden vor einer rechtlichen Kündigung, zwei Rücktritten aus ihrer eigenen Beratergruppe und einem öffentlichen Streit, den keine weitere wissenschaftliche Studie allein beenden kann."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "topic": "gesundheit",
+   "title": "Pakistan immer noch im Griff der Masern inmitten Rückgang der weltweiten Todesfälle",
+   "summary": [
+    "Weltweit sind 92 Länder nun nachweislich Masern eliminiert, gegenüber 95 am Ende des Jahres 2025.",
+    "Länder, die es beseitigt hatten, verlieren jetzt diesen Status.",
+    "\"Aber Masern verzeihen keine Selbstzufriedenheit.\""
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-29T03:39:38+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2047753/pakistan-still-in-grip-of-measles-amid-decline-in-global-deaths"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2047753/pakistan-still-in-grip-of-measles-amid-decline-in-global-deaths",
+     "title": "",
+     "text": [
+      "• Land steht weltweit an sechster Stelle mit 8201 bestätigten Fällen von April bis September • Nationale Zählung protokolliert 83 Todesfälle bei Kindern im Januar-Mai; Sindh führt zu Todesfällen • Bangladesch, Indonesien, Guatemala, Indien und Jemen berichten ebenfalls von hoher Prävalenz • WHO-Chef warnt Masern \"verzeiht keine Selbstgefälligkeit\" WASHINGTON: Masern-Todesfälle weltweit sind auf den niedrigsten registrierten Wert gefallen, aber die hoch ansteckende Krankheit gewinnt in mehreren Ländern, darunter Pakistan, Indien und Bangladesch, wo Tausende von Kindern in diesem Jahr infiziert wurden."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "topic": "gesundheit",
+   "title": "Aktuelle Pressemitteilungen des ZDF",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-29T04:43:56+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://presseportal.zdf.de/pressemitteilungen/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 38,
+   "topic": "sport",
+   "title": "North Melbourne AFLW Duo kündigt Ruhestand nach historischen drei Torf",
+   "summary": [
+    "Die erste Kapitänin von AFLW Kangaroos und achtmalige All Australian Emma Kearney hat ihren Rücktritt nach dem dritten Premiership-Sieg von North Melbourne neben Teamkollegin und Partnerin Kate Shierlaw angekündigt."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T05:43:58+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-11-28/emma-kearney-kate-shierlaw-annouce-retirement-afl/107438332"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 39,
+   "topic": "deutschland",
+   "title": "Gefrierender Regen: Hier droht am Sonntag Glättegefahr",
+   "summary": [
+    "Am Adventssonntag kann es in Teilen Deutschlands rutschig werden.",
+    "Grund ist überfrierende Nässe, warnt der Deutsche Wetterdienst."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T13:09:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/panorama/wetter-dwd-gefrierender-regen-glaette-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 40,
+   "topic": "technologie",
+   "title": "Pakistans digitales Talent verfehlt steigende Nachfrage: Weltbank",
+   "summary": [
+    "Der Online-Arbeitsmarkt stieg zwischen 2021 und 2023, wobei die Stellenausschreibungen laut Lightcast um 43 Prozent stiegen.",
+    "Frauen repräsentieren nur 16 Prozent der Coursera-Lernenden in Pakistan, verglichen mit einem globalen Durchschnitt von 43 Prozent, heißt es in dem Bericht.",
+    "Als junges, expandierendes Land mit einem schnell wachsenden IT-Dienstleistungssektor ist Pakistan bereits in regionale digitale Arbeitsmärkte integriert."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-29T02:47:41+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2047758/pakistans-digital-talent-falls-short-of-rising-demand-world-bank"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2047758/pakistans-digital-talent-falls-short-of-rising-demand-world-bank",
+     "title": "",
+     "text": [
+      "• Bericht findet Talent-Pipeline am schwächsten in den Bereichen KI, Cloud-Computing, Cybersicherheit • Theoretisch schwere Curricula, schwache Branchenverbindungen, fragmentierter Governance-Stall-Einstieg • Weltbank drängt auf einheitliche nationale Standards, branchengebundene Praktika, ländliche Weiterbildung ISLAMABAD: Pakistans Kompetenz-Ökosystem hat nicht Schritt gehalten mit den sich entwickelnden Anforderungen seiner digitalen Wirtschaft trotz starker Nachfrageseite Dynamik in digitalen Arbeitsmärkten, nach einem Bericht der Weltbank (WB)."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "topic": "gesundheit",
+   "title": "\"N\" Gerichte PPP für reibungsloses Segeln im Parlament",
+   "summary": [
+    "Herr Naqvi war auch bei diesem Treffen anwesend.",
+    "Präsident Zardari, der am Freitag in Lahore ankam, hatte auch PML-Q-Chef Chaudhry Shujaat Hu­s­s­sain getroffen.",
+    "Zardari trifft Naqvi separat, Präsident Asif Zardari traf Innenminister Mohsin Naqvi in seiner Residenz in Lahore."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-29T02:41:50+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2047777/n-courts-ppp-for-smooth-sailing-in-parliament"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2047777/n-courts-ppp-for-smooth-sailing-in-parliament",
+     "title": "",
+     "text": [
+      "• Dar-geführte Delegation trifft sich Bilawal vor NA, Senatssitzungen • PPP schließt eine umfassende Unterstützung für die Regierungsgesetzgebung aus, sagt, dass sie Gesetzesvorlagen auf Verdienst bewerten wird • Zardari trifft Naqvi inmitten der Debatte über das Referendum und neue Provinzen • Bilawal Telefone Fazl, um \"Solidarität\" auszudrücken ISLAMABAD: Inmitten wachsender politischer Spannungen über die Forderungen nach einem Referendum über die Schaffung neuer Provinzen, die PML-N hat sich am Samstag an ihren wichtigsten Koalitionspartner, die PPP, gewandt, um ihre Zusammenarbeit vor den bevorstehenden Sitzungen der Nationalversammlung und des Senats zu suchen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "topic": "deutschland",
+   "title": "Schuster hält Auswanderung von Juden für möglich",
+   "summary": [
+    "Zentralratspräsident Josef Schuster hält eine AfD-Regierungsbeteiligung für kaum vereinbar mit jüdischem Leben in Deutschland - und rügt den offenen Streit der Bundesregierung."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T12:29:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/afd-bundesregierung-auswanderung-schuster-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 43,
+   "topic": "wirtschaft",
+   "title": "Bilawal erinnert sich an vergangene Unterschiede zwischen PPP und PML-N, sagt, dass Älteste aus ihren \"Fehlern\" gelernt haben",
+   "summary": [
+    "Er behauptete, dass dies der einzige Weg sei, der Öffentlichkeit zu dienen.",
+    "Bilawal fuhr fort, dass sich PPP und PML-N danach nicht verschworen hätten, die Regierung des anderen zu stürzen oder die Projekte der anderen Partei zu stoppen.",
+    "\"Wenn dieses Projekt voranschreitet, ist ein Grund, dass der Punjab-Chefminister keine Hürden geschaffen hat\", sagte er."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T12:27:30+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2047673/bilawal-recalls-past-differences-between-ppp-and-pml-n-says-elders-learned-from-their-mistakes"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2047673/bilawal-recalls-past-differences-between-ppp-and-pml-n-says-elders-learned-from-their-mistakes",
+     "title": "",
+     "text": [
+      "PPP-Vorsitzender Bilawal Bhutto-Zardari erinnerte am Samstag an die vergangenen Differenzen zwischen seiner Partei und der PML-N über die Einstellung der von einander initiierten Projekte und sagte, die Führer beider Seiten hätten \"aus ihren Fehlern gelernt\".",
+      "Er machte die Bemerkungen während der Gründungszeremonie eines Sindh Institute of Urology and Transplantation (SIUT) Krankenhauses in Rahim Yar Khan.",
+      "Der Bhutto-Spion war in den letzten Tagen auf Besuch in Punjab und tourte durch mehrere Städte im Süden der Provinz."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 44,
+   "topic": "wirtschaft",
+   "title": "Govt sucht flache Rs3.04 pro Einheit Kraftstoffkostenanpassung für Oct-Dec",
+   "summary": [
+    "Die zusätzliche FCA für November wurde auf 92 Paisa pro Einheit geschätzt, während die für Dezember auf Rs5.13 pro Einheit geschätzt wurde.",
+    "Daher wurde die flache zusätzliche FCA von Rs3.04 pro Einheit für drei Monate im Rahmen der FFCA vorgeschlagen.",
+    "Die Regierung hatte letzte Woche angekündigt, dass die zusätzliche FCA auf 83 Paisa pro Einheit begrenzt werden würde."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T10:20:20+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2047674/govt-seeks-flat-rs304-per-unit-fuel-cost-adjustment-for-oct-dec"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2047674/govt-seeks-flat-rs304-per-unit-fuel-cost-adjustment-for-oct-dec",
+     "title": "",
+     "text": [
+      "ISLAMABAD: Die Regierung hat die National Electric Power Regulatory Authority (Nepra) gebeten, eine flache zusätzliche Kraftstoffkostenanpassung (FCA) von Rs3.04 pro Einheit für drei Monate - Oktober bis Dezember - als ausgeglichene, zukunftsweisende monatliche FCA (FFCA) zuzulassen, um große Preisschocks zu vermeiden.",
+      "Nach den Richtlinien der Regierung hat Nepra für Dienstag (2. Dezember) eine öffentliche Notfallanhörung einberufen, um die FCA zu genehmigen, die ab den Stromrechnungen im Dezember gelten wird.",
+      "Bei der Kontaktaufnahme sagte ein Sprecher der Power Division, der Vergleich sei mit der FCA von Rs2,37 pro Einheit im September."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 45,
+   "topic": "sport",
+   "title": "Springboks von Drogen-Test-Prüfung getroffen - trotz keine Beweise für Betrug",
+   "summary": [
+    "Im Vorfeld des Nations Championship-Finales an diesem Wochenende richtete die britische Presse ihren Blick auf das Rugby-Doping-Programm, insbesondere auf Südafrika."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-29T00:14:52+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-29-springboks-hit-by-drug-testing-scrutiny-despite-no-evidence-of-cheating/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 46,
+   "topic": "gesundheit",
+   "title": "2 Verletzte als Gebäude in Karatschi wegen \"Gasexplosion\" einstürzt",
+   "summary": [
+    "Er sagte, dass anfangs fünf Mitglieder einer Familie unter dem eingestürzten Gebäude gefangen waren.",
+    "KARACHI: Zwei Personen wurden bei Verbrennungen verletzt, als ein Gebäude aufgrund einer angeblichen Gasflaschenexplosion in der Nähe von Mehmoodabad am Samstagabend einstürzte, sagten Beamte von Rescue 1122.",
+    "Er fügte hinzu, dass niemand unter den Trümmern blieb."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T16:07:35+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2047686/2-injured-as-building-collapses-in-karachi-due-to-gas-explosion"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2047686/2-injured-as-building-collapses-in-karachi-due-to-gas-explosion",
+     "title": "",
+     "text": [
+      "In einer Erklärung des Rettungsdienstes heißt es, dass sein städtisches Such- und Rettungsteam nach Erhalt der Informationen an den Ort des Einsturzes geschickt wurde, begleitet von einem Katastrophenschutzfahrzeug und einem Krankenwagen.",
+      "Der Sprecher von Rescue 1122, Hassaanul Haseeb Khan, sagte Dawn, dass das zweistöckige Haus anscheinend aufgrund einer Gasflaschenexplosion in der Nähe von Mehmoodabads Ambala Bakery zusammengebrochen sei.",
+      "Mit Hilfe der Bewohner wurden drei Männer herausgezogen, während eine Frau und ein Mann unter den Trümmern blieben, sagte Khan."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 47,
+   "topic": "technologie",
+   "title": "Künstliche Intelligenz: Die gefährliche Abhängigkeit von den USA",
+   "summary": [
+    "Europas Strategie für die künstliche Intelligenz sollte auf technische Souveränität abzielen.",
+    "Das Risiko ist zu groß, um noch Zeit zu verschwenden."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T16:42:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Kuenstliche-Intelligenz/!6227845/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 48,
+   "topic": "kultur",
+   "title": "Filmemacher über Kino als Safe Space: „Ich wollte meine Seele nicht verkaufen“",
+   "summary": [
+    "Pourya Pours Leidenschaft für den Film begann als Fünfjähriger in Iran.",
+    "Heute arbeitet er im Hamburger Programmkino Abaton und dreht Low-Budget-Filme."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-11-28T14:10:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Er-arbeitet-im-Programmkino-Abaton-und-dreht-Low-Budget-Filme-Ich-wollte-meine-Seele-nicht-verkaufen/!6223557/"
+    }
+   ],
+   "details": []
+  }
+ ],
+ "sources": [
+  {
+   "name": "ZDFheute",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "taz",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Genossenschaft",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Golem",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "privat",
+   "ok": true,
+   "items": 39,
+   "reason": ""
+  },
+  {
+   "name": "Euronews",
+   "country": "Frankreich",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Carbon Brief",
+   "country": "Großbritannien",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 12,
+   "reason": ""
+  },
+  {
+   "name": "NPR",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "TechCrunch",
+   "country": "USA",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 20,
+   "reason": ""
+  },
+  {
+   "name": "Al Jazeera",
+   "country": "Katar",
+   "language": "en",
+   "ownership": "staatlich finanziert",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "MercoPress",
+   "country": "Uruguay",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Daily Maverick",
+   "country": "Südafrika",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Dawn",
+   "country": "Pakistan",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 28,
+   "reason": ""
+  },
+  {
+   "name": "ABC News Australia",
+   "country": "Australien",
+   "language": "en",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "Deutsches Ärzteblatt",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Verbandsverlag",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "KFF Health News",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": false,
+   "items": 10,
+   "reason": "veraltet"
+  },
+  {
+   "name": "Premium Times",
+   "country": "Nigeria",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 15,
+   "reason": ""
+  }
+ ],
+ "markets": {
+  "available": true,
+  "source": "Yahoo Finance, Kurse verzögert und ohne Gewähr",
+  "as_of": "2026-11-29",
+  "summary": "Freundliche Börsen: alle beobachteten Indizes im Plus. Stärkster Markt: Nasdaq 100 (+2,6 %), schwächster: DAX (+0,9 %).",
+  "groups": [
+   {
+    "label": "Aktienindizes",
+    "items": [
+     {
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 25441.240234,
+      "date": "2026-11-27",
+      "change_1d": 0.9,
+      "change_1w": 2.57,
+      "change_1m": -2.3,
+      "change_ytd": 3.88,
+      "change_1y": 7.04,
+      "from_high": -5.0,
+      "from_low": 14.1,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.8,
+      "spark": [
+       26007.0,
+       26008.0,
+       25576.0,
+       25361.0,
+       25569.0,
+       25441.0,
+       25402.0,
+       25538.0,
+       25717.0,
+       25304.0,
+       25575.0,
+       25579.0,
+       25411.0,
+       25267.0,
+       25409.0,
+       25374.0,
+       25399.0,
+       25199.0,
+       24939.0,
+       25231.0,
+       25254.0,
+       25449.0,
+       25104.0,
+       24807.0,
+       25087.0,
+       25278.0,
+       25260.0,
+       25299.0,
+       25383.0,
+       25623.0,
+       25320.0,
+       25304.0,
+       25645.0,
+       25372.0,
+       25182.0,
+       25411.0,
+       25591.0,
+       25704.0,
+       26040.0,
+       25818.0,
+       25981.0,
+       25865.0,
+       26438.0,
+       26325.0,
+       25820.0,
+       26267.0,
+       26347.0,
+       26663.0,
+       26772.0,
+       26750.0,
+       26599.0,
+       26045.0,
+       25736.0,
+       25464.0,
+       24803.0,
+       25337.0,
+       25018.0,
+       24702.0,
+       25216.0,
+       25441.0
+      ]
+     },
+     {
+      "symbol": "^MDAXI",
+      "name": "MDAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 29705.599609,
+      "date": "2026-11-27",
+      "change_1d": 1.51,
+      "change_1w": 3.36,
+      "change_1m": -3.55,
+      "change_ytd": -2.98,
+      "change_1y": 0.59,
+      "from_high": -10.9,
+      "from_low": 7.4,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 1.4,
+      "spark": [
+       32405.0,
+       32544.0,
+       32078.0,
+       31596.0,
+       31664.0,
+       31057.0,
+       31136.0,
+       31277.0,
+       31448.0,
+       31084.0,
+       31242.0,
+       31530.0,
+       31216.0,
+       30783.0,
+       31031.0,
+       30896.0,
+       30883.0,
+       30843.0,
+       30251.0,
+       30450.0,
+       30427.0,
+       30543.0,
+       30112.0,
+       29507.0,
+       29990.0,
+       30104.0,
+       30020.0,
+       30050.0,
+       30216.0,
+       30657.0,
+       30513.0,
+       30392.0,
+       30651.0,
+       30086.0,
+       29876.0,
+       30288.0,
+       30495.0,
+       30425.0,
+       30799.0,
+       30472.0,
+       30855.0,
+       30743.0,
+       31178.0,
+       30892.0,
+       30642.0,
+       31073.0,
+       31034.0,
+       31075.0,
+       30858.0,
+       30700.0,
+       30528.0,
+       30147.0,
+       29879.0,
+       29505.0,
+       28740.0,
+       29296.0,
+       28792.0,
+       28595.0,
+       29264.0,
+       29706.0
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Euro Stoxx 50",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 6089.200195,
+      "date": "2026-11-27",
+      "change_1d": 1.24,
+      "change_1w": 2.48,
+      "change_1m": -1.9,
+      "change_ytd": 5.05,
+      "change_1y": 7.71,
+      "from_high": -7.1,
+      "from_low": 10.7,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 1.1,
+      "spark": [
+       6404.0,
+       6413.2,
+       6311.6,
+       6269.0,
+       6325.1,
+       6260.4,
+       6236.5,
+       6266.5,
+       6322.9,
+       6236.2,
+       6318.2,
+       6324.7,
+       6299.8,
+       6272.5,
+       6302.8,
+       6301.3,
+       6320.3,
+       6269.0,
+       6175.5,
+       6238.5,
+       6242.1,
+       6272.2,
+       6180.3,
+       6126.7,
+       6173.4,
+       6201.2,
+       6167.0,
+       6190.4,
+       6168.3,
+       6204.2,
+       6144.8,
+       6121.7,
+       6207.5,
+       6087.0,
+       6068.2,
+       6116.2,
+       6164.7,
+       6167.8,
+       6207.1,
+       6131.3,
+       6176.1,
+       6144.6,
+       6265.7,
+       6231.5,
+       6170.5,
+       6290.5,
+       6327.9,
+       6393.4,
+       6399.0,
+       6386.9,
+       6348.4,
+       6212.1,
+       6154.4,
+       6113.9,
+       5942.0,
+       6074.5,
+       6003.8,
+       5894.5,
+       6014.7,
+       6089.2
+      ]
+     },
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 7297.490234,
+      "date": "2026-11-27",
+      "change_1d": 1.6,
+      "change_1w": 1.7,
+      "change_1m": -5.77,
+      "change_ytd": 6.6,
+      "change_1y": 6.55,
+      "from_high": -6.7,
+      "from_low": 15.0,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 1.2,
+      "spark": [
+       7747.7,
+       7718.6,
+       7673.5,
+       7636.4,
+       7591.7,
+       7657.0,
+       7620.0,
+       7585.7,
+       7551.8,
+       7637.8,
+       7650.5,
+       7764.7,
+       7764.6,
+       7706.0,
+       7704.1,
+       7743.4,
+       7683.7,
+       7670.8,
+       7651.5,
+       7666.5,
+       7722.7,
+       7774.0,
+       7818.9,
+       7801.8,
+       7765.4,
+       7811.5,
+       7807.2,
+       7805.5,
+       7718.9,
+       7744.1,
+       7659.4,
+       7690.7,
+       7712.6,
+       7757.2,
+       7663.4,
+       7623.7,
+       7676.8,
+       7722.6,
+       7744.0,
+       7720.4,
+       7580.1,
+       7541.4,
+       7568.9,
+       7688.6,
+       7353.7,
+       7376.9,
+       7549.9,
+       7520.9,
+       7619.4,
+       7592.4,
+       7561.7,
+       7416.6,
+       7340.5,
+       7323.6,
+       7175.8,
+       6910.4,
+       7237.2,
+       7201.1,
+       7182.8,
+       7297.5
+      ]
+     },
+     {
+      "symbol": "^NDX",
+      "name": "Nasdaq 100",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 26726.390625,
+      "date": "2026-11-27",
+      "change_1d": 2.61,
+      "change_1w": 0.79,
+      "change_1m": -10.35,
+      "change_ytd": 5.85,
+      "change_1y": 5.08,
+      "from_high": -14.4,
+      "from_low": 16.4,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 1.3,
+      "spark": [
+       29482.0,
+       29544.0,
+       29508.0,
+       29422.0,
+       29104.0,
+       29368.0,
+       29127.0,
+       28938.0,
+       28945.0,
+       29447.0,
+       29644.0,
+       30482.0,
+       30732.0,
+       30470.0,
+       30479.0,
+       30608.0,
+       30277.0,
+       30339.0,
+       30408.0,
+       30502.0,
+       30808.0,
+       31076.0,
+       31224.0,
+       31160.0,
+       30726.0,
+       30883.0,
+       30665.0,
+       30569.0,
+       29951.0,
+       29936.0,
+       29188.0,
+       29529.0,
+       29490.0,
+       29823.0,
+       28959.0,
+       28958.0,
+       29273.0,
+       29651.0,
+       29813.0,
+       29403.0,
+       28385.0,
+       27990.0,
+       28180.0,
+       28437.0,
+       26630.0,
+       26990.0,
+       27908.0,
+       27741.0,
+       28374.0,
+       28289.0,
+       27944.0,
+       27197.0,
+       27002.0,
+       27116.0,
+       26517.0,
+       25029.0,
+       26746.0,
+       26214.0,
+       26047.0,
+       26726.0
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 58711.109375,
+      "date": "2026-11-27",
+      "change_1d": 2.11,
+      "change_1w": -1.23,
+      "change_1m": -7.2,
+      "change_ytd": 16.63,
+      "change_1y": 17.03,
+      "from_high": -18.9,
+      "from_low": 19.8,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 1.1,
+      "spark": [
+       66406.0,
+       66312.0,
+       66215.0,
+       64326.0,
+       64214.0,
+       65021.0,
+       66400.0,
+       65269.0,
+       65143.0,
+       65271.0,
+       64011.0,
+       63493.0,
+       63484.0,
+       63923.0,
+       64136.0,
+       65019.0,
+       65514.0,
+       66364.0,
+       65878.0,
+       65481.0,
+       66754.0,
+       68957.0,
+       68309.0,
+       69947.0,
+       70684.0,
+       70036.0,
+       69042.0,
+       69031.0,
+       67778.0,
+       67744.0,
+       64426.0,
+       65324.0,
+       64917.0,
+       64075.0,
+       64621.0,
+       62908.0,
+       62693.0,
+       62190.0,
+       63268.0,
+       63954.0,
+       64659.0,
+       63290.0,
+       63082.0,
+       62189.0,
+       61078.0,
+       57435.0,
+       58776.0,
+       60460.0,
+       61249.0,
+       60819.0,
+       61142.0,
+       59662.0,
+       58860.0,
+       59024.0,
+       59444.0,
+       56437.0,
+       58645.0,
+       57012.0,
+       57499.0,
+       58711.0
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 22694.769531,
+      "date": "2026-11-27",
+      "change_1d": 2.11,
+      "change_1w": 1.27,
+      "change_1m": -1.15,
+      "change_ytd": -11.45,
+      "change_1y": -12.53,
+      "from_high": -18.9,
+      "from_low": 3.3,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 1.8,
+      "spark": [
+       25213.0,
+       25651.0,
+       25413.0,
+       25317.0,
+       25275.0,
+       24954.0,
+       24806.0,
+       24918.0,
+       24667.0,
+       24714.0,
+       24604.0,
+       24751.0,
+       25043.0,
+       25088.0,
+       24834.0,
+       24761.0,
+       24510.0,
+       24643.0,
+       24524.0,
+       24613.0,
+       23972.0,
+       24040.0,
+       24281.0,
+       24130.0,
+       23786.0,
+       24211.0,
+       24271.0,
+       24345.0,
+       24314.0,
+       24063.0,
+       24187.0,
+       23868.0,
+       23652.0,
+       22935.0,
+       23093.0,
+       23212.0,
+       23041.0,
+       23095.0,
+       22959.0,
+       23294.0,
+       23393.0,
+       23526.0,
+       23920.0,
+       24797.0,
+       24482.0,
+       24449.0,
+       24557.0,
+       24316.0,
+       24009.0,
+       23638.0,
+       23754.0,
+       23508.0,
+       23295.0,
+       22842.0,
+       22411.0,
+       22384.0,
+       22220.0,
+       21966.0,
+       22227.0,
+       22695.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Devisen, Rohstoffe, Zinsen & Krypto",
+    "items": [
+     {
+      "symbol": "EURUSD=X",
+      "name": "Euro in US-Dollar",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 4,
+      "price": 1.097213,
+      "date": "2026-11-27",
+      "change_1d": 0.02,
+      "change_1w": 0.02,
+      "change_1m": -1.65,
+      "change_ytd": -6.6,
+      "change_1y": -5.43,
+      "from_high": -8.7,
+      "from_low": 0.6,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.1,
+      "spark": [
+       1.1614,
+       1.1628,
+       1.1627,
+       1.1634,
+       1.161,
+       1.1594,
+       1.1549,
+       1.1538,
+       1.147,
+       1.1476,
+       1.148,
+       1.1465,
+       1.1448,
+       1.1382,
+       1.1375,
+       1.1378,
+       1.1373,
+       1.1341,
+       1.1327,
+       1.125,
+       1.1255,
+       1.1217,
+       1.1254,
+       1.1201,
+       1.1213,
+       1.1205,
+       1.116,
+       1.1204,
+       1.1195,
+       1.1213,
+       1.1225,
+       1.1216,
+       1.1227,
+       1.1235,
+       1.1221,
+       1.1218,
+       1.1174,
+       1.113,
+       1.1156,
+       1.1183,
+       1.1157,
+       1.1192,
+       1.1207,
+       1.1235,
+       1.1228,
+       1.1147,
+       1.1222,
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972
+      ]
+     },
+     {
+      "symbol": "GC=F",
+      "name": "Gold (Feinunze)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 3639.600098,
+      "date": "2026-11-27",
+      "change_1d": 2.94,
+      "change_1w": -1.25,
+      "change_1m": -10.17,
+      "change_ytd": -16.16,
+      "change_1y": -14.46,
+      "from_high": -31.6,
+      "from_low": 3.5,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 1.8,
+      "spark": [
+       4539.9,
+       4476.6,
+       4439.0,
+       4460.7,
+       4407.3,
+       4408.9,
+       4351.9,
+       4332.8,
+       4387.5,
+       4399.7,
+       4424.9,
+       4383.9,
+       4376.4,
+       4318.4,
+       4298.0,
+       4321.2,
+       4168.4,
+       4179.7,
+       4186.7,
+       4202.3,
+       4162.3,
+       4156.8,
+       4187.1,
+       4140.7,
+       4157.0,
+       4216.3,
+       4190.6,
+       4177.3,
+       4107.9,
+       4170.1,
+       4181.1,
+       4160.1,
+       4142.6,
+       4150.0,
+       4060.4,
+       4007.9,
+       4038.4,
+       4074.6,
+       4051.6,
+       4031.4,
+       3898.9,
+       3969.6,
+       3940.4,
+       4073.0,
+       4113.5,
+       4074.9,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.9,
+       3685.5,
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent-Öl (Barrel)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 95.440002,
+      "date": "2026-11-27",
+      "change_1d": 0.88,
+      "change_1w": 3.76,
+      "change_1m": -17.24,
+      "change_ytd": 56.84,
+      "change_1y": 51.01,
+      "from_high": -19.4,
+      "from_low": 62.0,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.3,
+      "spark": [
+       95.52,
+       96.28,
+       97.92,
+       101.21,
+       107.63,
+       104.61,
+       105.68,
+       108.75,
+       105.83,
+       104.82,
+       103.87,
+       100.34,
+       99.25,
+       103.08,
+       106.6,
+       104.32,
+       105.28,
+       102.59,
+       103.53,
+       102.31,
+       102.25,
+       100.32,
+       100.58,
+       100.2,
+       104.28,
+       104.72,
+       106.65,
+       105.69,
+       106.06,
+       105.92,
+       109.86,
+       109.55,
+       108.79,
+       108.82,
+       113.17,
+       116.72,
+       115.81,
+       113.88,
+       115.32,
+       114.88,
+       117.64,
+       104.77,
+       103.6,
+       94.62,
+       98.29,
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "US-Anleihe 10 Jahre (Rendite)",
+      "kind": "yield",
+      "unit": "%",
+      "decimals": 2,
+      "price": 4.936,
+      "date": "2026-11-27",
+      "change_1d": 0.09,
+      "change_1w": -0.12,
+      "change_1m": -0.11,
+      "change_ytd": 0.77,
+      "change_1y": 0.92,
+      "from_high": -7.1,
+      "from_low": 24.6,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": null,
+      "spark": [
+       4.762,
+       4.784,
+       4.806,
+       4.837,
+       4.944,
+       4.975,
+       4.961,
+       4.996,
+       5.006,
+       4.947,
+       4.998,
+       4.963,
+       4.968,
+       5.114,
+       5.162,
+       5.184,
+       5.24,
+       5.255,
+       5.293,
+       5.237,
+       5.277,
+       5.311,
+       5.269,
+       5.277,
+       5.231,
+       5.244,
+       5.24,
+       5.217,
+       5.19,
+       5.089,
+       5.098,
+       5.136,
+       5.117,
+       5.146,
+       4.953,
+       4.988,
+       4.986,
+       4.993,
+       5.045,
+       4.989,
+       4.929,
+       4.894,
+       4.952,
+       4.894,
+       4.837,
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936
+      ]
+     },
+     {
+      "symbol": "BTC-EUR",
+      "name": "Bitcoin",
+      "kind": "price",
+      "unit": "€",
+      "decimals": 0,
+      "price": 54194.820312,
+      "date": "2026-11-29",
+      "change_1d": -0.92,
+      "change_1w": -3.43,
+      "change_1m": -20.25,
+      "change_ytd": -27.34,
+      "change_1y": -30.82,
+      "from_high": -29.5,
+      "from_low": 5.6,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.5,
+      "spark": [
+       73765.0,
+       75437.0,
+       75059.0,
+       75299.0,
+       76833.0,
+       76473.0,
+       76031.0,
+       74352.0,
+       72842.0,
+       73673.0,
+       74009.0,
+       74684.0,
+       73266.0,
+       74184.0,
+       72858.0,
+       73258.0,
+       72517.0,
+       72413.0,
+       73057.0,
+       72995.0,
+       73882.0,
+       74784.0,
+       72463.0,
+       72376.0,
+       72109.0,
+       71341.0,
+       71603.0,
+       72624.0,
+       72849.0,
+       69551.0,
+       68899.0,
+       69141.0,
+       70136.0,
+       68504.0,
+       69016.0,
+       71568.0,
+       67637.0,
+       67956.0,
+       67957.0,
+       66908.0,
+       67030.0,
+       66007.0,
+       66669.0,
+       64566.0,
+       61912.0,
+       58174.0,
+       59236.0,
+       58967.0,
+       59034.0,
+       57408.0,
+       56441.0,
+       53586.0,
+       54790.0,
+       55745.0,
+       56117.0,
+       54505.0,
+       55038.0,
+       55147.0,
+       54700.0,
+       54195.0
+      ]
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "symbol": "AAPL",
+    "name": "Apple",
+    "unit": "$",
+    "decimals": 2,
+    "price": 358.540009,
+    "change_1d": 0.83,
+    "change_1w": 2.67,
+    "change_1m": 4.28,
+    "change_ytd": 31.88,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Technik",
+    "score": 4.9,
+    "reasons": [
+     "Neues Jahreshoch",
+     "In 4 Artikeln von heute erwähnt"
+    ],
+    "mentions": 4,
+    "stories": [
+     {
+      "title": "Rechtsstreit mit Apple: OpenAI reicht Gegenklage ein",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+     }
+    ]
+   },
+   {
+    "symbol": "TSLA",
+    "name": "Tesla",
+    "unit": "$",
+    "decimals": 2,
+    "price": 400.0,
+    "change_1d": 5.22,
+    "change_1w": 6.83,
+    "change_1m": -1.04,
+    "change_ytd": -11.06,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Autos",
+    "score": 4.21,
+    "reasons": [
+     "Kurssprung von +5,2 % an einem Handelstag",
+     "In 1 Artikel von heute erwähnt"
+    ],
+    "mentions": 1,
+    "stories": []
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "unit": "$",
+    "decimals": 2,
+    "price": 172.169998,
+    "change_1d": 5.24,
+    "change_1w": 12.03,
+    "change_1m": -12.52,
+    "change_ytd": -3.14,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Software",
+    "score": 2.62,
+    "reasons": [
+     "Kurssprung von +5,2 % an einem Handelstag"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "HAG.DE",
+    "name": "Hensoldt",
+    "unit": "€",
+    "decimals": 2,
+    "price": 83.220001,
+    "change_1d": 4.84,
+    "change_1w": 10.78,
+    "change_1m": -5.0,
+    "change_ytd": 13.38,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Rüstung",
+    "score": 2.42,
+    "reasons": [
+     "Kurssprung von +4,8 % an einem Handelstag"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 150.490005,
+    "change_1d": 0.8,
+    "change_1w": 3.09,
+    "change_1m": -30.13,
+    "change_ytd": -19.31,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Halbleiter",
+    "score": 2.01,
+    "reasons": [
+     "−30,1 % in einem Monat"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "unit": "€",
+    "decimals": 2,
+    "price": 791.099976,
+    "change_1d": 3.32,
+    "change_1w": 14.09,
+    "change_1m": -24.53,
+    "change_ytd": -49.32,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Rüstung",
+    "score": 1.64,
+    "reasons": [
+     "−24,5 % in einem Monat"
+    ],
+    "mentions": 0,
+    "stories": []
+   }
+  ],
+  "companies": [
+   {
+    "symbol": "AIR.PA",
+    "name": "Airbus",
+    "unit": "€",
+    "decimals": 2,
+    "price": 195.720001,
+    "change_1d": 0.97,
+    "change_1w": 3.03,
+    "change_1m": -0.32,
+    "change_ytd": -1.35,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Luftfahrt"
+   },
+   {
+    "symbol": "BABA",
+    "name": "Alibaba",
+    "unit": "$",
+    "decimals": 2,
+    "price": 89.68,
+    "change_1d": 3.96,
+    "change_1w": 7.65,
+    "change_1m": -11.17,
+    "change_ytd": -38.82,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "ALV.DE",
+    "name": "Allianz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 463.399994,
+    "change_1d": 0.87,
+    "change_1w": 2.57,
+    "change_1m": 5.41,
+    "change_ytd": 18.67,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet (Google)",
+    "unit": "$",
+    "decimals": 2,
+    "price": 274.959991,
+    "change_1d": 0.68,
+    "change_1w": 0.84,
+    "change_1m": -15.37,
+    "change_ytd": -12.15,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "AMZN",
+    "name": "Amazon",
+    "unit": "$",
+    "decimals": 2,
+    "price": 254.119995,
+    "change_1d": 3.96,
+    "change_1w": -1.26,
+    "change_1m": -0.19,
+    "change_ytd": 10.09,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Handel & Cloud"
+   },
+   {
+    "symbol": "AAPL",
+    "name": "Apple",
+    "unit": "$",
+    "decimals": 2,
+    "price": 358.540009,
+    "change_1d": 0.83,
+    "change_1w": 2.67,
+    "change_1m": 4.28,
+    "change_ytd": 31.88,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Technik"
+   },
+   {
+    "symbol": "ASML.AS",
+    "name": "ASML",
+    "unit": "€",
+    "decimals": 2,
+    "price": 1198.0,
+    "change_1d": 2.55,
+    "change_1w": 2.57,
+    "change_1m": -20.39,
+    "change_ytd": 30.02,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "BA.L",
+    "name": "BAE Systems",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 1929.0,
+    "change_1d": 1.74,
+    "change_1w": 6.34,
+    "change_1m": -6.81,
+    "change_ytd": 12.54,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "BAS.DE",
+    "name": "BASF",
+    "unit": "€",
+    "decimals": 2,
+    "price": 50.540001,
+    "change_1d": 0.8,
+    "change_1w": 2.39,
+    "change_1m": -5.23,
+    "change_ytd": 13.75,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Chemie"
+   },
+   {
+    "symbol": "BAYN.DE",
+    "name": "Bayer",
+    "unit": "€",
+    "decimals": 2,
+    "price": 52.860001,
+    "change_1d": 0.08,
+    "change_1w": -0.94,
+    "change_1m": 10.22,
+    "change_ytd": 42.83,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "BMW.DE",
+    "name": "BMW",
+    "unit": "€",
+    "decimals": 2,
+    "price": 58.66,
+    "change_1d": 1.63,
+    "change_1w": 9.73,
+    "change_1m": 1.7,
+    "change_ytd": -37.02,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "unit": "$",
+    "decimals": 2,
+    "price": 312.339996,
+    "change_1d": 3.82,
+    "change_1w": -9.9,
+    "change_1m": -11.22,
+    "change_ytd": -9.75,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "1211.HK",
+    "name": "BYD",
+    "unit": "HK$",
+    "decimals": 2,
+    "price": 59.0,
+    "change_1d": 3.69,
+    "change_1w": -5.37,
+    "change_1m": -14.06,
+    "change_ytd": -37.96,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "DBK.DE",
+    "name": "Deutsche Bank",
+    "unit": "€",
+    "decimals": 2,
+    "price": 30.379999,
+    "change_1d": 1.9,
+    "change_1w": 4.29,
+    "change_1m": -2.49,
+    "change_ytd": -8.25,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "DTE.DE",
+    "name": "Deutsche Telekom",
+    "unit": "€",
+    "decimals": 2,
+    "price": 27.32,
+    "change_1d": 0.63,
+    "change_1w": 3.72,
+    "change_1m": 6.64,
+    "change_ytd": -1.23,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Telekommunikation"
+   },
+   {
+    "symbol": "DHL.DE",
+    "name": "DHL Group",
+    "unit": "€",
+    "decimals": 2,
+    "price": 57.5,
+    "change_1d": 0.98,
+    "change_1w": 0.7,
+    "change_1m": -2.21,
+    "change_ytd": 23.05,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Logistik"
+   },
+   {
+    "symbol": "LLY",
+    "name": "Eli Lilly",
+    "unit": "$",
+    "decimals": 2,
+    "price": 1392.380005,
+    "change_1d": 0.01,
+    "change_1w": 3.05,
+    "change_1m": 8.08,
+    "change_ytd": 29.56,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "HAG.DE",
+    "name": "Hensoldt",
+    "unit": "€",
+    "decimals": 2,
+    "price": 83.220001,
+    "change_1d": 4.84,
+    "change_1w": 10.78,
+    "change_1m": -5.0,
+    "change_ytd": 13.38,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "IFX.DE",
+    "name": "Infineon",
+    "unit": "€",
+    "decimals": 2,
+    "price": 43.490002,
+    "change_1d": 2.68,
+    "change_1w": -4.29,
+    "change_1m": -19.48,
+    "change_ytd": 15.27,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase",
+    "unit": "$",
+    "decimals": 2,
+    "price": 322.959991,
+    "change_1d": 1.96,
+    "change_1w": 0.86,
+    "change_1m": -4.82,
+    "change_ytd": 0.23,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "LMT",
+    "name": "Lockheed Martin",
+    "unit": "$",
+    "decimals": 2,
+    "price": 605.880005,
+    "change_1d": 1.11,
+    "change_1w": 5.95,
+    "change_1m": -3.79,
+    "change_ytd": 25.27,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "MBG.DE",
+    "name": "Mercedes-Benz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 38.950001,
+    "change_1d": 0.67,
+    "change_1w": 3.54,
+    "change_1m": -4.44,
+    "change_ytd": -35.16,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "META",
+    "name": "Meta",
+    "unit": "$",
+    "decimals": 2,
+    "price": 628.960022,
+    "change_1d": 3.13,
+    "change_1w": 5.49,
+    "change_1m": 2.69,
+    "change_ytd": -4.72,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft",
+    "unit": "$",
+    "decimals": 2,
+    "price": 492.850006,
+    "change_1d": 0.6,
+    "change_1w": -1.09,
+    "change_1m": -7.19,
+    "change_ytd": 1.91,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Software"
+   },
+   {
+    "symbol": "MUV2.DE",
+    "name": "Munich Re",
+    "unit": "€",
+    "decimals": 2,
+    "price": 585.400024,
+    "change_1d": -0.64,
+    "change_1w": 0.93,
+    "change_1m": 5.21,
+    "change_ytd": 4.13,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "NOVO-B.CO",
+    "name": "Novo Nordisk",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 280.600006,
+    "change_1d": 1.21,
+    "change_1w": 6.09,
+    "change_1m": 7.78,
+    "change_ytd": -13.73,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 150.490005,
+    "change_1d": 0.8,
+    "change_1w": 3.09,
+    "change_1m": -30.13,
+    "change_ytd": -19.31,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "unit": "$",
+    "decimals": 2,
+    "price": 172.169998,
+    "change_1d": 5.24,
+    "change_1w": 12.03,
+    "change_1m": -12.52,
+    "change_ytd": -3.14,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Software"
+   },
+   {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "unit": "€",
+    "decimals": 2,
+    "price": 791.099976,
+    "change_1d": 3.32,
+    "change_1w": 14.09,
+    "change_1m": -24.53,
+    "change_ytd": -49.32,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "SAP.DE",
+    "name": "SAP",
+    "unit": "€",
+    "decimals": 2,
+    "price": 195.639999,
+    "change_1d": 0.77,
+    "change_1w": 6.51,
+    "change_1m": -6.35,
+    "change_ytd": -6.1,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Software"
+   },
+   {
+    "symbol": "SHEL.L",
+    "name": "Shell",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 3643.0,
+    "change_1d": 0.54,
+    "change_1w": 1.92,
+    "change_1m": -9.78,
+    "change_ytd": 32.96,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Öl & Gas"
+   },
+   {
+    "symbol": "SIE.DE",
+    "name": "Siemens",
+    "unit": "€",
+    "decimals": 2,
+    "price": 252.600006,
+    "change_1d": 0.92,
+    "change_1w": -0.81,
+    "change_1m": -7.73,
+    "change_ytd": 5.62,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Industrie"
+   },
+   {
+    "symbol": "ENR.DE",
+    "name": "Siemens Energy",
+    "unit": "€",
+    "decimals": 2,
+    "price": 119.18,
+    "change_1d": 1.86,
+    "change_1w": 0.73,
+    "change_1m": -12.55,
+    "change_ytd": -1.01,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Energietechnik"
+   },
+   {
+    "symbol": "TSLA",
+    "name": "Tesla",
+    "unit": "$",
+    "decimals": 2,
+    "price": 400.0,
+    "change_1d": 5.22,
+    "change_1w": 6.83,
+    "change_1m": -1.04,
+    "change_ytd": -11.06,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "TSM",
+    "name": "TSMC",
+    "unit": "$",
+    "decimals": 2,
+    "price": 353.339996,
+    "change_1d": 3.21,
+    "change_1w": 0.36,
+    "change_1m": -19.61,
+    "change_ytd": 16.27,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "VWS.CO",
+    "name": "Vestas",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 170.449997,
+    "change_1d": 1.46,
+    "change_1w": -1.73,
+    "change_1m": -11.36,
+    "change_ytd": -1.7,
+    "trend": "uneinheitlich",
+    "date": "2026-11-27",
+    "sector": "Windkraft"
+   },
+   {
+    "symbol": "VOW3.DE",
+    "name": "Volkswagen",
+    "unit": "€",
+    "decimals": 2,
+    "price": 68.599998,
+    "change_1d": 0.53,
+    "change_1w": 9.55,
+    "change_1m": -2.28,
+    "change_ytd": -33.75,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-27",
+    "sector": "Autos"
+   }
+  ],
+  "trends": [
+   {
+    "id": "ki",
+    "label": "Künstliche Intelligenz",
+    "mentions": 8,
+    "average": 15.0,
+    "direction": "weniger als üblich",
+    "basket_1w": 1.7,
+    "basket_1m": -14.6,
+    "members": [
+     {
+      "name": "Nvidia",
+      "change_1m": -30.13
+     },
+     {
+      "name": "Microsoft",
+      "change_1m": -7.19
+     },
+     {
+      "name": "Alphabet (Google)",
+      "change_1m": -15.37
+     },
+     {
+      "name": "Broadcom",
+      "change_1m": -11.22
+     },
+     {
+      "name": "TSMC",
+      "change_1m": -19.61
+     },
+     {
+      "name": "Palantir",
+      "change_1m": -12.52
+     },
+     {
+      "name": "SAP",
+      "change_1m": -6.35
+     }
+    ],
+    "stories": [
+     {
+      "title": "Rechtsstreit mit Apple: OpenAI reicht Gegenklage ein",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+     },
+     {
+      "title": "Anthropic bestreitet, dass Claude „zur Sabotagearbeit ausgebildet ist",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+     }
+    ]
+   },
+   {
+    "id": "ruestung",
+    "label": "Rüstung & Verteidigung",
+    "mentions": 4,
+    "average": 7.6,
+    "direction": "weniger als üblich",
+    "basket_1w": 9.3,
+    "basket_1m": -10.0,
+    "members": [
+     {
+      "name": "Rheinmetall",
+      "change_1m": -24.53
+     },
+     {
+      "name": "Hensoldt",
+      "change_1m": -5.0
+     },
+     {
+      "name": "BAE Systems",
+      "change_1m": -6.81
+     },
+     {
+      "name": "Lockheed Martin",
+      "change_1m": -3.79
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "krypto",
+    "label": "Krypto",
+    "mentions": 1,
+    "average": 1.0,
+    "direction": "etwa wie üblich",
+    "basket_1w": -3.4,
+    "basket_1m": -20.2,
+    "members": [
+     {
+      "name": "Bitcoin",
+      "change_1m": -20.25
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "handel",
+    "label": "Handel & Zölle",
+    "mentions": 5,
+    "average": 4.0,
+    "direction": "etwa wie üblich",
+    "basket_1w": 5.6,
+    "basket_1m": -1.2,
+    "members": [
+     {
+      "name": "Volkswagen",
+      "change_1m": -2.28
+     },
+     {
+      "name": "Mercedes-Benz",
+      "change_1m": -4.44
+     },
+     {
+      "name": "BMW",
+      "change_1m": 1.7
+     },
+     {
+      "name": "BASF",
+      "change_1m": -5.23
+     },
+     {
+      "name": "Apple",
+      "change_1m": 4.28
+     }
+    ],
+    "stories": [
+     {
+      "title": "Autoimporte steigen inmitten mangelnder Klarheit über Autopolitik",
+      "url": "https://www.dawn.com/news/2047770/car-imports-surge-amid-lack-of-clarity-on-auto-policy"
+     },
+     {
+      "title": "Kinnow-Export beginnt",
+      "url": "https://www.dawn.com/news/2047763/kinnow-exports-begin"
+     }
+    ]
+   },
+   {
+    "id": "chips",
+    "label": "Chips & Halbleiter",
+    "mentions": 0,
+    "average": 2.1,
+    "direction": "weniger als üblich",
+    "basket_1w": -1.6,
+    "basket_1m": -20.2,
+    "members": [
+     {
+      "name": "Nvidia",
+      "change_1m": -30.13
+     },
+     {
+      "name": "Broadcom",
+      "change_1m": -11.22
+     },
+     {
+      "name": "TSMC",
+      "change_1m": -19.61
+     },
+     {
+      "name": "ASML",
+      "change_1m": -20.39
+     },
+     {
+      "name": "Infineon",
+      "change_1m": -19.48
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "energie",
+    "label": "Öl",
+    "mentions": 1,
+    "average": 1.2,
+    "direction": "etwa wie üblich",
+    "basket_1w": 2.8,
+    "basket_1m": -13.5,
+    "members": [
+     {
+      "name": "Shell",
+      "change_1m": -9.78
+     },
+     {
+      "name": "Brent-Öl (Barrel)",
+      "change_1m": -17.24
+     }
+    ],
+    "stories": [
+     {
+      "title": "Govt sucht flache Rs3.04 pro Einheit Kraftstoffkostenanpassung für Oct-Dec",
+      "url": "https://www.dawn.com/news/2047674/govt-seeks-flat-rs304-per-unit-fuel-cost-adjustment-for-oct-dec"
+     }
+    ]
+   }
+  ],
+  "failed": []
+ }
+}
