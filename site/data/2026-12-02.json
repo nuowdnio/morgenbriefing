@@ -1,0 +1,4085 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T05:49:47.844028+00:00",
+ "window_hours": 24,
+ "top_count": 5,
+ "translator": "Argos Translate",
+ "embedder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "warnings": [],
+ "topics": [
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "europa",
+   "label": "Europa"
+  },
+  {
+   "id": "weltpolitik",
+   "label": "Weltpolitik"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft & Finanzen"
+  },
+  {
+   "id": "wissenschaft",
+   "label": "Wissenschaft"
+  },
+  {
+   "id": "technologie",
+   "label": "Technologie & KI"
+  },
+  {
+   "id": "klima",
+   "label": "Klima & Umwelt"
+  },
+  {
+   "id": "gesundheit",
+   "label": "Gesundheit"
+  },
+  {
+   "id": "kultur",
+   "label": "Kultur"
+  },
+  {
+   "id": "sport",
+   "label": "Sport"
+  }
+ ],
+ "stories": [
+  {
+   "rank": 1,
+   "topic": "wirtschaft",
+   "title": "US-Investor Warren Buffett ist tot",
+   "summary": [
+    "Warren Buffett ist im Alter von 96 Jahren gestorben.",
+    "Das teilte seine Firma Berkshire Hathaway mit.",
+    "Buffetts Berkshire-Imperium war aus einer kleinen Textilfirma entstanden."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 6,
+   "region_count": 6,
+   "published": "2026-12-02T04:32:49+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/warren-buffett-gestorben-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss"
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-warren-buffett-legendary-investor-who-built-berkshire-hathaway-dies-at-96/"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048503/warren-buffet-billionaire-investor-and-philanthropist-dies-at-96"
+    },
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss",
+     "title": "Warren Buffett, US-Investor, der Berkshire Hathaway gebaut hat, stirbt mit 96 Jahren",
+     "text": [
+      "Der legendäre Geschäftsmann schlug den Markt seit Jahrzehnten mit seiner langsamen und stetigen Philosophie."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-warren-buffett-legendary-investor-who-built-berkshire-hathaway-dies-at-96/",
+     "title": "Warren Buffett, legendärer Investor, der Berkshire Hathaway gebaut hat, stirbt mit 96 Jahren",
+     "text": [
+      "Berkshire Hathaway sagte am Dienstag, dass Warren Buffett, der Milliardär, dessen bemerkenswerte Investitionsbilanz ihn zu einer der berühmtesten Persönlichkeiten der Finanzgeschichte gemacht hat, im Alter von 96 Jahren gestorben ist."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96",
+     "title": "Investing Legend und Milliardär Philantropist Warren Buffett stirbt im Alter von 96 Jahren",
+     "text": [
+      "Bekannt als das \"Orakel von Omaha\", verbrachte Buffett mehr als sechs Jahrzehnte damit, Berkshire Hathaway zu einem weitläufigen Konglomerat im Wert von etwa 1 Billion Dollar zu bauen.",
+      "Forbes schätzte sein persönliches Vermögen am Dienstag auf 157,5 Milliarden Dollar."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048503/warren-buffet-billionaire-investor-and-philanthropist-dies-at-96",
+     "title": "Warren Buffet, Milliardär Investor und Philanthrop, stirbt mit 96 Jahren",
+     "text": [
+      "Tribute flossen von Corporate America für Warren Buffett ein, den Milliardär-Investor und Philanthropen, der Berkshire Hathaway baute und dessen bemerkenswerte Investitionsbilanz ihn zu einer der berühmtesten Figuren der Finanzgeschichte machte.",
+      "Bekannt als das \"Orakel von Omaha\", nach der Stadt Nebraska, in der er geboren wurde und lebte, verwandelte Buffett Berkshire von einem kämpfenden Textilunternehmen in ein 1,2 Billionen Dollar teures Konglomerat, das einen Großteil der amerikanischen Wirtschaft umspannte.",
+      "Er hat sich auch einen Ruf als kluger Value-Investor aufgebaut, mit einem unerschütterlichen Glauben an sein Land und seine Zukunft.",
+      "Buffett starb friedlich am Dienstag im Alter von 96 Jahren, sagte Berkshire."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "url": "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "title": "Warren Buffett, der berühmteste Investor der Welt, stirbt mit 96 Jahren",
+     "text": [
+      "Der US-Milliardär Warren Buffett, der als einer der erfolgreichsten Investoren der Geschichte gilt und als \"Oracle of Omaha\" bekannt ist, starb am Dienstag im Alter von 96 Jahren, sagte Berkshire Hathaway, das Konglomerat, das er zu einer der wertvollsten Geschäftsgruppen der Welt machte.",
+      "Nach Angaben des Unternehmens sei er \"friedlich verstorben\"."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "topic": "weltpolitik",
+   "title": "Oscar-Preisträger Michael Caine gestorben",
+   "summary": [
+    "Der zweifache Oscar-Preisträger starb im Alter von 93 Jahren.",
+    "Er stand bis ins hohe Alter vor der Kamera.",
+    "Der britische Schauspieler Michael Caine ist tot."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 4,
+   "region_count": 4,
+   "published": "2026-12-02T02:55:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/panorama/prominente/michael-caine-schauspieler-tot-100.html"
+    },
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/02/michael-caine-two-time-oscar-winning-british-actor-dies-at-93?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-01-michael-caine-the-cockney-who-conquered-hollywood-dies-at-93/"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048360/michael-caine-the-cockney-who-conquered-hollywood-dies-at-93-independent-reports"
+    }
+   ],
+   "details": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "url": "https://en.mercopress.com/2026/12/02/michael-caine-two-time-oscar-winning-british-actor-dies-at-93?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "title": "Michael Caine, zweifacher Oscar-prämierter britischer Schauspieler, stirbt mit 93 Jahren",
+     "text": [
+      "Der britische Schauspieler Michael Caine, zweifacher Oscar-Gewinner und eine der großen Filmfiguren des vergangenen Jahrhunderts, starb am Dienstag in seinem Haus in London im Alter von 93 Jahren, sagte seine Familie."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-01-michael-caine-the-cockney-who-conquered-hollywood-dies-at-93/",
+     "title": "Michael Caine, der Cockney, der Hollywood eroberte, stirbt mit 93 Jahren",
+     "text": [
+      "LONDON, 1. Dezember (Reuters) - Michael Caine, ein Superstar aus den Slums von London, der das verrottende britische Klassensystem mit einem lakonischen Charme durchbrach, der die soziale Revolution der 1960er Jahre elektrisierte, ist gestorben.",
+      "Er war 93."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048360/michael-caine-the-cockney-who-conquered-hollywood-dies-at-93-independent-reports",
+     "title": "Michael Caine, der Cockney, der Hollywood eroberte, stirbt mit 93 Jahren, berichtet Independent",
+     "text": [
+      "Michael Caine, ein Superstar aus den Slums von London, der mit einem lakonischen Charme, der die soziale Revolution der 1960er Jahre elektrisierte, das verrottende britische Klassensystem durchbrach, ist gestorben, berichtete die Zeitung Independent am Dienstag.",
+      "Er war 93.",
+      "Der Independent zitierte ein Familienstatement, in dem es heißt: \"Mit großer Trauer teilen wir die Nachricht, dass Sir Michael Caine heute Morgen friedlich gestorben ist, wie er es sich gewünscht hätte; zu Hause, umgeben von seiner Familie - seiner geliebten Frau Shakira, seinen Kindern und Enkeln, die er alle so sehr liebte.\""
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "topic": "europa",
+   "title": "Brandanschläge im Westjordanland: Kirche verurteilt Anschläge auf Gotteshäuser",
+   "summary": [
+    "Drei Kirchen und Klöster sind im Westjordanland angegriffen worden, Gebäude und Autos wurden in Brand gesetzt.",
+    "Unter Verdacht stehen israelische Siedler."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 3,
+   "published": "2026-12-02T01:44:29+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Brandanschlaege-auf-Kirchen-im-Westjordanland/!6234876/"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
+     "title": "Israelische Siedlerangriffe auf Kirchen im Westjordanland entfachen Aufschrei",
+     "text": [
+      "Israelische Siedler setzten drei Kirchen in Brand, zerschlugen Weihnachtsdekorationen und sprühten antichristliche Slogans, in einer Reihe von Angriffen am Dienstag in der Westbank, die einstimmig von israelischen Politikern sowie dem US-Botschafter verurteilt wurden.",
+      "Die nächtlichen Angriffe, die zu Beginn der christlichen Adventszeit stattfanden, die zu Weihnachten führte, kommen als Siedlergewalt gegen Palästinenser im von Israel besetzten Gebiet zunimmt, wobei die Täter sehr selten zur Rechenschaft gezogen werden.",
+      "Die Gewalt am Dienstag zog eine relativ seltene Rüge vom israelischen Hausmeister, Premierminister Benjamin Netanjahu, der die Strafverfolgungsbehörden aufforderte, die Verantwortlichen für die \"schweren Verbrechen\" aufzuspüren."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank",
+     "title": "Israelische Siedler setzten Kirchen und Priesterfahrzeug im besetzten Westjordanland in Brand",
+     "text": [
+      "Die Angriffe kamen nur wenige Tage, nachdem Großbritannien und Australien Sanktionen gegen acht israelische Unternehmen angekündigt hatten, die an Siedlungen im Westjordanland beteiligt waren."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "topic": "technologie",
+   "title": "Nvidia-Chef Huang: Keine sensiblen Informationen verraten",
+   "summary": [
+    "Nvidia-Chef Jensen Huang bestreitet, sensible Informationen weitergegeben zu haben.",
+    "Nvidia-Chef Jensen Huang muss vor dem US-Kongress Rede und Antwort stehen.",
+    "Optimistische Aussagen der Finanzchefin ließen die Aktie an der Wall Street steigen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 5,
+   "region_count": 4,
+   "published": "2026-12-01T23:45:58+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/huang-nvidia-anhoerung-us-kongress-100.html"
+    },
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/01/jensen-huang-tells-congress-he-does-not-believe-he-gave-sensitive-information-to-alleged-chinese-spy?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048354/nvidias-huang-tells-congress-he-did-not-believe-alice-huang-was-a-chinese-intelligence-operative"
+    },
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/kongress-anhoerung-huang-will-geliebter-keine-geheimnisse-verraten-haben-2612-215873.html"
+    },
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+    }
+   ],
+   "details": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "url": "https://en.mercopress.com/2026/12/01/jensen-huang-tells-congress-he-does-not-believe-he-gave-sensitive-information-to-alleged-chinese-spy?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "title": "Jensen Huang sagt dem Kongress, er glaube nicht, dass er angeblichen chinesischen Spionen sensible Informationen gegeben habe",
+     "text": [
+      "Nvidia-Chef Jensen Huang sagte am Dienstag, er glaube nicht, dass er sensible Informationen über das Unternehmen an Alice Huang weitergegeben habe, eine ehemalige Führungskraft eines Nvidia-Kunden, der beschuldigt wurde, mit dem chinesischen Geheimdienst zusammenzuarbeiten, mit dem er eine außereheliche Affäre hatte.",
+      "Er tat dies in einer schriftlichen Erklärung, bevor er hinter verschlossenen Türen vor zwei US-Kongressausschüssen erschien, die untersuchten, ob die fortschrittlichen Chips des Unternehmens in China landeten."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048354/nvidias-huang-tells-congress-he-did-not-believe-alice-huang-was-a-chinese-intelligence-operative",
+     "title": "Huang von Nvidia sagt dem Kongress, er glaube nicht, dass Alice Huang ein chinesischer Geheimdienstler war",
+     "text": [
+      "Nvidia-Chef Jensen Huang sagte dem Kongress am Dienstag, er glaube nicht, dass er während einer Affäre mit einem mutmaßlichen chinesischen Spion Geheimnisse verraten habe, in einem Skandal, der eines der wertvollsten Unternehmen der Welt aufwirbelte und Fragen zur nationalen Sicherheit der USA aufwarf.",
+      "Huang, der einen Anzug und eine Krawatte trug, anstatt seine Unterschrift kurze Lederjacke, betrat das Kapitol durch eine Reihe von Reportern und reagierte nicht auf schreiende Fragen.",
+      "Aber in vorveröffentlichten Bemerkungen an den Gesetzgeber bestand der 63-Jährige darauf, dass er die Sicherheitsinteressen der USA während der Affäre mit der angeblichen chinesischen Geheimdienstagentin Alice Huang, die keine Verwandte ist, nicht beschädigt habe."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+     "title": "Der sich entfaltende Jensen Huang-Skandal: eine Zeitleiste",
+     "text": [
+      "Unsere aktualisierte Zeitleiste von dem, was seit dem Rücktritt und der Wiedereinstellung von Nvidia-Mitbegründer und CEO Jensen Huang passiert ist."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "url": "https://www.golem.de/news/kongress-anhoerung-huang-will-geliebter-keine-geheimnisse-verraten-haben-2612-215873.html",
+     "title": "Kongress-Anhörung: Huang will Geliebter keine Geheimnisse verraten haben",
+     "text": [
+      "Zuvor hat er ein Statement zu seiner Affäre verbreitet."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+     "title": "Huang verteidigt China-Chip-Strategie, bestreitet nationale Sicherheitsverletzungen",
+     "text": [
+      "Nvidia CEO Jensen Huang verteidigte den Verkauf von KI-Chips an China in einer Zeugenaussage des Kongresses, leugnete Exportkontrollverletzungen und sprach seine Beziehung zu einem mutmaßlichen chinesischen Geheimdienst im Rahmen einer nationalen Sicherheitsüberprüfung an."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "topic": "weltpolitik",
+   "title": "US-Haus verabschiedet Gesetzentwurf, um weitere Veröffentlichungen von Epstein-Dateien zu erzwingen",
+   "summary": [
+    "WASHINGTON, 1. Dezember (Reuters) - Das US-Repräsentantenhaus verabschiedete am Dienstag ein Gesetz, um die Veröffentlichung weiterer Dateien im Zusammenhang mit dem verstorbenen verurteilten Sexualstraftäter Jeffrey Epstein zu erzwingen und einen Kampf zu erneuern, der die Regierung von Präsident Donald Trump verfolgt hat.",
+    "Der Gesetzentwurf würde es Staatsanwälten und Opfern ermöglichen, die Bundesregierung für die Veröffentlichung weiterer Aufzeichnungen zu verklagen."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-02T04:42:19+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases?traffic_source=rss"
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-us-house-approves-bill-to-force-release-of-more-epstein-files/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-us-house-approves-bill-to-force-release-of-more-epstein-files/",
+     "title": "US-Haus genehmigt Gesetzentwurf, um die Veröffentlichung weiterer Epstein-Dateien zu erzwingen",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "topic": "weltpolitik",
+   "title": "Israel: Eisenkot kommt Regierungsbildung näher",
+   "summary": [
+    "Das Ende Netanjahus Amtszeit könnte näherrücken: Gadi Eisenkot verständigt sich mit wichtigen Partnern auf ein Bündnis.",
+    "Doch er braucht die Unterstützung weiterer Fraktionen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 3,
+   "published": "2026-12-02T00:32:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-regierungsbildung-eisenkot-netanjahu-100.html"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048347/israels-eisenkot-closer-to-ousting-netanyahu-after-clinching-key-coalition-deal"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048347/israels-eisenkot-closer-to-ousting-netanyahu-after-clinching-key-coalition-deal",
+     "title": "Israels Eisenkot ist näher dran, Netanjahu zu verdrängen, nachdem er einen wichtigen Koalitionsvertrag abgeschlossen hat",
+     "text": [
+      "Israels Gadi Eisenkot rückte am Dienstag näher an den Sturz von Premierminister Benjamin Netanjahu heran, nachdem er einen Deal mit einem wichtigen Partner in einer potenziellen Minderheitsregierung erzielt hatte, obwohl ihm immer noch keine Stimmen fehlen, um ein Vertrauensvotum im Parlament zu gewinnen und die Macht zu übernehmen.",
+      "Israels Präsident hat Eisenkot, einen ehemaligen Militärchef, mit dem Aufbau einer Koalitionsregierung nach einer nicht schlüssigen Wahl am 27. Oktober beauftragt.",
+      "Die Mitte-Rechts-Yashar-Partei von Eisenkot schloss einen Koalitionsvertrag mit der Gemeinsamen Partei, angeführt vom ehemaligen Premierminister Naftali Bennett.",
+      "Er hat bereits Koalitionsvereinbarungen mit dem rechten Israel Our Home und den linken Demokraten getroffen.",
+      "Bennetts Partei bestätigte später den Koalitionsvertrag."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says",
+     "title": "Israels Gadi Eisenkot stimmt Koalitionsabkommen mit wichtigen Partnern zu, sagt seine Yashar-Partei",
+     "text": [
+      "Präsident Isaac Herzog gab Eisenkot bis Sonntag, um eine Regierung zu bilden, obwohl er dann eine 14-tägige Verlängerung anbieten kann.",
+      "Eisenkot versprach, die Frist einzuhalten."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "topic": "weltpolitik",
+   "title": "UNO wirft Israel Kriegsverbrechen im Libanon vor",
+   "summary": [
+    "Israel weist den Bericht als \"parteiisch\" zurück.",
+    "Die UNO wirft Israel und der Hisbollah Kriegsverbrechen vor und fordert ein internationales Handeln."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 3,
+   "published": "2026-12-01T15:26:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-libanon-un-kriegsverbrechen-100.html"
+    },
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon"
+    }
+   ],
+   "details": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+     "title": "Die Vereinten Nationen glauben, dass Israel im Libanon Verbrechen gegen die Menschlichkeit begangen haben könnte",
+     "text": [
+      "Das UN-Menschenrechtsbüro sagt, es habe \"vernünftige Gründe für die Annahme\" gefunden, dass Israel seit März Kriegsverbrechen und Verbrechen gegen die Menschlichkeit im Libanon begangen habe."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon",
+     "title": "UN wirft Israel \"Verbrechen gegen die Menschlichkeit\" im Libanon vor",
+     "text": [
+      "Hisbollah zog Libanon im März mit Raketenbeschuss auf Israel in den Nahostkrieg, der mit massiven Luftangriffen und einer Bodeninvasion reagierte."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "topic": "technologie",
+   "title": "Kanadische Regierung entdeckt Verdacht auf KI-gestützten Cyberangriff",
+   "summary": [
+    "Die kanadische Regierung sagte, sie habe unbefugte Aktivitäten in ihren Netzwerken entdeckt, die offenbar künstliche Intelligenz-Tools beinhalten, und warnte davor, dass einige öffentliche Websites und Dienste offline gehen könnten.",
+    "Kanada ist das jüngste Land, das sich in den letzten Wochen mit einer Flut von KI-gesteuerten Cyberangriffen auseinandersetzt."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-01T15:18:24+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+    },
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+    }
+   ],
+   "details": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+     "title": "Kanada kann einige öffentliche Dienste offline nehmen nach AI-powered Hacks auf Regierungsabteilungen",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "topic": "weltpolitik",
+   "title": "US-Demokraten halten an Schumer fest: Drastischer Wandel vertagt",
+   "summary": [
+    "Die US-Demokraten haben Chuck Schumer zu ihrem Fraktionsvorsitzenden im Senat gewählt.",
+    "Die Demokraten wollen Trump künftig mehr entgegensetzen.",
+    "Doch mit Chuck Schumer wählen sie einen Mann, dem viele genau das nicht zutrauen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 3,
+   "published": "2026-12-01T18:55:00+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/US-Demokraten-halten-an-Schumer-fest/!6235029/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Sprecher-der-US-Demokraten-gewaehlt/!6235009/"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048358/chuck-schumer-defeats-leftist-challenge-to-lead-us-senate-democrats"
+    }
+   ],
+   "details": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+     "title": "Senatsdemokraten wählen Mehrheitsführer Und SCOTUS, um Gun Law Case zu wiegen",
+     "text": [
+      "Sen.",
+      "Chuck Schumer hat mehr öffentliche Unterstützung als Sen.",
+      "Chris Van Hollen vor der heutigen geheimen Abstimmung.",
+      "Und SCOTUS wiegt einen Fall auf die Rechte der Staaten in Bezug auf Entscheidungen über halbautomatische Waffen."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Sprecher-der-US-Demokraten-gewaehlt/!6235009/",
+     "title": "Sprecher der US-Demokraten gewählt: Chuck Schumer wird künftiger Mehrheitsführer im Senat",
+     "text": [
+      "Er soll den Weg für die Zeit nach Donald Trump ebnen."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048358/chuck-schumer-defeats-leftist-challenge-to-lead-us-senate-democrats",
+     "title": "Chuck Schumer besiegt linke Herausforderung, US-Senatsdemokraten zu führen",
+     "text": [
+      "Veteran US-Senator Chuck Schumer gewann am Dienstag eine weitere Amtszeit als demokratischer Führer und besiegte eine Herausforderung des linken Chris Van Hollen, während die Partei sich damit auseinandersetzt, wie sie ihre neu gewonnene Macht gegen Präsident Donald Trump einsetzen kann.",
+      "Die Demokraten wählten den 76-jährigen New Yorker in einer geheimen Abstimmung, ihrer ersten umstrittenen Senatswahl in mehr als drei Jahrzehnten, nach einem Erdrutsch, der der Partei die Kontrolle über beide Kammern des Kongresses übergab.",
+      "Das Ergebnis stellt einen Sieg für die Kontinuität über die Forderungen nach Veränderungen von der Linken der Partei dar, da sich die Demokraten darauf vorbereiten, ihre Agenda während der letzten zwei Jahre von Trump im Weißen Haus zu verfolgen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "topic": "weltpolitik",
+   "title": "Godzilla Minus Zeros monströses Ausmaß und emotionale Einsätze beweisen, dass dieses Biest immer noch Biss hat",
+   "summary": [
+    "Nach seinem oscar-prämierten 2023-vorgänger sieht godzilla minus zero das ikonische titular kaiju - oder \"seltsames tier\" - einem albtraumhaften feind gegenüber, während die menschheit versucht, den katastrophalen kampf zu überleben."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T05:30:00+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-godzilla-minus-zeros-monstrous-scale-and-emotional-stakes-prove-this-beast-still-has-bite/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 11,
+   "topic": "weltpolitik",
+   "title": "Argentiniens Souveränitätsgesetz kehrt am 16. Dezember ins Unterhaus zurück, immer noch ohne volle Zustimmung",
+   "summary": [
+    "Die argentinische Regierung verhandelt mit alliierten und gemäßigten Blöcken in der Abgeordnetenkammer für eine Sitzung am Mittwoch, den 16. Dezember, bei der das Gesetz zur Verteidigung der nationalen Souveränität, bekannt als Malvinas-Gesetz, nach seiner ersten Sitzung, die wegen mangelnder Beschlussfähigkeit im November zusammenbrach, wieder auf den Boden zurückkehren würde.",
+    "Allerdings bestehen nach Infobae weiterhin Unterschiede in den Kapiteln über ausländische Einmischung und Investitionskontrolle."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T03:06:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/02/argentina-s-sovereignty-bill-returns-to-the-lower-house-on-december-16-still-without-full-agreement?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 12,
+   "topic": "weltpolitik",
+   "title": "Trump und Aliyev unterzeichnen strategische Charta, da die USA 34-jährige Beschränkungen für Aserbaidschan beenden",
+   "summary": [
+    "Trump beendet jahrzehntelange Beschränkungen für Aserbaidschan wegen seines langen Konflikts mit Armenien.",
+    "Die USA machen ihren strategischen Schritt in Richtung Kaukasus und Zentralasien, als US-Präsident Donald Trump und der aserbaidschanische Präsident Ilham Aliyev eine Charta der strategischen Partnerschaft und wichtige bilaterale Kooperationsabkommen unterzeichnen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T20:57:03+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 13,
+   "topic": "klima",
+   "title": "Dawn CEO betont Versicherungsschutz vor Unsicherheit",
+   "summary": [
+    "Diese eine Zahl sagt viel über die Versicherung in Pakistan aus, sagte sie.",
+    "Die Regierung muss das also nicht tun.",
+    "\"Sie haben ein Gesetz, und Sie haben eine lebendige Versicherungsgemeinschaft\", sagte er."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T05:44:21+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048508/dawn-ceo-stresses-insurance-shield-against-uncertainty"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048508/dawn-ceo-stresses-insurance-shield-against-uncertainty",
+     "title": "",
+     "text": [
+      "Der DawnMedia Insurance Summit 2026 findet derzeit im Mövenpick Hotel in Karachi statt.",
+      "Der Gipfel bringt politische Entscheidungsträger, Regulierungsbehörden, Versicherungsanbieter, Wirtschaftsführer und Branchenexperten zusammen, um die Zukunft von Versicherungen, Risikodeckung und Finanzschutz zu diskutieren.",
+      "Da die Versicherungsdurchdringung im Land auf weniger als ein Prozent des Bruttoinlandsprodukts geschätzt wird, bleibt der Ausbau der finanziellen Absicherung eine bedeutende nationale Herausforderung."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "topic": "klima",
+   "title": "Der Klimawandel hat den mächtigen El Niño \"6,5-mal wahrscheinlicher\" gemacht",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T13:12:09+00:00",
+   "links": [
+    {
+     "source": "Carbon Brief",
+     "country": "Großbritannien",
+     "ownership": "gemeinnützig",
+     "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 15,
+   "topic": "europa",
+   "title": "Ehemaliger Gesetzgeber und Fischereimanager Stuart Wallace wurde Vizepräsident der Falkland Islands Association",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T20:53:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/01/former-legislator-and-fishing-executive-stuart-wallace-appointed-falkland-islands-association-vice-president?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "url": "https://en.mercopress.com/2026/12/01/former-legislator-and-fishing-executive-stuart-wallace-appointed-falkland-islands-association-vice-president?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "title": "",
+     "text": [
+      "Die Falkland Islands Association, die in Großbritannien ansässige Organisation, die sich für die Interessen der Falklandinseln und ihr Recht auf Selbstbestimmung einsetzt, hat Stuart Wallace zum Vizepräsidenten ernannt, ein ehemaliges Mitglied der gesetzgebenden Versammlung und seit vielen Jahren Geschäftsführer einer der führenden Fischereiunternehmen der Inseln."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "topic": "technologie",
+   "title": "Ford stellt Fahrzeugproduktion in Köln bis Mitte 2028 ein",
+   "summary": [
+    "Rund 2.300 Arbeitsplätze sind betroffen.",
+    "Der US-Autobauer Ford will sein Produktionswerk in Köln schließen.",
+    "Laut Medienberichten beendet das US-Unternehmen die Fahrzeugproduktion in Köln, die 1931 begonnen hatte."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 1,
+   "published": "2026-12-01T16:52:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/ford-koeln-produktion-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Ende-einer-Aera/!6234836/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Ford-stellt-Autoproduktion-in-Deutschland-ein/!6234787/"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/aus-fuer-koelner-werk-ford-beendet-autoproduktion-in-deutschland-2612-215856.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/ford-koeln-produktion-100.html",
+     "title": "",
+     "text": [
+      "Ford beendet seine Fahrzeugproduktion in Köln Mitte 2028.",
+      "Als Grund nennt der US-Autobauer Verluste im europäischen Pkw-Geschäft."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Ende-einer-Aera/!6234836/",
+     "title": "Ende einer Ära: Ford will fort aus Deutschland",
+     "text": [
+      "Gewerkschaft und Politik erheben Vorwürfe ans Management und stellen Forderungen."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Ford-stellt-Autoproduktion-in-Deutschland-ein/!6234787/",
+     "title": "US-Autobauer baut ab: Ford stellt Autoproduktion in Deutschland ein",
+     "text": [
+      "2.500 Arbeitsplätze wären davon betroffen."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "url": "https://www.golem.de/news/aus-fuer-koelner-werk-ford-beendet-autoproduktion-in-deutschland-2612-215856.html",
+     "title": "Aus für Kölner Werk: Ford beendet Autoproduktion in Deutschland",
+     "text": [
+      "Die Produktion von Elektroautos in Köln rentiert sich für Ford nicht.",
+      "Dort soll jedoch das europäische Entwicklungszentrum bleiben."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "topic": "sport",
+   "title": "Eingezahltes PNG Chefs bereit, sich dem Hass zu stellen",
+   "summary": [
+    "Papua-Neuguinea-Cheftrainer Willie Peters entschuldigt sich nicht für die aggressive Rekrutierungskampagne seiner Seite für ihre Eröffnungssaison, da die Fans beginnen, den Expansionsclub einzuschalten."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T05:00:28+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-02/png-chiefs-nrl-recruitment-signings-willison/107452738"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 18,
+   "topic": "technologie",
+   "title": "Enge Zusammenarbeit mit SpaceX: Nvidia will 2027 KI-Rechenzentren ins All schicken",
+   "summary": [
+    "Mit Kyber Galaxy bringt Nvidia die Rechenleistung eines Vera-Rubin-Systems in einem deutlich kleineren Gehäuse unter - um es ins All zu schicken."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-01T21:31:12+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/enge-zusammenarbeit-mit-spacex-nvidia-will-2027-ki-rechenzentren-ins-all-schicken-2612-215864.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+     "title": "SpaceX plant, jedes Jahr 19 Milliarden Dollar an Chips in den Weltraum zu bringen",
+     "text": [
+      "SpaceX und Nvidia enthüllten die Chip-Konfiguration für Elon Musks zukünftige Starmind-Konstellation."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "topic": "technologie",
+   "title": "Sie können Claude jetzt verwenden, indem Sie mit Ihrer Apple Watch sprechen",
+   "summary": [
+    "Eine neue dedizierte Claude-App für Apple Watch bedeutet, dass Benutzer sich mit ihrem Chatbot über einfache verbale Befehle verbinden können."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T23:25:16+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 20,
+   "topic": "wirtschaft",
+   "title": "\"Ich freue mich auf Dollardividenden\", sagt BUA-Vorsitzender Rabiu Dangote während der Raffinerie-Listung",
+   "summary": [
+    "„Hujjaj, danke, dass du diese Gelegenheit mit einigen von uns geteilt hast.",
+    "Ich freue mich schon jetzt auf diese Dollardividenden!"
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T04:03:29+00:00",
+   "links": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/business/business-news/929426-i-look-forward-to-dollar-dividends-bua-chairman-rabiu-tells-dangote-amid-refinery-listing.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "url": "https://www.premiumtimesng.com/business/business-news/929426-i-look-forward-to-dollar-dividends-bua-chairman-rabiu-tells-dangote-amid-refinery-listing.html",
+     "title": "",
+     "text": [
+      "Herr Rabiu von BUA sagt."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "topic": "technologie",
+   "title": "Zwei-Faktor-Authentisierung: Googles 2FA-App stürzt auf iPhones ab",
+   "summary": [
+    "Unter iOS 27 stürzt bei zahlreichen Nutzern der Google Authenticator ab."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-01T16:15:38+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/zwei-faktor-authentisierung-googles-2fa-app-stuerzt-auf-iphones-ab-2612-215847.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+     "title": "Google behebt Authenticator-Bug, der iPhone-Nutzer aus ihren Konten gesperrt hat",
+     "text": [
+      "Das fehlerhafte iOS-App-Update ist das neueste Beispiel dafür, wie Softwarefehler den Zugriff auf wichtige Online-Dienste stören können."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "topic": "technologie",
+   "title": "Zölle und Steuern treiben die Batteriepreise nach oben, aber vielleicht nicht lange",
+   "summary": [
+    "Die Preise für Lithium-Ionen-Batterien sind in diesem Jahr um 5% gestiegen, aber seit 2010 sind sie immer noch um 92% gesunken, ein Trend, der die Energiemärkte weltweit neu gestaltet hat."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T23:00:00+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 23,
+   "topic": "europa",
+   "title": "100 Migranten sterben als Boot vor Mauretanien sinkt",
+   "summary": [
+    "DAKAR: Mindestens 100 Menschen wurden getötet, als ein Boot, das Migranten aus dem Senegal nach Europa brachte, vor Mauretanien kenterte, sagten ein Beamter und zwei zivilgesellschaftliche Gruppen am Dienstag gegenüber Reuters.",
+    "Mehr als 8.200 Migranten kamen in den ersten 12 Tagen des Novembers auf den Kanarischen Inseln an, so das UN-Flüchtlingshilfswerk, dreimal so viel wie im gesamten November letzten Jahres."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T03:04:48+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048455/100-migrants-die-as-boat-sinks-off-mauritania"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048455/100-migrants-die-as-boat-sinks-off-mauritania",
+     "title": "",
+     "text": [
+      "Die Katastrophe ist die jüngste in einer Reihe von tödlichen Vorfällen auf der zunehmend geschäftigen Migrationsroute, die Westafrika mit den spanischen Kanarischen Inseln verbindet.",
+      "Das Schiff verließ die senegalesische Stadt Bargny mit Hunderten von Menschen und kenterte in der Nähe der mauretanischen Stadt Nouadhibou, sagte Babacar Seck, ein Beamter im Büro des Bürgermeisters.",
+      "Seck und zwei senegalesische Migrantenrechtsgruppen, Forum Social Senegalais und Action for Human Rights and Friendship, bestätigten die Zahl der Opfer und sagten, die Zahl könnte noch steigen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "topic": "sport",
+   "title": "Hochkarätige AFL und Cricket-Manager sterben an Krebs",
+   "summary": [
+    "James Henderson, der einige der größten Namen von AFL und Cricket verwaltete und maßgeblich an der Gründung des Tasmanien Football Club beteiligt war, ist mit 63 Jahren gestorben."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T03:59:47+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-02/afl-and-cricket-manager-james-henderson-dies-from-cancer/107452212"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 25,
+   "topic": "wirtschaft",
+   "title": "BUA Chairman Rabiu wird Person des Jahres bei den Leadership Special Awards",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T04:00:37+00:00",
+   "links": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/business/business-news/929425-bua-chairman-rabiu-named-person-of-the-year-at-leadership-special-awards.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 26,
+   "topic": "deutschland",
+   "title": "Besuch bei Panzerbrigade 45 in Litauen",
+   "summary": [
+    "Bald sollen rund 5.000 deutsche Sol­da­t*in­nen in Litauen stehen.",
+    "Verteidigungsminister Pistorius lobt die Bedingungen – unweit der Grenze zu Belarus."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-01T18:56:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5251394"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Pistorius-zu-Besuch-in-Litauen/!6234857/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Pistorius-zu-Besuch-in-Litauen/!6234857/",
+     "title": "Pistorius zu Besuch in Litauen: Testfeld mit Luxusausstattung",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "topic": "technologie",
+   "title": "Bolt zieht ein, als Bird Roller aus Dutzenden von Städten zieht",
+   "summary": [
+    "Bolt, das estnische Transportunternehmen, scheint einzuspringen und einige der Genehmigungen von Bird in mehreren US-Städten zu übernehmen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T21:34:28+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 28,
+   "topic": "deutschland",
+   "title": "Von Machtfragen und KI-Klassenkampf",
+   "summary": [
+    "Die SPD arbeitet an einem neuen Grundsatzprogramm und hat heute 111 dazugehörige Thesen vorgestellt.",
+    "Die SPD stellt 111 Thesen zur künftigen Programmatik der kriselnden Partei vor.",
+    "Im Zentrum steht dabei die Verknüpfung von Demokratie- und Verteilungsfragen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-01T18:53:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/vorstellung-thesenpapier-spd-grundsatzprogramm-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/SPD-Grundsatzprogramm/!6234841/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/SPD-Grundsatzprogramm/!6234841/",
+     "title": "SPD-Grundsatzprogramm: Sozis auf Selbstfindung",
+     "text": [
+      "Manches klingt nach Klassenkampf, anderes nach Kalenderspruch."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "topic": "deutschland",
+   "title": "Kann das deutsche Kompetenzprogramm den namibischen Jugendlichen einen Weg nach vorne bieten?",
+   "summary": [
+    "Eine deutsche Ausbildungsinitiative bietet namibischen Jugendjobs im Ausland an, wirft aber Bedenken hinsichtlich des Braindrain auf."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T00:03:10+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/2/can-germanys-skills-programme-offer-namibias-young-people-a-way-forward?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 30,
+   "topic": "sport",
+   "title": "\"Unglaublich\" 16yo Phenom Funken Hitze in WBBL super over Thriller",
+   "summary": [
+    "Aya Stafford nimmt vier Wickets, bevor ihre junge Teamkollegin Lucy Hamilton Nerven aus Stahl im Super zeigt, um der Hitze zu helfen, die Renegaden zu überwinden."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T01:31:18+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-02/cricket-aya-stafford-brisbane-heat-renegades-wbbl-result/107450994"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 31,
+   "topic": "klima",
+   "title": "Während COP scheitert, hier ist, wie die WHO auf die Klimakrise reagieren kann",
+   "summary": [
+    "Da traditionelle COP-Konsensstrukturen der Dringlichkeit der Krise nicht gerecht werden, könnte die Gestaltung des Klimawandels als Notstand der öffentlichen Gesundheit von internationaler Bedeutung durch die Weltgesundheitsorganisation eine verbindliche, auf Gerechtigkeit ausgerichtete Alternative für globale Rechenschaftspflicht und Maßnahmen bieten."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T22:12:25+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-01-while-cop-fails-heres-how-the-who-can-act-on-the-climate-crisis/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 32,
+   "topic": "wirtschaft",
+   "title": "OpenAI-Modelle schlagen den härtesten Cybersicherheitstest in Großbritannien",
+   "summary": [
+    "Das AI Security Institute sagt, dass GPT-6.2 Astra und GPT-6 Astra Best-Practice-Cybersicherheitsmaßnahmen besiegen können."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T05:03:15+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 33,
+   "topic": "sport",
+   "title": "Man United Chef beendet, nachdem er Fan-Missbrauch inmitten der Abstiegsbedrohung gemeistert hatte",
+   "summary": [
+    "Jason Wilcox kündigt als Manchester United Direktor des Fußballs mit dem Verein in der 19. Position auf der englischen Premier League Tisch schmachtet."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T23:10:59+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-02/football-man-united-director-jason-wilcox-quits-relegation-zone/107450384"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 34,
+   "topic": "wirtschaft",
+   "title": "Schuldenlast",
+   "summary": [
+    "Das Schuldenproblem steht im Mittelpunkt des anämischen Wachstums der Wirtschaft.",
+    "Das Schuldenproblem ist zum Beispiel eng mit der Performance der FBR verbunden.",
+    "Die Austerität hat die Wirtschaft in den letzten drei Jahren stabilisiert, aber sie wird das Schuldenproblem nicht heilen oder das Land auf einen Wachstumspfad bringen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T03:24:28+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048484/debt-burden"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048484/debt-burden",
+     "title": "",
+     "text": [
+      "Premierministerin Shehbaz Sharif sagt, Pakistan müsse „bittere Entscheidungen treffen, um aus der Verschuldung herauszukommen.",
+      "Er hat Recht, dass das Land nicht weiter Kredite aufnehmen kann, um seine Rechnungen zu bezahlen.",
+      "Aber frühere Regierungen sagten dasselbe, und die derzeitige Aufstellung hat noch nicht gezeigt, dass sie etwas anderes tun wird.",
+      "Die Regierung leiht Kredite, weil sie zu Hause nicht genug aufbringen kann, und die Zahlen der FBR für die ersten fünf Monate des Geschäftsjahres zeigen, wie wenig sich geändert hat.",
+      "Sammlungen fielen Rs230bn unter Ziel.",
+      "Der Umsatz stieg im Vergleich zum Vorjahr um 6 Prozent, während die Regierung ein Wachstum von über 17 Prozent benötigt, um das budgetierte Steuerziel für das Jahr zu erreichen.",
+      "November war nicht besser: die FBR gesammelt Rs943bn, Rs136bn unter Ziel."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "topic": "wirtschaft",
+   "title": "US-Wirtschaftsführer würdigen den legendären Investor Warren Buffett",
+   "summary": [
+    "Bill Gates und Tim Cook ehren \"Oracle of Omaha\"."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T02:30:39+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 36,
+   "topic": "wirtschaft",
+   "title": "IWF, Branchenkonflikt über Handelsliberalisierung",
+   "summary": [
+    "Er sagte, Pakistan könne Nullzölle auf Waren erheben, die nicht vor Ort hergestellt werden, aber im Land hergestellte Produkte sollten keinen niedrigeren Zöllen ausgesetzt sein.",
+    "Er sagte, die Investitionsaktivitäten müssten sich auf die Verbesserung der externen Konten konzentrieren.",
+    "Herr Tabba sagte, als Vietnam mit der Liberalisierung begann, habe es beschlossen, ein Monteur für die Welt zu werden."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T01:59:05+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048496/imf-industry-clash-over-trade-liberalisation"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048496/imf-industry-clash-over-trade-liberalisation",
+     "title": "",
+     "text": [
+      "• Unternehmen warnen davor, dass Zollsenkungen die lokale Produktion untergraben werden • IWF fordert Handelsliberalisierung und echten Wettbewerb, um Investitionen anzuziehen • Wirtschaftsführer streben nach langfristiger Politik und wettbewerbsfähigen Energiezöllen • Staatsminister deutet darauf hin, die Supersteuer im nächsten Haushalt abzuschaffen ISLAMABAD: Der Internationale Währungsfonds (IWF) und Pakistans große Unternehmen hatten hier am Dienstag auf einem öffentlichen Forum eine seltene Konfrontation, als der globale Kreditgeber die Handelsliberalisierung forderte, um \"echten Wettbewerb\" zu gewährleisten, während lokale Industrievertreter den Schritt als Rezept für den Import von mehr Armut beschrieben, anstatt sich in Richtung nachhaltiges Wachstum zu bewegen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "topic": "sport",
+   "title": "Tiger Woods sagt, der Weg zur Beendigung der zweijährigen Pause sei kein einfacher Weg",
+   "summary": [
+    "Tiger woods ist auf ein weiteres golf-comeback vorbereitet und sagt, dass er es ohne die unterstützung seiner lieben nicht hätte tun können."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T22:09:00+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-02/tiger-woods-thanks-family-ahead-of-golf-hero-world-challenge/107450086"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 38,
+   "topic": "deutschland",
+   "title": "BSW stellt Weichen für Umgang mit der AfD",
+   "summary": [
+    "Bei \"Markus Lanz\" erklärte Amira Mohamed Ali (BSW), die AfD-Abgrenzung wirke nicht.",
+    "Thorsten Frei (CDU) warf dem BSW vor, \"Steigbügelhalter der AfD\" zu sein."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T02:24:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/lanz-amira-mohamed-ali-bsw-afd-thorsten-frei-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 39,
+   "topic": "sport",
+   "title": "Hussey schlägt zurück, nachdem Border behauptet Aussie-Auswahl \"trotzige Überzeugung\"",
+   "summary": [
+    "Mike Hussey glaubt nicht, dass Australien den Wert der internationalen Kappe verbilligt hat, indem es mehrere Jugendliche während der jüngsten White-Ball-Serie gegen England blutete."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T21:02:15+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-02/cricket-mike-hussey-rejects-allan-border-aus-selection-criticism/107449986"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 40,
+   "topic": "gesundheit",
+   "title": "Impfstoff-Studien beginnen gegen Ebola-Stamm hinter DR Kongo schlimmsten Ausbruch",
+   "summary": [
+    "Derzeit ist kein Impfstoff oder keine Behandlung für den Bundibugyo-Stamm des Virus zugelassen, der hinter dem aktuellen Ebola-Ausbruch steht, der vor etwas mehr als sechs Monaten gemeldet wurde und der 17. im Land ist."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T12:53:01+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 41,
+   "topic": "gesundheit",
+   "title": "ICE Inhaftierung von Eltern bedroht die Gesundheit ihrer Kinder mit Behinderungen",
+   "summary": [
+    "Medizinische Anbieter sagen, dass diese Störungen lebenslange Auswirkungen auf das Wohlbefinden der Kinder haben können.",
+    "Eltern, die von der Einwanderungs- und Zollbehörde inhaftiert wurden, wurden von Kindern mit chronischen Gesundheitsproblemen getrennt, die sich auf ihre Pflege verlassen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T10:00:00+00:00",
+   "links": [
+    {
+     "source": "KFF Health News",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://kffhealthnews.org/mental-health/disabled-disabilities-children-health-impacts-immigrant-parents-detention-ice/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 42,
+   "topic": "gesundheit",
+   "title": "Video zeigt Harry Styles Fan, der vom Balkon fällt, während er für Fotos posiert",
+   "summary": [
+    "Eine Frau, die nach einem Harry Styles-Konzert in Melbourne mehrere Meter von einem Balkon gefallen ist, wird voraussichtlich in den kommenden Tagen das Krankenhaus verlassen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T09:33:42+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/01/video-shows-harry-styles-fan-falling-from-balcony-while-posing-for-photos"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 43,
+   "topic": "sport",
+   "title": "Pallister bricht den Weltrekord von McIntosh und behauptet, 400-Meter-Gold zu blasen",
+   "summary": [
+    "Lani Pallister ist einer von zwei Goldmedaillengewinnern für Australien, wenn die Kurzstrecken-Meisterschaften in Peking beginnen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T20:26:35+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-02/swimming-pallister-sets-400m-record-short-course-champs/107449886"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 44,
+   "topic": "gesundheit",
+   "title": "Aktuelle Pressemitteilungen des ZDF",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T05:48:53+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://presseportal.zdf.de/pressemitteilungen/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 45,
+   "topic": "gesundheit",
+   "title": "Das berechnete Risiko, ohne Krankenversicherung zu gehen",
+   "summary": [
+    "Wiegen Sie die Kosten der Krankenversicherung gegen das Risiko, darauf zu verzichten?",
+    "Hier ist, was zu beachten ist, bevor Sie diesen Anruf tätigen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T10:00:00+00:00",
+   "links": [
+    {
+     "source": "KFF Health News",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://kffhealthnews.org/insurance/healthq-cost-vs-risk-of-going-without-health-insurance/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 46,
+   "topic": "sport",
+   "title": "Matildas Trainer über das \"fehlende Glied\" im Frauenfußball",
+   "summary": [
+    "Matildas-Trainer Joe Montemurro scheut sich nie vor kühnen Visionen und Ambitionen zurück, aber da der Countdown für die Weltmeisterschaft schnell schwindet, wie realistisch sind die Erwartungen?"
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T18:00:00+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-02/matildas-coach-joe-montemurro-missing-link-world-cup-dreams/107446234"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 47,
+   "topic": "gesundheit",
+   "title": "Sechs Beamte in Washuk-Angriff gemartert",
+   "summary": [
+    "Alle Verletzten wurden ins Sui Hospital verlegt.",
+    "Ein anderer Regierungsbeamter sagte, zwei Fahrzeuge seien während des Angriffs unter Beschuss geraten.",
+    "Der Angriff ließ sechs Mitarbeiter am Tatort tot, sagten offizielle Quellen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T02:43:08+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048493/six-officials-martyred-in-washuk-attack"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048493/six-officials-martyred-in-washuk-attack",
+     "title": "",
+     "text": [
+      "Sechs Mitarbeiter der Anti-Narcotics Force (ANF), darunter zwei Offiziere, wurden getötet, als bewaffnete Männer am Dienstag ihren Konvoi im Nag-Gebiet des Bezirks Washuk in Belutschistan angriffen.",
+      "Beamte sagten, dass das ANF-Personal in drei Fahrzeugen von Panjgur nach Nag reiste, als bewaffnete Männer, die sich in den umliegenden Hügeln versteckten, das Feuer auf ihren Konvoi im Karchi-Gebiet von Nag tehsil eröffneten.",
+      "\"Ja, ANF-Fahrzeuge, die Beamte, darunter zwei Offiziere, beförderten, wurden bewaffnet angegriffen und sechs ANF-Personal verloren ihr Leben\", sagte ein hochrangiger belutschischstämmiger Regierungsbeamter zu Dawn und fügte hinzu, dass der stellvertretende Direktor Shahzad Ali Kawish den Konvoi anführte."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 48,
+   "topic": "europa",
+   "title": "Zwei schuldig des Pudding-Angriffs auf Kronjuwelen im Tower of London",
+   "summary": [
+    "LONDON, 1. Dezember (Reuters) - Zwei Personen wurden am Dienstag für schuldig befunden, Apfelbröckel und Pudding über eine Vitrine mit der Imperial State Crown im Londoner Tower of London geworfen zu haben, wo die britischen Kronjuwelen untergebracht sind."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T21:42:28+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-01-two-guilty-of-custard-attack-on-crown-jewels-display-at-tower-of-london/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 49,
+   "topic": "wirtschaft",
+   "title": "Alle reden über IT-Unabhängigkeit - Was genau heißt das?",
+   "summary": [
+    "In der Diskussion um IT-Sicherheit hat sich der Begriff \"digitale Souveränität\" zum Buzzword entwickelt.",
+    "Worüber diskutieren wir da eigentlich?"
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T18:40:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/digitale-souveraenitaet-unabhaengigkeit-ki-definition-100.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/wirtschaft/digitale-souveraenitaet-unabhaengigkeit-ki-definition-100.html",
+     "title": "",
+     "text": [
+      "Dabei ist er nicht unumstritten."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 50,
+   "topic": "klima",
+   "title": "Erneuerbare und Stromnetzausbau: Energiegesetze sollen unter Dach und Fach sein",
+   "summary": [
+    "Die Koalition einigt sich auf eine Reform von EEG und Netzpaket, eigentlich in letzter Minute.",
+    "Doch Unions-Fachpolitiker sehen noch Beratungsbedarf."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T18:54:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Erneuerbare-und-Stromnetzausbau/!6234796/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 51,
+   "topic": "deutschland",
+   "title": "Rentenstreit der Bundesregierung: Einigt euch!",
+   "summary": [
+    "Will Schwarz-Rot der AfD etwas entgegensetzen, muss sie jetzt in den entscheidenden Fragen Kompromisse finden.",
+    "In der Koalition zeichnet sich ein Kompromiss ab.",
+    "Die abschlagsfreie Frührente soll zwar erhalten bleiben, aber man soll dafür länger arbeiten."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T17:47:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Rentenstreit-der-Bundesregierung/!6229928/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Reform-der-Rente/!6234938/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Rentenstreit-der-Bundesregierung/!6229928/",
+     "title": "",
+     "text": [
+      "Die Rente könnte der Anfang sein."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Reform-der-Rente/!6234938/",
+     "title": "Reform der Rente: Auf der Zielgeraden im Rentenstreit",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 52,
+   "topic": "europa",
+   "title": "Abtreibungsrecht in Polen: Schlag mit der Veto-Keule",
+   "summary": [
+    "Präsident Karol Nawrocki blockiert ein Gesetz zur Liberalisierung des Schwangerschaftsabbruchs.",
+    "Jetzt ist wieder das Verfassungsgericht am Zug."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T16:55:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Abtreibungsrecht-in-Polen/!6234936/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 53,
+   "topic": "europa",
+   "title": "Linksbündnis in Frankreich: Grüne setzen auf die Karte Mélenchon",
+   "summary": [
+    "Die Grünen verzichten auf ihre Kandidatin bei den kommenden Präsidentschaftswahlen und gehen eine Partnerschaft mit La France insoumise ein."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T16:45:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Linksbuendnis-in-Frankreich/!6234854/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 54,
+   "topic": "europa",
+   "title": "Aufrüstung bringt in EU kaum Wachstum: US-Militärindustrie profitiert von Rüstungsboom in Europa",
+   "summary": [
+    "Die gestiegenen Militärausgaben kurbeln die Konjunktur in der EU kaum an – und sorgen zudem für riesige Etatzwänge."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T16:33:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Gestiegene-Militaerausgaben-Ruestungsboom-in-Europa-bringt-vor-allem-Geld-fuer-die-US-Industrie/!6234811/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 55,
+   "topic": "gesundheit",
+   "title": "Mehr Mitarbeiter auszubilden wird für Afrikas Gesundheitsversorgung nicht ausreichen – Pathfinder",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T19:55:19+00:00",
+   "links": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/health/health-news/929378-training-more-workers-wont-suffice-for-africas-healthcare-pathfinder.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 56,
+   "topic": "gesundheit",
+   "title": "Die Gesundheitsversorgung von Frauen muss über Schwangerschaft und Geburt hinausgehen - Tinubu",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T19:49:03+00:00",
+   "links": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/health/health-news/929379-womens-healthcare-must-go-beyond-pregnancy-childbirth-tinubu.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 57,
+   "topic": "wissenschaft",
+   "title": "Nur 7% der 4th-Jahres-Student Lehrer erreichen Top-Niveau in Mathe-Test - Studie",
+   "summary": [
+    "Eine Forschungsbewertung hat gezeigt, wie sich Lehrer im ersten und vierten Jahr in Mathematik und Englisch in tertiären Einrichtungen auf den Unterricht in Grundschulen vorbereiten."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T11:45:10+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-01-only-7-of-4th-year-student-teachers-reach-top-level-in-maths-test-study/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 58,
+   "topic": "deutschland",
+   "title": "Mietwohnungen in Berlin: Zwei Jahre ohne warmes Wasser",
+   "summary": [
+    "Seit mehr als 20 Monaten fehlt in Pankower Wohnungen warmes Wasser.",
+    "Haupteigentümerin ist eine Gesellschaft mit Sitz im Steuersparparadies Luxemburg."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T11:00:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Mietwohnungen-in-Pankow-Zwei-Jahre-ohne-warmes-Wasser/!6230329/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 59,
+   "topic": "deutschland",
+   "title": "Marode Berliner Bibliotheken: Protest wegen unhaltbarer Zustände in Berliner Bibliotheken",
+   "summary": [
+    "Aus Protest schließt die Zentral- und Landesbibliothek Berlin einen Tag.",
+    "Und fordert, dass die Berliner Politik sich für einen neuen Standort am Alex einsetzt."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T10:25:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Marode-Berliner-Bibliotheken/!6234589/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 60,
+   "topic": "wissenschaft",
+   "title": "Premiere am Staatsschauspiel Dresden: Den Wahnsinnigen im Wahn wähnen",
+   "summary": [
+    "In Dresden erweist sich Bálint Antals und Bence Bírós Bühnenfassung von Gogols „Aufzeichnungen eines Wahnsinnigen“ als brisante Studie einer Radikalisierung."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-01T17:07:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Premiere-am-Staatsschauspiel-Dresden/!6234751/"
+    }
+   ],
+   "details": []
+  }
+ ],
+ "sources": [
+  {
+   "name": "ZDFheute",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "taz",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Genossenschaft",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Golem",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "privat",
+   "ok": true,
+   "items": 38,
+   "reason": ""
+  },
+  {
+   "name": "Euronews",
+   "country": "Frankreich",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Carbon Brief",
+   "country": "Großbritannien",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 12,
+   "reason": ""
+  },
+  {
+   "name": "NPR",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "TechCrunch",
+   "country": "USA",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 20,
+   "reason": ""
+  },
+  {
+   "name": "Al Jazeera",
+   "country": "Katar",
+   "language": "en",
+   "ownership": "staatlich finanziert",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "MercoPress",
+   "country": "Uruguay",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Daily Maverick",
+   "country": "Südafrika",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Dawn",
+   "country": "Pakistan",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 26,
+   "reason": ""
+  },
+  {
+   "name": "ABC News Australia",
+   "country": "Australien",
+   "language": "en",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "Deutsches Ärzteblatt",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Verbandsverlag",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "KFF Health News",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Premium Times",
+   "country": "Nigeria",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 15,
+   "reason": ""
+  }
+ ],
+ "markets": {
+  "available": true,
+  "source": "Yahoo Finance, Kurse verzögert und ohne Gewähr",
+  "as_of": "2026-12-02",
+  "summary": "Gemischtes Bild: 6 von 7 Indizes im Plus. Stärkster Markt: Nasdaq 100 (+1,7 %), schwächster: Hang Seng (−0,6 %).",
+  "groups": [
+   {
+    "label": "Aktienindizes",
+    "items": [
+     {
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 25558.800781,
+      "date": "2026-12-01",
+      "change_1d": 0.73,
+      "change_1w": 2.16,
+      "change_1m": -1.63,
+      "change_ytd": 4.36,
+      "change_1y": 8.35,
+      "from_high": -4.5,
+      "from_low": 14.6,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.7,
+      "spark": [
+       25576.0,
+       25361.0,
+       25569.0,
+       25441.0,
+       25402.0,
+       25538.0,
+       25717.0,
+       25304.0,
+       25575.0,
+       25579.0,
+       25411.0,
+       25267.0,
+       25409.0,
+       25374.0,
+       25399.0,
+       25199.0,
+       24939.0,
+       25231.0,
+       25254.0,
+       25449.0,
+       25104.0,
+       24807.0,
+       25087.0,
+       25278.0,
+       25260.0,
+       25299.0,
+       25383.0,
+       25623.0,
+       25320.0,
+       25304.0,
+       25645.0,
+       25372.0,
+       25182.0,
+       25411.0,
+       25591.0,
+       25704.0,
+       26040.0,
+       25818.0,
+       25981.0,
+       25865.0,
+       26438.0,
+       26325.0,
+       25820.0,
+       26267.0,
+       26347.0,
+       26663.0,
+       26772.0,
+       26750.0,
+       26599.0,
+       26045.0,
+       25736.0,
+       25464.0,
+       24803.0,
+       25337.0,
+       25018.0,
+       24702.0,
+       25216.0,
+       25441.0,
+       25374.0,
+       25559.0
+      ]
+     },
+     {
+      "symbol": "^MDAXI",
+      "name": "MDAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 29993.710938,
+      "date": "2026-12-01",
+      "change_1d": 1.07,
+      "change_1w": 4.18,
+      "change_1m": -2.79,
+      "change_ytd": -2.04,
+      "change_1y": 1.76,
+      "from_high": -10.1,
+      "from_low": 8.5,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 1.0,
+      "spark": [
+       32078.0,
+       31596.0,
+       31664.0,
+       31057.0,
+       31136.0,
+       31277.0,
+       31448.0,
+       31084.0,
+       31242.0,
+       31530.0,
+       31216.0,
+       30783.0,
+       31031.0,
+       30896.0,
+       30883.0,
+       30843.0,
+       30251.0,
+       30450.0,
+       30427.0,
+       30543.0,
+       30112.0,
+       29507.0,
+       29990.0,
+       30104.0,
+       30020.0,
+       30050.0,
+       30216.0,
+       30657.0,
+       30513.0,
+       30392.0,
+       30651.0,
+       30086.0,
+       29876.0,
+       30288.0,
+       30495.0,
+       30425.0,
+       30799.0,
+       30472.0,
+       30855.0,
+       30743.0,
+       31178.0,
+       30892.0,
+       30642.0,
+       31073.0,
+       31034.0,
+       31075.0,
+       30858.0,
+       30700.0,
+       30528.0,
+       30147.0,
+       29879.0,
+       29505.0,
+       28740.0,
+       29296.0,
+       28792.0,
+       28595.0,
+       29264.0,
+       29706.0,
+       29677.0,
+       29994.0
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Euro Stoxx 50",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 6137.359863,
+      "date": "2026-12-01",
+      "change_1d": 0.74,
+      "change_1w": 2.23,
+      "change_1m": -0.63,
+      "change_ytd": 5.89,
+      "change_1y": 8.29,
+      "from_high": -6.3,
+      "from_low": 11.6,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.7,
+      "spark": [
+       6311.6,
+       6269.0,
+       6325.1,
+       6260.4,
+       6236.5,
+       6266.5,
+       6322.9,
+       6236.2,
+       6318.2,
+       6324.7,
+       6299.8,
+       6272.5,
+       6302.8,
+       6301.3,
+       6320.3,
+       6269.0,
+       6175.5,
+       6238.5,
+       6242.1,
+       6272.2,
+       6180.3,
+       6126.7,
+       6173.4,
+       6201.2,
+       6167.0,
+       6190.4,
+       6168.3,
+       6204.2,
+       6144.8,
+       6121.7,
+       6207.5,
+       6087.0,
+       6068.2,
+       6116.2,
+       6164.7,
+       6167.8,
+       6207.1,
+       6131.3,
+       6176.1,
+       6144.6,
+       6265.7,
+       6231.5,
+       6170.5,
+       6290.5,
+       6327.9,
+       6393.4,
+       6399.0,
+       6386.9,
+       6348.4,
+       6212.1,
+       6154.4,
+       6113.9,
+       5942.0,
+       6074.5,
+       6003.8,
+       5894.5,
+       6014.7,
+       6089.2,
+       6092.1,
+       6137.4
+      ]
+     },
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 7404.200195,
+      "date": "2026-12-01",
+      "change_1d": 0.81,
+      "change_1w": 2.31,
+      "change_1m": -2.32,
+      "change_ytd": 8.16,
+      "change_1y": 8.42,
+      "from_high": -5.3,
+      "from_low": 16.7,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.6,
+      "spark": [
+       7673.5,
+       7636.4,
+       7591.7,
+       7657.0,
+       7620.0,
+       7585.7,
+       7551.8,
+       7637.8,
+       7650.5,
+       7764.7,
+       7764.6,
+       7706.0,
+       7704.1,
+       7743.4,
+       7683.7,
+       7670.8,
+       7651.5,
+       7666.5,
+       7722.7,
+       7774.0,
+       7818.9,
+       7801.8,
+       7765.4,
+       7811.5,
+       7807.2,
+       7805.5,
+       7718.9,
+       7744.1,
+       7659.4,
+       7690.7,
+       7712.6,
+       7757.2,
+       7663.4,
+       7623.7,
+       7676.8,
+       7722.6,
+       7744.0,
+       7720.4,
+       7580.1,
+       7541.4,
+       7568.9,
+       7688.6,
+       7353.7,
+       7376.9,
+       7549.9,
+       7520.9,
+       7619.4,
+       7592.4,
+       7561.7,
+       7416.6,
+       7340.5,
+       7323.6,
+       7175.8,
+       6910.4,
+       7237.2,
+       7201.1,
+       7182.8,
+       7297.5,
+       7344.7,
+       7404.2
+      ]
+     },
+     {
+      "symbol": "^NDX",
+      "name": "Nasdaq 100",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 27523.769531,
+      "date": "2026-12-01",
+      "change_1d": 1.69,
+      "change_1w": 2.91,
+      "change_1m": -3.03,
+      "change_ytd": 9.01,
+      "change_1y": 7.7,
+      "from_high": -11.9,
+      "from_low": 19.9,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.9,
+      "spark": [
+       29508.0,
+       29422.0,
+       29104.0,
+       29368.0,
+       29127.0,
+       28938.0,
+       28945.0,
+       29447.0,
+       29644.0,
+       30482.0,
+       30732.0,
+       30470.0,
+       30479.0,
+       30608.0,
+       30277.0,
+       30339.0,
+       30408.0,
+       30502.0,
+       30808.0,
+       31076.0,
+       31224.0,
+       31160.0,
+       30726.0,
+       30883.0,
+       30665.0,
+       30569.0,
+       29951.0,
+       29936.0,
+       29188.0,
+       29529.0,
+       29490.0,
+       29823.0,
+       28959.0,
+       28958.0,
+       29273.0,
+       29651.0,
+       29813.0,
+       29403.0,
+       28385.0,
+       27990.0,
+       28180.0,
+       28437.0,
+       26630.0,
+       26990.0,
+       27908.0,
+       27741.0,
+       28374.0,
+       28289.0,
+       27944.0,
+       27197.0,
+       27002.0,
+       27116.0,
+       26517.0,
+       25029.0,
+       26746.0,
+       26214.0,
+       26047.0,
+       26726.0,
+       27065.0,
+       27524.0
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 60814.050781,
+      "date": "2026-12-02",
+      "change_1d": 0.76,
+      "change_1w": 6.67,
+      "change_1m": -3.91,
+      "change_ytd": 20.81,
+      "change_1y": 23.35,
+      "from_high": -16.0,
+      "from_low": 24.1,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.4,
+      "spark": [
+       64326.0,
+       64214.0,
+       65021.0,
+       66400.0,
+       65269.0,
+       65143.0,
+       65271.0,
+       64011.0,
+       63493.0,
+       63484.0,
+       63923.0,
+       64136.0,
+       65019.0,
+       65514.0,
+       66364.0,
+       65878.0,
+       65481.0,
+       66754.0,
+       68957.0,
+       68309.0,
+       69947.0,
+       70684.0,
+       70036.0,
+       69042.0,
+       69031.0,
+       67778.0,
+       67744.0,
+       64426.0,
+       65324.0,
+       64917.0,
+       64075.0,
+       64621.0,
+       62908.0,
+       62693.0,
+       62190.0,
+       63268.0,
+       63954.0,
+       64659.0,
+       63290.0,
+       63082.0,
+       62189.0,
+       61078.0,
+       57435.0,
+       58776.0,
+       60460.0,
+       61249.0,
+       60819.0,
+       61142.0,
+       59662.0,
+       58860.0,
+       59024.0,
+       59444.0,
+       56437.0,
+       58645.0,
+       57012.0,
+       57499.0,
+       58711.0,
+       60071.0,
+       60356.0,
+       60814.0
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 22664.099609,
+      "date": "2026-12-02",
+      "change_1d": -0.6,
+      "change_1w": 3.18,
+      "change_1m": -3.66,
+      "change_ytd": -11.57,
+      "change_1y": -13.15,
+      "from_high": -19.0,
+      "from_low": 3.2,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.5,
+      "spark": [
+       25317.0,
+       25275.0,
+       24954.0,
+       24806.0,
+       24918.0,
+       24667.0,
+       24714.0,
+       24604.0,
+       24751.0,
+       25043.0,
+       25088.0,
+       24834.0,
+       24761.0,
+       24510.0,
+       24643.0,
+       24524.0,
+       24613.0,
+       23972.0,
+       24040.0,
+       24281.0,
+       24130.0,
+       23786.0,
+       24211.0,
+       24271.0,
+       24345.0,
+       24314.0,
+       24063.0,
+       24187.0,
+       23868.0,
+       23652.0,
+       22935.0,
+       23093.0,
+       23212.0,
+       23041.0,
+       23095.0,
+       22959.0,
+       23294.0,
+       23393.0,
+       23526.0,
+       23920.0,
+       24797.0,
+       24482.0,
+       24449.0,
+       24557.0,
+       24316.0,
+       24009.0,
+       23638.0,
+       23754.0,
+       23508.0,
+       23295.0,
+       22842.0,
+       22411.0,
+       22384.0,
+       22220.0,
+       21966.0,
+       22227.0,
+       22695.0,
+       22902.0,
+       22801.0,
+       22664.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Devisen, Rohstoffe, Zinsen & Krypto",
+    "items": [
+     {
+      "symbol": "EURUSD=X",
+      "name": "Euro in US-Dollar",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 4,
+      "price": 1.086248,
+      "date": "2026-12-02",
+      "change_1d": -0.19,
+      "change_1w": -0.91,
+      "change_1m": -2.94,
+      "change_ytd": -7.53,
+      "change_1y": -6.42,
+      "from_high": -9.6,
+      "from_low": 0.0,
+      "new_high": false,
+      "new_low": true,
+      "trend": "Abwärtstrend",
+      "unusual": 0.6,
+      "spark": [
+       1.1634,
+       1.161,
+       1.1594,
+       1.1549,
+       1.1538,
+       1.147,
+       1.1476,
+       1.148,
+       1.1465,
+       1.1448,
+       1.1382,
+       1.1375,
+       1.1378,
+       1.1373,
+       1.1341,
+       1.1327,
+       1.125,
+       1.1255,
+       1.1217,
+       1.1254,
+       1.1201,
+       1.1213,
+       1.1205,
+       1.116,
+       1.1204,
+       1.1195,
+       1.1213,
+       1.1225,
+       1.1216,
+       1.1227,
+       1.1235,
+       1.1221,
+       1.1218,
+       1.1174,
+       1.113,
+       1.1156,
+       1.1183,
+       1.1157,
+       1.1192,
+       1.1207,
+       1.1235,
+       1.1228,
+       1.1147,
+       1.1222,
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0862
+      ]
+     },
+     {
+      "symbol": "GC=F",
+      "name": "Gold (Feinunze)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 3629.300049,
+      "date": "2026-12-02",
+      "change_1d": 0.04,
+      "change_1w": 1.89,
+      "change_1m": -8.57,
+      "change_ytd": -16.4,
+      "change_1y": -14.01,
+      "from_high": -31.8,
+      "from_low": 3.2,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.0,
+      "spark": [
+       4460.7,
+       4407.3,
+       4408.9,
+       4351.9,
+       4332.8,
+       4387.5,
+       4399.7,
+       4424.9,
+       4383.9,
+       4376.4,
+       4318.4,
+       4298.0,
+       4321.2,
+       4168.4,
+       4179.7,
+       4186.7,
+       4202.3,
+       4162.3,
+       4156.8,
+       4187.1,
+       4140.7,
+       4157.0,
+       4216.3,
+       4190.6,
+       4177.3,
+       4107.9,
+       4170.1,
+       4181.1,
+       4160.1,
+       4142.6,
+       4150.0,
+       4060.4,
+       4007.9,
+       4038.4,
+       4074.6,
+       4051.6,
+       4031.4,
+       3898.9,
+       3969.6,
+       3940.4,
+       4073.0,
+       4113.5,
+       4074.9,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.9,
+       3685.5,
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3629.3
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent-Öl (Barrel)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 92.809998,
+      "date": "2026-12-02",
+      "change_1d": -2.09,
+      "change_1w": 1.54,
+      "change_1m": -11.42,
+      "change_ytd": 52.52,
+      "change_1y": 48.61,
+      "from_high": -21.6,
+      "from_low": 57.5,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.7,
+      "spark": [
+       101.21,
+       107.63,
+       104.61,
+       105.68,
+       108.75,
+       105.83,
+       104.82,
+       103.87,
+       100.34,
+       99.25,
+       103.08,
+       106.6,
+       104.32,
+       105.28,
+       102.59,
+       103.53,
+       102.31,
+       102.25,
+       100.32,
+       100.58,
+       100.2,
+       104.28,
+       104.72,
+       106.65,
+       105.69,
+       106.06,
+       105.92,
+       109.86,
+       109.55,
+       108.79,
+       108.82,
+       113.17,
+       116.72,
+       115.81,
+       113.88,
+       115.32,
+       114.88,
+       117.64,
+       104.77,
+       103.6,
+       94.62,
+       98.29,
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       92.81
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "US-Anleihe 10 Jahre (Rendite)",
+      "kind": "yield",
+      "unit": "%",
+      "decimals": 2,
+      "price": 5.054,
+      "date": "2026-12-01",
+      "change_1d": 0.13,
+      "change_1w": 0.14,
+      "change_1m": 0.12,
+      "change_ytd": 0.89,
+      "change_1y": 0.96,
+      "from_high": -4.8,
+      "from_low": 27.6,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": null,
+      "spark": [
+       4.806,
+       4.837,
+       4.944,
+       4.975,
+       4.961,
+       4.996,
+       5.006,
+       4.947,
+       4.998,
+       4.963,
+       4.968,
+       5.114,
+       5.162,
+       5.184,
+       5.24,
+       5.255,
+       5.293,
+       5.237,
+       5.277,
+       5.311,
+       5.269,
+       5.277,
+       5.231,
+       5.244,
+       5.24,
+       5.217,
+       5.19,
+       5.089,
+       5.098,
+       5.136,
+       5.117,
+       5.146,
+       4.953,
+       4.988,
+       4.986,
+       4.993,
+       5.045,
+       4.989,
+       4.929,
+       4.894,
+       4.952,
+       4.894,
+       4.837,
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054
+      ]
+     },
+     {
+      "symbol": "BTC-EUR",
+      "name": "Bitcoin",
+      "kind": "price",
+      "unit": "€",
+      "decimals": 0,
+      "price": 55075.019531,
+      "date": "2026-12-02",
+      "change_1d": 0.68,
+      "change_1w": -0.13,
+      "change_1m": -16.56,
+      "change_ytd": -26.16,
+      "change_1y": -29.89,
+      "from_high": -28.3,
+      "from_low": 7.3,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.3,
+      "spark": [
+       75299.0,
+       76833.0,
+       76473.0,
+       76031.0,
+       74352.0,
+       72842.0,
+       73673.0,
+       74009.0,
+       74684.0,
+       73266.0,
+       74184.0,
+       72858.0,
+       73258.0,
+       72517.0,
+       72413.0,
+       73057.0,
+       72995.0,
+       73882.0,
+       74784.0,
+       72463.0,
+       72376.0,
+       72109.0,
+       71341.0,
+       71603.0,
+       72624.0,
+       72849.0,
+       69551.0,
+       68899.0,
+       69141.0,
+       70136.0,
+       68504.0,
+       69016.0,
+       71568.0,
+       67637.0,
+       67956.0,
+       67957.0,
+       66908.0,
+       67030.0,
+       66007.0,
+       66669.0,
+       64566.0,
+       61912.0,
+       58174.0,
+       59236.0,
+       58967.0,
+       59034.0,
+       57408.0,
+       56441.0,
+       53586.0,
+       54790.0,
+       55745.0,
+       56117.0,
+       54505.0,
+       55038.0,
+       55147.0,
+       54700.0,
+       54193.0,
+       54844.0,
+       54706.0,
+       55075.0
+      ]
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 156.669998,
+    "change_1d": 2.7,
+    "change_1w": -5.08,
+    "change_1m": -23.44,
+    "change_ytd": -15.99,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Halbleiter",
+    "score": 6.16,
+    "reasons": [
+     "−23,4 % in einem Monat",
+     "In 9 Artikeln von heute erwähnt"
+    ],
+    "mentions": 9,
+    "stories": [
+     {
+      "title": "Nvidia-Chef Huang: Keine sensiblen Informationen verraten",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+     },
+     {
+      "title": "Enge Zusammenarbeit mit SpaceX: Nvidia will 2027 KI-Rechenzentren ins All schicken",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+     }
+    ]
+   },
+   {
+    "symbol": "1211.HK",
+    "name": "BYD",
+    "unit": "HK$",
+    "decimals": 2,
+    "price": 56.400002,
+    "change_1d": -5.84,
+    "change_1w": -2.67,
+    "change_1m": -22.05,
+    "change_ytd": -40.69,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-02",
+    "sector": "Autos",
+    "score": 5.89,
+    "reasons": [
+     "Kursrutsch von −5,8 % an einem Handelstag, etwa 3-mal so stark wie üblich",
+     "−22,1 % in einem Monat",
+     "Neues Jahrestief"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "AAPL",
+    "name": "Apple",
+    "unit": "$",
+    "decimals": 2,
+    "price": 351.190002,
+    "change_1d": -0.79,
+    "change_1w": 0.6,
+    "change_1m": 1.9,
+    "change_ytd": 29.18,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Technik",
+    "score": 4.0,
+    "reasons": [
+     "In 5 Artikeln von heute erwähnt"
+    ],
+    "mentions": 5,
+    "stories": [
+     {
+      "title": "US-Investor Warren Buffett ist tot",
+      "url": "https://www.dawn.com/news/2048503/warren-buffet-billionaire-investor-and-philanthropist-dies-at-96"
+     },
+     {
+      "title": "Sie können Claude jetzt verwenden, indem Sie mit Ihrer Apple Watch sprechen",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+     }
+    ]
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet (Google)",
+    "unit": "$",
+    "decimals": 2,
+    "price": 299.980011,
+    "change_1d": 1.63,
+    "change_1w": 6.34,
+    "change_1m": 7.2,
+    "change_ytd": -4.16,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Internet",
+    "score": 4.0,
+    "reasons": [
+     "In 5 Artikeln von heute erwähnt"
+    ],
+    "mentions": 5,
+    "stories": [
+     {
+      "title": "Zwei-Faktor-Authentisierung: Googles 2FA-App stürzt auf iPhones ab",
+      "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/"
+     }
+    ]
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "unit": "$",
+    "decimals": 2,
+    "price": 180.550003,
+    "change_1d": 7.22,
+    "change_1w": 13.3,
+    "change_1m": -1.93,
+    "change_ytd": 1.58,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Software",
+    "score": 3.61,
+    "reasons": [
+     "Kurssprung von +7,2 % an einem Handelstag, etwa 2-mal so stark wie üblich"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "unit": "€",
+    "decimals": 2,
+    "price": 774.400024,
+    "change_1d": -2.11,
+    "change_1w": 6.78,
+    "change_1m": -25.37,
+    "change_ytd": -50.39,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-30",
+    "sector": "Rüstung",
+    "score": 3.29,
+    "reasons": [
+     "−25,4 % in einem Monat",
+     "In 1 Artikel von heute erwähnt"
+    ],
+    "mentions": 1,
+    "stories": []
+   }
+  ],
+  "companies": [
+   {
+    "symbol": "AIR.PA",
+    "name": "Airbus",
+    "unit": "€",
+    "decimals": 2,
+    "price": 193.539993,
+    "change_1d": -1.11,
+    "change_1w": -1.11,
+    "change_1m": 0.59,
+    "change_ytd": -2.45,
+    "trend": "uneinheitlich",
+    "date": "2026-11-30",
+    "sector": "Luftfahrt"
+   },
+   {
+    "symbol": "BABA",
+    "name": "Alibaba",
+    "unit": "$",
+    "decimals": 2,
+    "price": 88.550003,
+    "change_1d": 0.59,
+    "change_1w": 2.92,
+    "change_1m": -9.68,
+    "change_ytd": -39.59,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "ALV.DE",
+    "name": "Allianz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 466.799988,
+    "change_1d": 0.73,
+    "change_1w": 2.14,
+    "change_1m": 6.41,
+    "change_ytd": 19.54,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-30",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet (Google)",
+    "unit": "$",
+    "decimals": 2,
+    "price": 299.980011,
+    "change_1d": 1.63,
+    "change_1w": 6.34,
+    "change_1m": 7.2,
+    "change_ytd": -4.16,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "AMZN",
+    "name": "Amazon",
+    "unit": "$",
+    "decimals": 2,
+    "price": 262.480011,
+    "change_1d": 1.45,
+    "change_1w": 2.78,
+    "change_1m": 9.21,
+    "change_ytd": 13.72,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Handel & Cloud"
+   },
+   {
+    "symbol": "AAPL",
+    "name": "Apple",
+    "unit": "$",
+    "decimals": 2,
+    "price": 351.190002,
+    "change_1d": -0.79,
+    "change_1w": 0.6,
+    "change_1m": 1.9,
+    "change_ytd": 29.18,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Technik"
+   },
+   {
+    "symbol": "ASML.AS",
+    "name": "ASML",
+    "unit": "€",
+    "decimals": 2,
+    "price": 1222.0,
+    "change_1d": 2.0,
+    "change_1w": -3.95,
+    "change_1m": -13.51,
+    "change_ytd": 32.62,
+    "trend": "uneinheitlich",
+    "date": "2026-11-30",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "BA.L",
+    "name": "BAE Systems",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 1925.0,
+    "change_1d": -0.21,
+    "change_1w": 5.77,
+    "change_1m": -7.0,
+    "change_ytd": 12.31,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-30",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "BAS.DE",
+    "name": "BASF",
+    "unit": "€",
+    "decimals": 2,
+    "price": 51.02,
+    "change_1d": 0.95,
+    "change_1w": 2.11,
+    "change_1m": -4.56,
+    "change_ytd": 14.83,
+    "trend": "uneinheitlich",
+    "date": "2026-11-30",
+    "sector": "Chemie"
+   },
+   {
+    "symbol": "BAYN.DE",
+    "name": "Bayer",
+    "unit": "€",
+    "decimals": 2,
+    "price": 52.580002,
+    "change_1d": -0.53,
+    "change_1w": -0.75,
+    "change_1m": 3.95,
+    "change_ytd": 42.07,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-30",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "BMW.DE",
+    "name": "BMW",
+    "unit": "€",
+    "decimals": 2,
+    "price": 58.52,
+    "change_1d": -0.24,
+    "change_1w": 9.42,
+    "change_1m": 1.25,
+    "change_ytd": -37.17,
+    "trend": "uneinheitlich",
+    "date": "2026-11-30",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "unit": "$",
+    "decimals": 2,
+    "price": 341.859985,
+    "change_1d": 5.41,
+    "change_1w": 9.03,
+    "change_1m": 4.84,
+    "change_ytd": -1.23,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "1211.HK",
+    "name": "BYD",
+    "unit": "HK$",
+    "decimals": 2,
+    "price": 56.400002,
+    "change_1d": -5.84,
+    "change_1w": -2.67,
+    "change_1m": -22.05,
+    "change_ytd": -40.69,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-02",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "DBK.DE",
+    "name": "Deutsche Bank",
+    "unit": "€",
+    "decimals": 2,
+    "price": 30.469999,
+    "change_1d": 0.3,
+    "change_1w": -0.18,
+    "change_1m": 1.3,
+    "change_ytd": -7.97,
+    "trend": "uneinheitlich",
+    "date": "2026-11-30",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "DTE.DE",
+    "name": "Deutsche Telekom",
+    "unit": "€",
+    "decimals": 2,
+    "price": 27.07,
+    "change_1d": -0.92,
+    "change_1w": 3.12,
+    "change_1m": 3.76,
+    "change_ytd": -2.13,
+    "trend": "uneinheitlich",
+    "date": "2026-11-30",
+    "sector": "Telekommunikation"
+   },
+   {
+    "symbol": "DHL.DE",
+    "name": "DHL Group",
+    "unit": "€",
+    "decimals": 2,
+    "price": 58.299999,
+    "change_1d": 1.39,
+    "change_1w": 0.31,
+    "change_1m": -0.65,
+    "change_ytd": 24.76,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-30",
+    "sector": "Logistik"
+   },
+   {
+    "symbol": "LLY",
+    "name": "Eli Lilly",
+    "unit": "$",
+    "decimals": 2,
+    "price": 1376.939941,
+    "change_1d": -1.25,
+    "change_1w": 0.9,
+    "change_1m": -2.86,
+    "change_ytd": 28.13,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "HAG.DE",
+    "name": "Hensoldt",
+    "unit": "€",
+    "decimals": 2,
+    "price": 84.120003,
+    "change_1d": 1.08,
+    "change_1w": 9.45,
+    "change_1m": -1.75,
+    "change_ytd": 14.6,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-30",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "IFX.DE",
+    "name": "Infineon",
+    "unit": "€",
+    "decimals": 2,
+    "price": 44.419998,
+    "change_1d": 2.14,
+    "change_1w": -8.26,
+    "change_1m": -12.14,
+    "change_ytd": 17.73,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-30",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase",
+    "unit": "$",
+    "decimals": 2,
+    "price": 324.109985,
+    "change_1d": 0.56,
+    "change_1w": 2.35,
+    "change_1m": -3.84,
+    "change_ytd": 0.59,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "LMT",
+    "name": "Lockheed Martin",
+    "unit": "$",
+    "decimals": 2,
+    "price": 599.25,
+    "change_1d": -1.87,
+    "change_1w": 4.82,
+    "change_1m": -5.92,
+    "change_ytd": 23.9,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "MBG.DE",
+    "name": "Mercedes-Benz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 38.455002,
+    "change_1d": -1.27,
+    "change_1w": 2.21,
+    "change_1m": -5.47,
+    "change_ytd": -35.98,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-30",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "META",
+    "name": "Meta",
+    "unit": "$",
+    "decimals": 2,
+    "price": 647.969971,
+    "change_1d": 2.29,
+    "change_1w": 8.43,
+    "change_1m": 5.36,
+    "change_ytd": -1.84,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft",
+    "unit": "$",
+    "decimals": 2,
+    "price": 475.459991,
+    "change_1d": -2.41,
+    "change_1w": -3.46,
+    "change_1m": -8.9,
+    "change_ytd": -1.69,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Software"
+   },
+   {
+    "symbol": "MUV2.DE",
+    "name": "Munich Re",
+    "unit": "€",
+    "decimals": 2,
+    "price": 583.400024,
+    "change_1d": -0.34,
+    "change_1w": 0.17,
+    "change_1m": 2.89,
+    "change_ytd": 3.77,
+    "trend": "Aufwärtstrend",
+    "date": "2026-11-30",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "NOVO-B.CO",
+    "name": "Novo Nordisk",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 280.25,
+    "change_1d": -0.12,
+    "change_1w": 5.22,
+    "change_1m": 5.32,
+    "change_ytd": -13.84,
+    "trend": "uneinheitlich",
+    "date": "2026-11-30",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 156.669998,
+    "change_1d": 2.7,
+    "change_1w": -5.08,
+    "change_1m": -23.44,
+    "change_ytd": -15.99,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "unit": "$",
+    "decimals": 2,
+    "price": 180.550003,
+    "change_1d": 7.22,
+    "change_1w": 13.3,
+    "change_1m": -1.93,
+    "change_ytd": 1.58,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Software"
+   },
+   {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "unit": "€",
+    "decimals": 2,
+    "price": 774.400024,
+    "change_1d": -2.11,
+    "change_1w": 6.78,
+    "change_1m": -25.37,
+    "change_ytd": -50.39,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-30",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "SAP.DE",
+    "name": "SAP",
+    "unit": "€",
+    "decimals": 2,
+    "price": 192.360001,
+    "change_1d": -1.68,
+    "change_1w": 3.23,
+    "change_1m": -8.94,
+    "change_ytd": -7.67,
+    "trend": "uneinheitlich",
+    "date": "2026-11-30",
+    "sector": "Software"
+   },
+   {
+    "symbol": "SHEL.L",
+    "name": "Shell",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 3691.5,
+    "change_1d": 1.33,
+    "change_1w": 3.49,
+    "change_1m": -8.55,
+    "change_ytd": 34.73,
+    "trend": "uneinheitlich",
+    "date": "2026-11-30",
+    "sector": "Öl & Gas"
+   },
+   {
+    "symbol": "SIE.DE",
+    "name": "Siemens",
+    "unit": "€",
+    "decimals": 2,
+    "price": 252.899994,
+    "change_1d": 0.12,
+    "change_1w": -4.62,
+    "change_1m": -4.8,
+    "change_ytd": 5.75,
+    "trend": "uneinheitlich",
+    "date": "2026-11-30",
+    "sector": "Industrie"
+   },
+   {
+    "symbol": "ENR.DE",
+    "name": "Siemens Energy",
+    "unit": "€",
+    "decimals": 2,
+    "price": 121.379997,
+    "change_1d": 1.85,
+    "change_1w": -4.02,
+    "change_1m": -4.36,
+    "change_ytd": 0.81,
+    "trend": "Abwärtstrend",
+    "date": "2026-11-30",
+    "sector": "Energietechnik"
+   },
+   {
+    "symbol": "TSLA",
+    "name": "Tesla",
+    "unit": "$",
+    "decimals": 2,
+    "price": 424.459991,
+    "change_1d": 2.59,
+    "change_1w": 10.12,
+    "change_1m": 6.17,
+    "change_ytd": -5.62,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "TSM",
+    "name": "TSMC",
+    "unit": "$",
+    "decimals": 2,
+    "price": 378.320007,
+    "change_1d": 3.54,
+    "change_1w": 4.05,
+    "change_1m": -6.85,
+    "change_ytd": 24.49,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "VWS.CO",
+    "name": "Vestas",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 163.199997,
+    "change_1d": -4.25,
+    "change_1w": -7.35,
+    "change_1m": -13.76,
+    "change_ytd": -5.88,
+    "trend": "uneinheitlich",
+    "date": "2026-11-30",
+    "sector": "Windkraft"
+   },
+   {
+    "symbol": "VOW3.DE",
+    "name": "Volkswagen",
+    "unit": "€",
+    "decimals": 2,
+    "price": 68.82,
+    "change_1d": 0.32,
+    "change_1w": 7.6,
+    "change_1m": -1.15,
+    "change_ytd": -33.54,
+    "trend": "uneinheitlich",
+    "date": "2026-11-30",
+    "sector": "Autos"
+   }
+  ],
+  "trends": [
+   {
+    "id": "ki",
+    "label": "Künstliche Intelligenz",
+    "mentions": 29,
+    "average": 14.6,
+    "direction": "mehr als üblich",
+    "basket_1w": 3.9,
+    "basket_1m": -5.4,
+    "members": [
+     {
+      "name": "Nvidia",
+      "change_1m": -23.44
+     },
+     {
+      "name": "Microsoft",
+      "change_1m": -8.9
+     },
+     {
+      "name": "Alphabet (Google)",
+      "change_1m": 7.2
+     },
+     {
+      "name": "Broadcom",
+      "change_1m": 4.84
+     },
+     {
+      "name": "TSMC",
+      "change_1m": -6.85
+     },
+     {
+      "name": "Palantir",
+      "change_1m": -1.93
+     },
+     {
+      "name": "SAP",
+      "change_1m": -8.94
+     }
+    ],
+    "stories": [
+     {
+      "title": "Nvidia-Chef Huang: Keine sensiblen Informationen verraten",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+     },
+     {
+      "title": "Kanadische Regierung entdeckt Verdacht auf KI-gestützten Cyberangriff",
+      "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+     }
+    ]
+   },
+   {
+    "id": "chips",
+    "label": "Chips & Halbleiter",
+    "mentions": 4,
+    "average": 1.6,
+    "direction": "etwa wie üblich",
+    "basket_1w": -0.8,
+    "basket_1m": -10.2,
+    "members": [
+     {
+      "name": "Nvidia",
+      "change_1m": -23.44
+     },
+     {
+      "name": "Broadcom",
+      "change_1m": 4.84
+     },
+     {
+      "name": "TSMC",
+      "change_1m": -6.85
+     },
+     {
+      "name": "ASML",
+      "change_1m": -13.51
+     },
+     {
+      "name": "Infineon",
+      "change_1m": -12.14
+     }
+    ],
+    "stories": [
+     {
+      "title": "Nvidia-Chef Huang: Keine sensiblen Informationen verraten",
+      "url": "https://en.mercopress.com/2026/12/01/jensen-huang-tells-congress-he-does-not-believe-he-gave-sensitive-information-to-alleged-chinese-spy?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     },
+     {
+      "title": "Enge Zusammenarbeit mit SpaceX: Nvidia will 2027 KI-Rechenzentren ins All schicken",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+     }
+    ]
+   },
+   {
+    "id": "ruestung",
+    "label": "Rüstung & Verteidigung",
+    "mentions": 4,
+    "average": 7.0,
+    "direction": "weniger als üblich",
+    "basket_1w": 6.7,
+    "basket_1m": -10.0,
+    "members": [
+     {
+      "name": "Rheinmetall",
+      "change_1m": -25.37
+     },
+     {
+      "name": "Hensoldt",
+      "change_1m": -1.75
+     },
+     {
+      "name": "BAE Systems",
+      "change_1m": -7.0
+     },
+     {
+      "name": "Lockheed Martin",
+      "change_1m": -5.92
+     }
+    ],
+    "stories": [
+     {
+      "title": "US-Demokraten halten an Schumer fest: Drastischer Wandel vertagt",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control"
+     },
+     {
+      "title": "Aufrüstung bringt in EU kaum Wachstum: US-Militärindustrie profitiert von Rüstungsboom in Europa",
+      "url": "https://taz.de/Gestiegene-Militaerausgaben-Ruestungsboom-in-Europa-bringt-vor-allem-Geld-fuer-die-US-Industrie/!6234811/"
+     }
+    ]
+   },
+   {
+    "id": "energiewende",
+    "label": "Energiewende & Klima",
+    "mentions": 4,
+    "average": 3.0,
+    "direction": "etwa wie üblich",
+    "basket_1w": -5.7,
+    "basket_1m": -9.1,
+    "members": [
+     {
+      "name": "Siemens Energy",
+      "change_1m": -4.36
+     },
+     {
+      "name": "Vestas",
+      "change_1m": -13.76
+     }
+    ],
+    "stories": [
+     {
+      "title": "IWF, Branchenkonflikt über Handelsliberalisierung",
+      "url": "https://www.dawn.com/news/2048496/imf-industry-clash-over-trade-liberalisation"
+     },
+     {
+      "title": "Erneuerbare und Stromnetzausbau: Energiegesetze sollen unter Dach und Fach sein",
+      "url": "https://taz.de/Erneuerbare-und-Stromnetzausbau/!6234796/"
+     }
+    ]
+   },
+   {
+    "id": "krypto",
+    "label": "Krypto",
+    "mentions": 2,
+    "average": 1.2,
+    "direction": "etwa wie üblich",
+    "basket_1w": -0.1,
+    "basket_1m": -16.6,
+    "members": [
+     {
+      "name": "Bitcoin",
+      "change_1m": -16.56
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "zinsen",
+    "label": "Zinsen & Inflation",
+    "mentions": 4,
+    "average": null,
+    "direction": "",
+    "basket_1w": 1.1,
+    "basket_1m": 1.7,
+    "members": [
+     {
+      "name": "Deutsche Bank",
+      "change_1m": 1.3
+     },
+     {
+      "name": "Allianz",
+      "change_1m": 6.41
+     },
+     {
+      "name": "Munich Re",
+      "change_1m": 2.89
+     },
+     {
+      "name": "JPMorgan Chase",
+      "change_1m": -3.84
+     },
+     {
+      "name": "US-Anleihe 10 Jahre (Rendite)",
+      "change_1m": 0.12
+     }
+    ],
+    "stories": [
+     {
+      "title": "IWF, Branchenkonflikt über Handelsliberalisierung",
+      "url": "https://www.dawn.com/news/2048496/imf-industry-clash-over-trade-liberalisation"
+     }
+    ]
+   }
+  ],
+  "failed": []
+ }
+}
