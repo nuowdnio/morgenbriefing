@@ -1,0 +1,4063 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T05:58:13.029607+00:00",
+ "window_hours": 24,
+ "top_count": 5,
+ "translator": "Argos Translate",
+ "embedder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "warnings": [],
+ "topics": [
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "europa",
+   "label": "Europa"
+  },
+  {
+   "id": "weltpolitik",
+   "label": "Weltpolitik"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft & Finanzen"
+  },
+  {
+   "id": "wissenschaft",
+   "label": "Wissenschaft"
+  },
+  {
+   "id": "technologie",
+   "label": "Technologie & KI"
+  },
+  {
+   "id": "klima",
+   "label": "Klima & Umwelt"
+  },
+  {
+   "id": "gesundheit",
+   "label": "Gesundheit"
+  },
+  {
+   "id": "kultur",
+   "label": "Kultur"
+  },
+  {
+   "id": "sport",
+   "label": "Sport"
+  }
+ ],
+ "stories": [
+  {
+   "rank": 1,
+   "topic": "weltpolitik",
+   "title": "Der US-Kongress schickt ein Gesetz, um die Freigabe weiterer Epstein-Dateien an Trump zu erzwingen, nachdem es im Senat verabschiedet wurde",
+   "summary": [
+    "Trump ist auf Fotos mit Epstein aufgetaucht, aber er hat gesagt, dass er vor Jahren alle Verbindungen zu ihm abgebrochen hat.",
+    "Es geht jetzt an Trump, der nicht gesagt hat, ob er es unterschreiben wird.",
+    "Der Senat genehmigte den Epstein Files Transparency Act II einstimmig, ohne aufgezeichnete Abstimmung, einen Tag, nachdem er das Repräsentantenhaus mit überwältigenden 419-4 Stimmen freigab."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 3,
+   "published": "2026-12-03T04:12:37+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in"
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-us-senate-unanimously-passes-epstein-bill-trump-signing-uncertain/"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048570/bill-for-forcing-release-of-more-epstein-files-heads-to-trumps-desk-after-us-senate-passage"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/02/us-house-of-representatives-passes-bill-to-compel-the-release-of-more-epstein-records"
+    }
+   ],
+   "details": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-us-senate-unanimously-passes-epstein-bill-trump-signing-uncertain/",
+     "title": "US-Senat einstimmig verabschiedet Epstein bill, Trump Unterzeichnung unsicher",
+     "text": [
+      "WASHINGTON, 2. Dezember (Reuters) - Der US-Senat hat am Mittwoch einstimmig einen Vorschlag angenommen, um die Veröffentlichung weiterer Dateien im Zusammenhang mit dem verstorbenen verurteilten Sexualstraftäter Jeffrey Epstein zu erzwingen, so dass Präsident Donald Trump entscheiden muss, ob er ihn unterschreiben und eine Kontroverse neu entfachen soll, die seine zweite Amtszeit verfolgt hat."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048570/bill-for-forcing-release-of-more-epstein-files-heads-to-trumps-desk-after-us-senate-passage",
+     "title": "Gesetzentwurf für die erzwungene Veröffentlichung weiterer Epstein-Aktenköpfe an Trumps Schreibtisch nach der Passage des US-Senats",
+     "text": [
+      "Der US-Senat stimmte am Mittwoch einstimmig einem Vorschlag zu, die Veröffentlichung weiterer Dateien im Zusammenhang mit dem verstorbenen verurteilten Sexualstraftäter Jeffrey Epstein zu erzwingen, die Maßnahme an Präsident Donald Trump zu senden, um zu entscheiden, ob er unterschreiben soll, und einen Kampf zu schüren, der seine zweite Amtszeit verfolgt hat.",
+      "Zwei demokratische Senatoren hatten die Kammer aufgefordert, den seltenen Schritt zu unternehmen, der einstimmige Zustimmung genannt wurde, um die Gesetzgebung zu genehmigen, einen Tag nachdem das von den Republikanern kontrollierte Repräsentantenhaus die Maßnahme mit fast einstimmiger Unterstützung verabschiedet hatte."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/02/us-house-of-representatives-passes-bill-to-compel-the-release-of-more-epstein-records",
+     "title": "US-Repräsentantenhaus verabschiedet Gesetzentwurf, um die Veröffentlichung weiterer Epstein-Aufzeichnungen zu erzwingen",
+     "text": [
+      "Epstein, ein gut vernetzter Finanzier, tötete sich in einem Gefängnis in Manhattan, als er 2019 auf den Prozess wartete, weil er Minderjährige sexuell missbraucht und gehandelt hatte."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "topic": "weltpolitik",
+   "title": "China und Nordkorea rücken näher zusammen, während Xi und Kim die Zusammenarbeit vertiefen",
+   "summary": [
+    "China und Nordkorea streben nach engeren Handels- und politischen Beziehungen, da Kim Jong-uns seltener Staatsbesuch in Peking fortgesetzt wird.",
+    "China und Nordkorea lobten ihre sich vertiefende Zusammenarbeit am Mittwoch, dem zweiten Tag des ersten Staatsbesuchs des nordkoreanischen Führers Kim Jong Un in China, als Peking und Pjöngjang näher rückten.",
+    "Südkorea hofft, dass ihr Austausch Frieden und Stabilität unterstützen wird, aber in der Darstellung des Gipfels am Dienstag erwähnte kein Land das Atomprogramm des Nordens."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 3,
+   "published": "2026-12-02T11:50:10+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/02/china-and-north-korea-draw-closer-as-leaders-pledge-deeper-cooperation"
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-kcna/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/02/china-and-north-korea-draw-closer-as-leaders-pledge-deeper-cooperation",
+     "title": "China und Nordkorea rücken näher zusammen, während die Staats- und Regierungschefs eine engere Zusammenarbeit versprechen",
+     "text": [],
+     "machine_translated": true
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-kcna/",
+     "title": "Kim sagt Chinas Xi Nordkoreas primäre strategische Aufgabe ist die Stärkung ihrer Beziehungen, KCNA",
+     "text": [
+      "Der nordkoreanische Führer Kim Jong Un sagte dem chinesischen Präsidenten Xi Jinping bei einem Gipfeltreffen in Peking, dass Pjöngjangs primäre strategische Aufgabe darin bestehe, die Beziehungen zwischen den beiden Ländern zu stärken, berichtete die staatliche Nachrichtenagentur KCNA am Mittwoch."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "topic": "weltpolitik",
+   "title": "USA warnen eindringlich vor Eskalation des Ukraine-Kriegs",
+   "summary": [
+    "Nato-Staaten beraten über Gegenmaßnahmen.",
+    "Russische Raketen und Drohnen über ukrainischem Gebiet abschießen, bevor sie Nato-Gebiet erreichen?",
+    "Die USA sehen eine wachsende Gefahr, dass Russlands Krieg auf weitere Länder übergreift."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 2,
+   "published": "2026-12-03T00:55:43+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/usa-warnung-ausweitung-ukraine-krieg-russland-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Treffen-der-Nato-Aussenminister/!6235207/"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/ausland/usa-warnung-ausweitung-ukraine-krieg-russland-100.html",
+     "title": "",
+     "text": [
+      "Doch wie weit darf das Bündnis gehen?"
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+     "title": "Da Rubio warnt, dass sich der Krieg in der Ukraine ausbreiten könnte, wie könnte NATO hineingezogen werden?",
+     "text": [
+      "Polen drängt auf Raketenabfang über der Ukraine, da Italien vor einer Eskalation jenseits der Südflanke von NATO warnt."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Treffen-der-Nato-Aussenminister/!6235207/",
+     "title": "Treffen der Nato-Außenminister: Rubio warnt vor Ausweitung des Ukrainekriegs",
+     "text": [
+      "Das Militärbündnis ist sich darüber uneins."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "topic": "technologie",
+   "title": "Jensen Huang: Nvidia-Chef mit Gedächtnislücken in Kongress-Befragung",
+   "summary": [
+    "Nvidia-Chef Jensen Huang ist nach seiner Rückkehr von US-Abgeordneten befragt worden.",
+    "Laut ihnen konnte er sich an sehr vieles nicht erinnern."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 3,
+   "published": "2026-12-02T18:21:06+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/02/nvidia-ceo-jensen-huang-makes-surprise-appearance-at-washington-conference"
+    },
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/jensen-huang-nvidia-chef-mit-gedaechtnisluecken-in-kongress-befragung-2612-215907.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/02/nvidia-ceo-jensen-huang-makes-surprise-appearance-at-washington-conference",
+     "title": "Nvidia CEO Jensen Huang erscheint überraschend auf der Konferenz in Washington",
+     "text": [
+      "Huang nahm an einem Panel zum Thema Sicherheit teil und diskutierte über autonome Systeme, Infrastruktur und die jüngsten Geschäftsankündigungen von Nvidia, obwohl nicht geplant war, um zu sprechen."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+     "title": "Nvidia CEO Jensen Huangs Gehör in einem Wort: Yikes",
+     "text": [
+      "In seinem 12-stündigen Zeugnis der geschlossenen Tür gab Huang zu, nach China umgeleitet worden zu sein.",
+      "Er sagte auch aus, dass JD Vance den Vorstand von Nvidia unter Druck gesetzt hatte, ihn wieder einzusetzen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "topic": "weltpolitik",
+   "title": "Internationale Vermittlungen: Sudan-Quartett schrumpft zum Trio",
+   "summary": [
+    "Die Vereinigten Arabischen Emirate steigen aus den Sudan-Friedensbemühungen aus.",
+    "Sie sind der Hauptverbündete von Sudans aufständischer RSF-Miliz."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-02T21:14:58+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-uae-pulls-out-of-sudan-peace-group-as-efforts-to-end-war-falter/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Internationale-Vermittlungen/!6235174/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-uae-pulls-out-of-sudan-peace-group-as-efforts-to-end-war-falter/",
+     "title": "Die Vereinigten Arabischen Emirate ziehen sich aus der sudanesischen Friedensgruppe zurück, da die Bemühungen zur Beendigung des Kriegs stocken",
+     "text": [
+      "DUBAI, 2. Dezember (Reuters) - Die Vereinigten Arabischen Emirate haben sich aus einer Vier-Länder-Gruppe zurückgezogen, die eingerichtet wurde, um ein Ende des Krieges im Sudan zu vermitteln, und damit eine bereits gescheiterte diplomatische Anstrengung in Unsicherheit gebracht, die die durch den Konflikt verursachte Verwüstung nicht eingedämmt hatte."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "topic": "weltpolitik",
+   "title": "Israel demontiert 6 Siedler-Außenposten im Westjordanland nach einer Welle von Angriffen auf Kirchen",
+   "summary": [
+    "Siedler-Außenposten sind Gemeinschaften, die aus wenigen Personen oder Familien bestehen, die in Wohnwagen oder Fertighäusern ohne offizielle Genehmigung der israelischen Regierung leben.",
+    "Israel hat die Westbank seit 1967 besetzt.",
+    "Israel sagte am Mittwoch, es habe sechs Siedler-Außenposten im Westjordanland abgebaut, einen Tag nach einer Reihe von Angriffen auf Kirchen auf palästinensischem Gebiet, die einen seltenen einstimmigen Aufschrei von israelischen Politikern auslösten."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-02T15:34:03+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048563/israel-dismantles-6-west-bank-settler-outposts-after-wave-of-attacks-on-churches"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/02/israel-dismantles-six-west-bank-settler-outposts-after-wave-of-attacks-military-says"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048563/israel-dismantles-6-west-bank-settler-outposts-after-wave-of-attacks-on-churches",
+     "title": "",
+     "text": [
+      "Die nächtlichen Angriffe, die zu Beginn der christlichen Adventszeit stattfanden, die zu Weihnachten führte, kamen als Siedlergewalt gegen Palästinenser im von Israel besetzten Gebiet zunahm, wobei die Täter sehr selten zur Rechenschaft gezogen wurden.",
+      "\"Personal setzt das Gesetz gegen sechs illegale Außenposten durch ... gleichzeitig\", sagte das israelische Militär und fügte hinzu, dass die Außenposten \"als Brennpunkte der Gewalt dienen, von denen Dutzende von Randalierern extremistische Gewalt und Verbrechen begangen haben\".",
+      "In einer separaten Erklärung sagte die Armee, sie habe acht Verdächtige festgenommen und \"sechs Fahrzeuge, darunter illegale Fahrzeuge, sowie Strukturen, Baumaschinen und Energiegeräte\" beschlagnahmt."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/02/israel-dismantles-six-west-bank-settler-outposts-after-wave-of-attacks-military-says",
+     "title": "Israel demontiert sechs Westbank-Siedler-Außenposten nach einer Welle von Angriffen, sagt das Militär",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "topic": "weltpolitik",
+   "title": "US-Gericht erlaubt Hinrichtung von Fort-Hood-Attentäter",
+   "summary": [
+    "Der verurteilte Attentäter von Fort Hood darf in Texas nun doch hingerichtet werden.",
+    "Ein Berufungsgericht hob die Aussetzung einer unteren Instanz wegen rechtlicher Fehler auf."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-03T01:17:35+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/militaerhinrichtung-texas-gericht-erlaubnis-100.html"
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-03-us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-03-us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/",
+     "title": "US-Berufungsgericht erlaubt Hinrichtung von Fort Hood Shooter zu gehen",
+     "text": [
+      "WASHINGTON, 2. Dezember (Reuters) - Ein Bundesberufungsgericht am Mittwoch erlaubte dem US-Militär, mit Plänen zur Hinrichtung von Nidal Hasan, dem ehemaligen US-Armeemajor, der 2009 in Fort Hood in Texas wegen der Tötung von 13 Menschen verurteilt wurde, voranzukommen, eine Aufhebung einer niedrigeren Gerichtsentscheidung von Anfang der Woche."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "topic": "weltpolitik",
+   "title": "Parlamente in Indien: Bis zu 50 Prozent mehr Abgeordnete",
+   "summary": [
+    "Wahlkreisreform ruft starke Kritik aus der Opposition und Zivilgesellschaft hervor.",
+    "Sie befürchten eine Verschiebung der Machtverhältnisse."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-02T18:55:00+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Parlamente-in-Indien/!6235151/"
+    }
+   ],
+   "details": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+     "title": "Ein größeres Parlament, neu gezeichnete Bezirke: Was Modis Plan für Indien bedeuten könnte",
+     "text": [
+      "Die Expansion könnte den politischen Einfluss weiter in Richtung bevölkerungsreicher nördlicher Staaten verlagern und Bedenken hinsichtlich einer ungleichen Vertretung aufwerfen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "topic": "weltpolitik",
+   "title": "Pentagon: China hat neue Waffe im Weltraum getestet",
+   "summary": [
+    "China soll ein neues Waffensystem im All getestet haben.",
+    "Die USA sehen darin eine Bedrohung ihrer Sicherheit und warnen vor einer zunehmenden Militarisierung des Weltraums."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-02T17:23:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/china-weltraum-waffe-test-100.html"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
+     "title": "China hat kürzlich einen Weltraumwaffen-Test durchgeführt, sagt das Pentagon",
+     "text": [
+      "Die USA hatten jahrelang davor gewarnt, dass Rivalen wie China und Russland eine globale Grenze, die seit langem in Verträgen vereinbart wurde, möglicherweise nur für friedliche Zwecke nutzen sollten."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "topic": "europa",
+   "title": "Mercosur-Rindfleischproduzenten und Fleischpacker lehnen Macrons Kritik an brasilianischem Rindfleisch ab",
+   "summary": [
+    "Das Mercosur-Fleischforum hat die Beschreibung des brasilianischen Rindfleischs durch den französischen Präsidenten Emmanuel Macron als \"dotiert\" und die Beschränkungen der EU für Einfuhren tierischer Erzeugnisse aus Brasilien am Vorabend des Blockgipfels in Montevideo abgelehnt."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T04:23:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/03/mercosur-beef-producers-and-meatpackers-reject-macron-s-criticism-of-brazilian-beef?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 11,
+   "topic": "technologie",
+   "title": "So geht die EU gegen KI-Nacktbilder vor",
+   "summary": [
+    "Solche Anwendungen sind jetzt in der EU verboten.",
+    "Dezember 2026 gelten in der EU neue Vorgaben für KI-generierte Inhalte.",
+    "Davon sind sämtliche KI-Modelle betroffen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 1,
+   "published": "2026-12-02T20:58:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/nudifier-app-nacktbilder-eu-verbot-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Verbot-von-KI-fuer-Nacktbilder/!6235141/"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/deepfakes-verbot-von-nacktbildgeneratoren-in-kraft-getreten-2612-215905.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/nudifier-app-nacktbilder-eu-verbot-100.html",
+     "title": "",
+     "text": [
+      "Ein Klick und plötzlich wird aus dem normalen Foto ein Nacktbild - ohne Zustimmung der Betroffenen."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Verbot-von-KI-fuer-Nacktbilder/!6235141/",
+     "title": "Verbot von KI für Nacktbilder: Jetzt sind die Männer dran",
+     "text": [
+      "Die EU nimmt KI-Systeme in die Pflicht, Deutschland will Täter bestrafen.",
+      "Doch männliches Anspruchsdenken lässt sich nicht allein per Gesetz abschaffen."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "url": "https://www.golem.de/news/deepfakes-verbot-von-nacktbildgeneratoren-in-kraft-getreten-2612-215905.html",
+     "title": "Deepfakes: Verbot von Nacktbildgeneratoren in Kraft getreten",
+     "text": [
+      "Zum 2."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "topic": "deutschland",
+   "title": "Linke: Würden CDU-Kandidaten in Sachsen-Anhalt unterstützen",
+   "summary": [
+    "Linken-Politikerin von Angern würde auf die Kandidatur als Ministerpräsidentin verzichten, gäbe es eine Alternative.",
+    "CDU-Politiker Throm schließt Stimmen der CDU für die AfD aus.",
+    "Bei der Wahl des Ministerpräsidenten soll jemand gegen AfD-Mann Siegmund kandidieren."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-03T02:07:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/lanz-von-angern-throm-betschka-bsw-afd-siegmund-sachsen-anhalt-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Ministerpraesident-in-Sachsen-Anhalt/!6234863/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Ministerpraesident-in-Sachsen-Anhalt/!6234863/",
+     "title": "Ministerpräsident in Sachsen-Anhalt: Eine Kandidatur mit Risiko",
+     "text": [
+      "Nur wer?",
+      "SPD und Grüne erklären, warum die Suche so schwer fällt."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "topic": "europa",
+   "title": "Italiens Salvini nennt den Islam das \"Problem Nummer eins\" des Landes",
+   "summary": [
+    "Der stellvertretende Premierminister greift den Islam an, während er vor den Wahlen im nächsten Jahr junge Anhänger der Liga versammelt."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T03:05:08+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/3/italys-salvini-calls-islamic-hatred-the-countrys-number-one-problem?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 14,
+   "topic": "technologie",
+   "title": "ChatGPT Dots: OpenAI weitet proaktive KI-Agenten auf Europa aus",
+   "summary": [
+    "OpenAI macht seine dauerhaft aktiven KI-Agenten Dots auch für Nutzer in Deutschland verfügbar."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-02T17:18:02+00:00",
+   "links": [
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/chatgpt-dots-openai-weitet-proaktive-ki-agenten-auf-europa-aus-2612-215937.html"
+    },
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    }
+   ],
+   "details": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+     "title": "OpenAI rollt Dots Agent auf ChatGPT Plus aus",
+     "text": [
+      "OpenAI aktualisiert auch das Design der mobilen ChatGPT-App mit einer Registerkarte für Punkte."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "topic": "klima",
+   "title": "Überleben der Überschreitung",
+   "summary": [
+    "Eine Temperatur, die zurückkommt, ist kein Klima, das zurückkommt.",
+    "Wenden Sie das auf den Best-Case-Peak von UNEP an und das obere Indus-Einzugsgebiet steuert plausibel auf 2,5°C oder mehr an der Spitze des Überschusses.",
+    "Pakistans eigene Senken sind dem Gipfel ausgesetzt: Ein Wald, der im Überlauf brennt, hat keinen Kohlenstoff entfernt; er hat ihn geliehen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T05:31:31+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048643/surviving-the-overshoot"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048696/study-finds-world-crossed-2c-warming-threshold-last-month"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048643/surviving-the-overshoot",
+     "title": "",
+     "text": [
+      "Seit dem Pariser Abkommen vor einem Jahrzehnt wurden 1,5 Grad Celsius als eine Linie behandelt, die es zu verteidigen gilt.",
+      "Dieser Vorwand ist beendet.",
+      "Das Umweltprogramm der Vereinten Nationen (UNEP) behandelt nun Überschreitungen - Überschreitungen der Grenze, bevor sie unterschritten werden - als gegeben.",
+      "Sein niedrigster möglicher Weg erreicht Mitte des Jahrhunderts einen Spitzenwert von 1,7-1,8 °C und kehrt bis 2100 nur dann auf 1,5°C zurück, wenn die Emissionen bis 2035 um 45 Prozent sinken und rund 320 Gigatonnen CO2 entfernt werden.",
+      "Aktuelle Nationally Determined Contributions (NDCs) liefern bestenfalls ein Drittel dieses Schnitts, einen 2,6 °C-Pfad.",
+      "Die Politik hat nicht aufgeholt: Die COP30 in Belém war die erste COP, die akzeptierte, dass 1,5 °C überschritten würden."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048696/study-finds-world-crossed-2c-warming-threshold-last-month",
+     "title": "Studie findet heraus, dass die Welt im letzten Monat die Erwärmungsschwelle von 2°C überschritten hat",
+     "text": [
+      "PARIS: Die globalen Temperaturen übertrafen im November 2026 zum ersten Mal das vorindustrielle Niveau um mehr als 2 ° C, so die Daten des europäischen Copernicus-Klimaüberwachungsprogramms, die von dieser Nachrichtenagentur analysiert wurden.",
+      "Im November wurde die größte Temperaturanomalie aller Monate verzeichnet, die nach vorläufigen Daten bei 2,05 ° C über dem Durchschnitt von 1850-1900 lag - 0,05 ° C über der Obergrenze für die globale Erwärmung im Rahmen des Pariser Abkommens von 2015.",
+      "Die Temperaturziele dieses globalen Abkommens beziehen sich auf die über Jahrzehnte gemessene Erwärmung und nicht auf einzelne Monate oder Jahre."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "topic": "deutschland",
+   "title": "Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab",
+   "summary": [
+    "In unmittelbarer Nähe der deutschen Botschaft in Kiew ist eine russische Drohne abgestürzt.",
+    "Der ukrainische Präsident Selenskyj sprach von \"hinterhältigem\" Terror Russlands.",
+    "Die Explosion lässt Scheiben zerbersten, vor der Oper brennen Autos."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-02T19:13:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/kiew-deutsche-botschaft-drohne-ukraine-krieg-russland-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Absturz-von-russischer-Drohne/!6235271/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Absturz-von-russischer-Drohne/!6235271/",
+     "title": "Absturz von russischer Drohne: Deutsche Botschaft in Kyjiw beschädigt",
+     "text": [
+      "Während Retter gegen die Flammen kämpfen, droht bereits der nächste Angriff."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "topic": "technologie",
+   "title": "Tiger Global in Gesprächen, um Indiens BharatPe bei einer steilen Bewertung zu unterstützen",
+   "summary": [
+    "BharatPe sucht rund 100 Millionen Dollar an frischen Finanzierungen zu unterschiedlichen Bewertungen für bestehende und neue Investoren."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T05:00:00+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 18,
+   "topic": "deutschland",
+   "title": "Spritpreisdeckel kommt: Was kann er bringen?",
+   "summary": [
+    "Das Bundeskabinett hat den Entwurf für einen Spritpreisdeckel beschlossen, der ab Januar 2027 gelten soll.",
+    "Ab Januar soll er Entlastung bringen.",
+    "Erste Berechnungen sprechen von zehn bis 15 Euro Entlastungen pro Jahr."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-02T15:13:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Spritpreisdeckel-verabschiedet/!6235152/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Spritpreisdeckel-verabschiedet/!6235152/",
+     "title": "Spritpreisdeckel verabschiedet: Aus Rabatt wird Deckel",
+     "text": [
+      "Der Spritpreisdeckel ist im Kabinett nun beschlossene Sache.",
+      "Ökonomen zweifeln an der Wirkung."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "topic": "europa",
+   "title": "Falklands, Großbritanniens Island und lokaler Partner Kelper Stores eröffnen Niederlassung in Stanley",
+   "summary": [
+    "Iceland Foods wird am Donnerstag seinen ersten Laden auf den Falkland-Inseln eröffnen und damit eine weitere Erweiterung der internationalen Franchise-Aktivitäten des Tiefkühleinzelhändlers markieren.",
+    "Der eigenständige Laden an der Ross Road East in der Hauptstadt Stanley wird in Zusammenarbeit mit dem lokalen Einzelhändler Kelper Stores, Teil der familiengeführten Fortuna-Gruppe, eröffnet."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T12:14:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/02/falklands-uk-s-iceland-and-local-partner-kelper-stores-opens-branch-in-stanley?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 20,
+   "topic": "technologie",
+   "title": "OpenAI kehrt Cursor-Cutoff nach neuem Deal mit SpaceX um",
+   "summary": [
+    "Trotz der langen und steinigen Geschichte der Führer dieser beiden Unternehmen hat OpenAI beschlossen, Cursor nicht zu verlassen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T02:10:36+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 21,
+   "topic": "sport",
+   "title": "Ben Stokes beklagt \"traurig\" Sandpapergate stapeln sich",
+   "summary": [
+    "Der ehemalige englische Kapitän Ben Stokes hat Sympathie für die Spieler ausgedrückt, die im Sandpapergate \"Pile-on\" gefangen sind, und sagte, dass er sich für die Beteiligten bedauert."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T01:12:14+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-03/ben-stokes-sandpapergate-australia-england-ashes/107455790"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 22,
+   "topic": "europa",
+   "title": "Falklands bevorzugter Flugzeughersteller Britten-Norman geht in Verwaltung",
+   "summary": [
+    "Der langjährige Isle of Wight-Flugzeughersteller Britten-Norman ist in die Verwaltung eingetreten (zweites Mal in weniger als drei Jahren) mit rund 125 entlassenen Mitarbeitern, wie von lokalen Medien berichtet.",
+    "Das in Bembridge ansässige Unternehmen, Großbritanniens einziger unabhängiger Hersteller von Verkehrsflugzeugen, hat unter den seit langem etablierten Kunden den Falkland Islands Government Air Service, FIGAS."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T12:09:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/02/falklands-preferred-aircraft-manufacturer-britten-norman-enters-administration?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 23,
+   "topic": "technologie",
+   "title": "AI Legal Startup Manifest kauft eine Boutique-Kanzlei und startet, was ein größerer Roll-up-Trend sein könnte",
+   "summary": [
+    "Und jetzt hat die KI-Kanzlei Manifest, die im April eine Serie A aufnahm, eine 14-jährige, gegründete New Yorker Anwaltskanzlei gekauft.",
+    "AI ist in die Rechtsbranche in hohem Maße eingedrungen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T01:44:59+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 24,
+   "topic": "technologie",
+   "title": "Regierung einigt sich auf Spritpreisdeckel",
+   "summary": [
+    "Benzin und Diesel sollen ab Januar einen Preisdeckel bekommen.",
+    "Die Bundesregierung wird einen Höchstpreis für Benzin und Diesel festlegen - mit regionalen Abstufungen.",
+    "Das Gesetz ist bis Ende 2027 befristet."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-02T16:02:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundesregierung-einigung-100.html"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/ab-1-januar-bundesregierung-beschliesst-spritpreisdeckel-2612-215930.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundesregierung-einigung-100.html",
+     "title": "",
+     "text": [
+      "Nach langem Ringen hat die Koalition sich nun auf Details geeinigt.",
+      "Schon gibt es erste kritische Reaktionen."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "url": "https://www.golem.de/news/ab-1-januar-bundesregierung-beschliesst-spritpreisdeckel-2612-215930.html",
+     "title": "Ab 1. Januar: Bundesregierung beschließt Spritpreisdeckel auch für Autobahntankstellen",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "topic": "sport",
+   "title": "Britischer Radfahrer bestraft \"die Hälfte meines Lohnes\" für Rotlicht Mitte des Rennens",
+   "summary": [
+    "Oliver Peace dämpft, nachdem er und andere Fahrer von der Tour de Flanders mit einer roten Lichtstrafe getroffen wurden."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T00:25:53+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-03/cycling-oliver-peace-fumes-fined-traffic-tour-de-flanders/107455578"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 26,
+   "topic": "technologie",
+   "title": "Takeaways von Nvidia CEO's Closed-Door Befragung. Und in Erinnerung an Warren Buffett",
+   "summary": [
+    "Warren Buffett starb im Alter von 96 Jahren, nachdem er Berkshire Hathaway jahrzehntelang geführt hatte.",
+    "Die gesetzgeber, die jensen huang von nvidia befragten, sagten, das zeugnis hinterließ ihnen mehr fragen, als es beantwortete."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T12:06:30+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 27,
+   "topic": "sport",
+   "title": "United kurz trifft rock bottom in der letzten Premier League demütigen",
+   "summary": [
+    "Manchester United sinkt auf Platz 20 der englischen Premier League, bevor es durch das Ergebnis eines anderen Spiels gerettet wird."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T23:36:40+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-03/epl-wrap-united-lose-newcastle-arsenal-draw-liverpool-win/107455398"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 28,
+   "topic": "deutschland",
+   "title": "Knobloch und Friedman reisen nach Magdeburg",
+   "summary": [
+    "Die mögliche Wahl von AfD-Politiker Ulrich Siegmund sorgt für große Besorgnis.",
+    "Knobloch und Friedman wollen die Abstimmung vor Ort verfolgen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T22:34:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-knobloch-friedman-besorgt-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 29,
+   "topic": "wirtschaft",
+   "title": "Das Vertrauen der Unternehmen stabilisieren",
+   "summary": [
+    "Im Vergleich dazu sah die letzte Episode $ 2,3 Milliarden Nettoauslandskredite, so dass die Abhängigkeit von geliehenem Geld zum Aufbau von Reserven die niedrigste in dieser Runde war.",
+    "Und genau das scheint das sinkende Geschäftsvertrauen widerzuspiegeln.",
+    "Die Nettokreditaufnahme der Regierung in den ersten beiden Episoden betrug 7,3 Milliarden Dollar bzw. 10,7 Milliarden Dollar."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T04:08:33+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048641/stabilising-business-confidence"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048641/stabilising-business-confidence",
+     "title": "",
+     "text": [
+      "Die Wirtschaft hätte sich zwar stabilisieren können, aber das Vertrauen der Unternehmen ist gesunken wie nie zuvor.",
+      "Der Kontrast könnte nicht stärker sein.",
+      "Während die Regierung den Aufbau von Reserven feiert, scheinen die Unternehmen die Erosion eines soliden Investitionsumfelds zu beklagen.",
+      "Betrachten wir zuerst einige grundlegende Fakten.",
+      "Die Stabilisierung, von der die Regierung spricht, begann im Juli 2023 mit der Unterzeichnung des Standby-Abkommens mit dem IWF, das im September 2024 in die erweiterte Fondsfazilität aufgenommen wurde."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "topic": "deutschland",
+   "title": "Experte: Unsere Souveränität wird derzeit angegriffen",
+   "summary": [
+    "Wie nachhaltig ist der Rüstungsboom?",
+    "Wo entstehen künftig noch mehr Kosten - was kostet der Schutz unserer Freiheit?",
+    "Sicherheitsexperte Mölling ordnet ein."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T22:07:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/ruestungsindustrie-christian-moelling-interview-100.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/deutschland/ruestungsindustrie-christian-moelling-interview-100.html",
+     "title": "",
+     "text": [
+      "Europa rüstet auf."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "topic": "sport",
+   "title": "Neue Richtlinien für euthanasierte Pferde nach der Entdeckung von Skip Bin",
+   "summary": [
+    "Racing nsw sagt, dass es die end-of-life-richtlinien und -verfahren der branche nach der entdeckung des körpers eines melbourne cup-rennpferdes in einem auswurfbehälter überprüfen wird."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T21:19:51+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-03/racing-nsw-horse-euthanasia-guidelines-so-you-are-skip-bin/107454414"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 32,
+   "topic": "wirtschaft",
+   "title": "Der Top-Anwalt von Nvidia widersprach CEO Huang in einer Aussage, sagen US-Gesetzgeber",
+   "summary": [
+    "Tim Teter gibt neun-Stunden-interview für den Gesetzgeber inmitten der Prüfung der US-chip-Exporte nach China."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T04:54:52+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 33,
+   "topic": "deutschland",
+   "title": "Ukraine: Wie sich die Hilfsbereitschaft der Deutschen ändert",
+   "summary": [
+    "Seit fast fünf Jahren herrscht in der Ukraine Krieg.",
+    "Deutschland gehört zu den größten Unterstützern bei Militärhilfen.",
+    "Die deutsche Bevölkerung sieht das zunehmend kritisch."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T20:55:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/unterstuetzung-deutschland-kriegsmuedigkeit-ukraine-krieg-russland-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 34,
+   "topic": "wirtschaft",
+   "title": "Nepra Blocks Forward Fuel Charge Recovery",
+   "summary": [
+    "Sie forderten, dass die FFCA auf einen einzigen zukünftigen Monat anwendbar ist und auf tatsächlichen Kraftstoffdaten aus dem gerade abgeschlossenen Monat für die Vorhersagbarkeit basiert.",
+    "Der Kern der rechtlichen Schwierigkeiten von Nepra stammte jedoch aus der strategischen Richtlinie (SD76) des National Energy Plan (NEP), auf deren Grundlage die Power Division FFCA entwickelt hatte.",
+    "Sie sagten, es basierte auf Projektionen von der Spitze der ungewöhnlich hohen Kraftstoffkosten und würde ihre Cashflows beeinflussen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T02:56:19+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048668/nepra-blocks-advance-fuel-charge-recovery"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048668/nepra-blocks-advance-fuel-charge-recovery",
+     "title": "",
+     "text": [
+      "ISLAMABAD: Angesichts des starken Widerstands, hauptsächlich von Unternehmen, und offensichtlicher rechtlicher Herausforderungen für die zukunftsweisenden Kraftstoffkostenanpassungen (FFCA) der Regierung, wies die National Electric Power Regulatory Authority (Nepra) am Mittwoch die Power Division an, mit überarbeiteten Richtlinien zurückzukehren.",
+      "Während die intervenierenden Parteien die finanziellen, technischen und rechtlichen Aspekte der vorgeschlagenen dreimonatigen FFCA-Rückforderungen in Frage stellten, stellte Nepra in Frage, wie es einen neuen Tarifmechanismus genehmigen könnte, ohne zuvor die grundlegenden Anforderungen auf der Grundlage von Kraftstoff- und Preisprognosen zu erfüllen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "topic": "sport",
+   "title": "Pallister durchbricht eine weitere Barriere, als Rekorde bei Weltmeisterschaften fallen",
+   "summary": [
+    "Lani Pallister stellt zum zweiten Mal seit so vielen Tagen einen Weltrekord auf, wie Pekings Water Cube bei den Kurzstrecken-Meisterschaften schnell ist."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T20:47:34+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-03/swimming-lani-pallister-breaks-800m-record-world-championships/107454814"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 36,
+   "topic": "deutschland",
+   "title": "Bundeswehr erkennt KI-Risiko - und will eigene Lösung",
+   "summary": [
+    "Im Krieg kann KI helfen, Ziele zu erfassen und militärische Entscheidungen vorzubereiten.",
+    "Doch US-Unternehmen dominieren den Markt.",
+    "Die Bundeswehr sucht eigene Lösungen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T19:20:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/bundeswehr-kuenstliche-intelligenz-kriegsfuehrung-unabhaengigkeit-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 37,
+   "topic": "wirtschaft",
+   "title": "Finanzminister Aurangzeb sucht tiefere wirtschaftliche Beziehungen zu den USA",
+   "summary": [
+    "Während des Treffens skizzierte Herr Aurangzeb die Reformbemühungen der Regierung in den Bereichen Steuern, Energiesektor und Privatisierung und hob die Rückkehr Pakistans an die internationalen Kapitalmärkte hervor.",
+    "Pakistan übernahm im November den Vorsitz.",
+    "Der Finanzminister dankte Herrn Bessent dafür, dass er dem Internationalen Währungsfonds (IWF) weiterhin die Unterstützung der USA für Pakistans Programm zukommen ließ."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T02:23:36+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048695/finance-minister-aurangzeb-seeks-deeper-economic-ties-with-us"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048695/finance-minister-aurangzeb-seeks-deeper-economic-ties-with-us",
+     "title": "",
+     "text": [
+      "WASHINGTON: Der damalige Finanzminister Muhammad Aurangzeb traf am Mittwoch mit US-Finanzminister Scott Bessent zusammen, um über Pakistans Wirtschaftsreformprogramm, die Entwicklungen im Rahmen des Übergangs und die Möglichkeiten zur Vertiefung der bilateralen Wirtschaftsbeziehungen zu diskutieren.",
+      "Er diskutierte auch Investitionsmöglichkeiten in Energie und kritische Mineralien, laut einer offiziellen Erklärung, die mit den Medien in Washington geteilt wurde.",
+      "Er begrüßte auch die Finanzierungsunterstützung der US Export-Import Bank (EXIM) und der US International Development Finance Corporation (DFC) für in Pakistan tätige amerikanische Investoren."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "topic": "wirtschaft",
+   "title": "KI-Nutzer so zufrieden mit dem Leben wie die Öffentlichkeit, Anthropic Studie sagt",
+   "summary": [
+    "Claude-Benutzer, die sich absichtlich mit KI beschäftigen, berichten von mehr Wohlbefinden, findet die Studie."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T03:50:29+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 39,
+   "topic": "deutschland",
+   "title": "Linkin Park führt Jahrescharts von Spotify in Deutschland an",
+   "summary": [
+    "Der beliebteste Einzelsong ist von einer anderen Band - und 23 Jahre alt.",
+    "Spotify hat seinen Jahresrückblick veröffentlicht: In Deutschland wurde Linkin Park am meisten gestreamt."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T18:49:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/panorama/linkin-park-spotify-jahrescharts-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 40,
+   "topic": "wirtschaft",
+   "title": "Handelslücke schwillt 22pc in Juli-Nov",
+   "summary": [
+    "Im November stiegen die Importe um 31,87 Prozent auf 6,99 Milliarden Dollar, gegenüber 5,31 Milliarden Dollar im gleichen Monat des Vorjahres.",
+    "Das Handelsdefizit stieg 21,57 Prozent auf 39,47 Milliarden US-Dollar im Geschäftsjahr 26 von 32,46 Milliarden US-Dollar im Vorjahr.",
+    "Die Importe stiegen im Geschäftsjahr 25 um 6,57 Prozent auf 58,38 Milliarden US-Dollar, gegenüber 54,78 Milliarden US-Dollar im Vorjahr."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T01:48:02+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048689/trade-gap-swells-22pc-in-july-nov"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048689/trade-gap-swells-22pc-in-july-nov",
+     "title": "",
+     "text": [
+      "ISLAMABAD: Inmitten der steigenden Importe erhöhte sich Pakistans Handelsdefizit in den ersten fünf Monaten 2026-27 um 22,14 Prozent auf 18,92 Milliarden US-Dollar im Vergleich zu 15,49 Milliarden US-Dollar im gleichen Zeitraum des vergangenen Jahres.",
+      "Nach Angaben des pakistanischen Statistikamtes (PBS) am Mittwoch stieg das Handelsdefizit im November um 44,56 Prozent auf 4,17 Milliarden Dollar gegenüber 2,88 Milliarden Dollar im entsprechenden Monat des vergangenen Jahres.",
+      "Laut PBS-Daten stiegen die Importe in 5MFY27 um 17,13 Prozent auf 33,32 Milliarden US-Dollar, gegenüber 28,36 Milliarden US-Dollar im entsprechenden Zeitraum des vergangenen Jahres.",
+      "Monat für Monat gingen die Importe um 1,03 Prozent zurück.",
+      "Dies ist die Hauptursache für den Anstieg des Handelsdefizits.",
+      "Das sich ausweitende Handelsungleichgewicht folgt einem ähnlichen Trend der letzten Jahre."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "topic": "sport",
+   "title": "Drei Viertel der australischen Kinder erfüllen die täglichen Übungsstandards nicht",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T20:36:12+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-03/australian-children-failing-exercise-standards-report-card/107450590"
+    }
+   ],
+   "details": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "url": "https://www.abc.net.au/news/2026-12-03/australian-children-failing-exercise-standards-report-card/107450590",
+     "title": "",
+     "text": [
+      "Ein Bericht, der sich auf nationale und staatliche Umfragen stützt, stellt fest, dass drei Viertel der australischen Kinder die täglichen Übungsstandards nicht erfüllen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "topic": "gesundheit",
+   "title": "Aktuelle Pressemitteilungen des ZDF",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T05:57:15+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://presseportal.zdf.de/pressemitteilungen/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 43,
+   "topic": "sport",
+   "title": "Achraf Hakimi und Temwa Chawinga gewinnen 2026 African Player of the Year Awards",
+   "summary": [
+    "Hakimi gewinnt Rücken an Rücken Auszeichnungen, da Marokko auch die Herren Nationaltrainer und Team des Jahres Auszeichnungen."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-03T03:53:38+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/sports/2026/12/2/achraf-hakimi-temwa-chawinga-win-2026-african-player-of-the-year-awards?traffic_source=rss"
+    },
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/sports/football/929719-morocco-dominate-caf-awards-in-lagos-as-hakimi-retains-top-prize.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "url": "https://www.premiumtimesng.com/sports/football/929719-morocco-dominate-caf-awards-in-lagos-as-hakimi-retains-top-prize.html",
+     "title": "Marokko dominiert CAF Awards in Lagos, da Hakimi den Hauptpreis behält",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 44,
+   "topic": "sport",
+   "title": "Wallaroos im Dunkeln über Verträge mit Professionalität Wochen entfernt",
+   "summary": [
+    "Die Wallaroos sollten eine neue Ära der Vollzeit-Professionalität feiern.",
+    "Stattdessen sagen die spieler, dass rugby australia sie im dunkeln über ihre bedingungen und bezahlung gehalten hat, nur wenige wochen bevor das programm beginnt."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T20:02:21+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-03/wallaroos-in-the-dark-ahead-of-full-time-professionalism/107453384"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 45,
+   "topic": "klima",
+   "title": "Hinter Eskoms Kohleverträgen stehen kostspielige Verpflichtungen, die die Energiewende untergraben könnten",
+   "summary": [
+    "Letzte Woche, Open Secrets für die Öffentlichkeit bisher nicht offenbart Eskom Kohle Lieferverträge freigegeben."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T19:30:14+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-behind-eskoms-coal-contracts-lie-costly-commitments-that-could-undermine-the-energy-transition/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-behind-eskoms-coal-contracts-lie-costly-commitments-that-could-undermine-the-energy-transition/",
+     "title": "",
+     "text": [
+      "In einer Woche, in der sowohl der Zusammenbruch der Verhandlungen über ein neues Abkommen zur Eindämmung der Klimakrise bei COP31 als auch der aufgeblasene \"High Level Artificial Intelligence Learning Visit\" unseres Präsidenten im Silicon Valley, USA, stattfanden, enthüllen die Eskom-Kohleverträge diejenigen, die ein persönliches Interesse daran haben, unsere Energiewende weg von fossilen Brennstoffen zu verzögern, und zeigen, wie die Verzögerung fortgesetzt werden könnte."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 46,
+   "topic": "gesundheit",
+   "title": "FCC behauptet, die Befugnis zu fordern, entscheiden Fälle nach Artikel 175E",
+   "summary": [
+    "Die FCC lehnte jedoch den Einwand ab und hielt fest, dass Artikel 175E (5) sie ermächtigt, die Aufzeichnung von \"jedem Fall\" zu verlangen, der eine Rechtsfrage in Bezug auf die Auslegung der Verfassung beinhaltet, und eine solche Anordnung zu erlassen, die sie für richtig hält.",
+    "Im vorliegenden Fall erklärte die FCC, dass Artikel 175E (5) umfassend sei und die Ausübung dieser verfassungsmäßigen Befugnis nicht auf Verfahren beschränke, die in die ausdrücklich aufgezählte Zuständigkeit des Gerichts fallen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T01:48:32+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048685/fcc-asserts-power-to-call-decide-cases-under-article-175e"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048685/fcc-asserts-power-to-call-decide-cases-under-article-175e",
+     "title": "",
+     "text": [
+      "• Erklärt \"Call for Record\" ermächtigt es, Fälle zu entscheiden, nicht nur Aufzeichnungen zu untersuchen • lehnt Überprüfungsanträge in KP Umsatzsteuer auf Dienstleistungen Streit ISLAMABAD ab: Das Bundesverfassungsgericht (FCC) am Mittwoch bestätigte, dass seine Befugnis nach Artikel 175E (5) der Verfassung, von jedem Gericht im Land \"Call for Record\" zu verlangen, nicht nur bedeutet, einen Fall zur Prüfung zu laden, sondern auch ermächtigt es, die Angelegenheit zu entscheiden, während die Verfassung interpretiert wird.",
+      "Richter Aamer Farooq betonte dies in einem Urteil, in dem er eine Reihe von Überprüfungsanträgen gegen den 2. Februar 2026 ablehnte, ein gemeinsames Urteil in Fällen, die sich aus einem Streit um die Umsatzsteuer von Khyber Pakhtunkhwa auf Dienstleistungen ergaben."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 47,
+   "topic": "gesundheit",
+   "title": "Viele IVF-Kliniken setzen Altersgrenzen. Ärzte und politische Entscheidungsträger drängen zurück.",
+   "summary": [
+    "Diejenigen in ihren 50ern können völlig abgewiesen werden.",
+    "Patienten, die älter als 45 sind, können ihre eigenen Eier oft nicht für IVF verwenden.",
+    "Sogar jemand jüngeres kann abgelehnt werden, wenn Ärzte nicht überzeugt sind, dass das Verfahren erfolgreich sein wird oder befürchten, dass es zu Komplikationen führen kann."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T10:00:00+00:00",
+   "links": [
+    {
+     "source": "KFF Health News",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://kffhealthnews.org/health-industry/ivf-clinics-age-limits-doctors-policymakers-push-back/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 48,
+   "topic": "wirtschaft",
+   "title": "Insurance Summit: Referenten heben Schwachstellen aufgrund der Ausweitung des Versicherungsschutzes hervor",
+   "summary": [
+    "Diese eine Zahl sagt viel über die Versicherung in Pakistan aus, sagte sie.",
+    "\"Sie haben ein Gesetz, und Sie haben eine lebendige Versicherungsgemeinschaft\", sagte er.",
+    "Die Regierung muss das also nicht tun."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T14:13:26+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048508/insurance-summit-speakers-highlight-vulnerabilities-due-to-widening-insurance-protection"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048508/insurance-summit-speakers-highlight-vulnerabilities-due-to-widening-insurance-protection",
+     "title": "",
+     "text": [
+      "Der DawnMedia Insurance Summit 2026 fand am Mittwoch im Mövenpick Hotel in Karachi statt, wo Versicherungsanbieter, Wirtschaftsführer und Branchenexperten über die Zukunft von Versicherungen, Risikodeckung und Finanzschutz diskutierten.",
+      "Der Sprecher des Gipfels warnte, dass Pakistans wachsende Versicherungsschutzlücke Haushalte, Unternehmen und Landwirte anfällig für finanzielle Schocks macht, was die dringende Notwendigkeit unterstreicht, den Versicherungsschutz zu erweitern und den Ansatz des Landes für das Risikomanagement zu stärken.",
+      "Laut der nach dem Abschluss der Veranstaltung veröffentlichten Erklärung konzentrierten sich die Diskussionen auch darauf, die Versicherung für gewöhnliche Pakistaner relevanter und zugänglicher zu machen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 49,
+   "topic": "gesundheit",
+   "title": "Gavin Newsom nahm Obdachlosigkeit auf. Während er aussteigt, bleibt die Krise in Kalifornien bestehen.",
+   "summary": [
+    "Der demokratische Gouverneur und wahrscheinliche Weiße Haus hoffnungsvoll hat beispiellose Steuergelder zur Bekämpfung der Obdachlosigkeit gewidmet.",
+    "Seine ehrgeizige Agenda hat Tausende von Menschen ins Haus gebracht, doch die Krise hat sich während seiner achtjährigen Amtszeit verschärft."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T10:00:00+00:00",
+   "links": [
+    {
+     "source": "KFF Health News",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://kffhealthnews.org/health-industry/gavin-newsom-homelessness-crisis-promises-affordable-housing-california-governor/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 50,
+   "topic": "wirtschaft",
+   "title": "NAB erklärte Gelder eingefroren von der britischen Agentur \"sauberes Geld\", IHC sagte in £190m Fall",
+   "summary": [
+    "Er bestand auch darauf, dass der Prozess von Imran und Bushra in dem Fall \"nicht in der Kamera war, sondern offen im Gefängnis geführt wurde\".",
+    "Er sagte, der Fall von NAB sei, dass der Betrag bei der Staatsbank von Pakistan (SBP) hätte hinterlegt werden sollen, anstatt auf das Konto des SC überwiesen zu werden.",
+    "Safdar antwortete, dass er verpflichtet sei, alle relevanten Aspekte des Falles abzudecken."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T13:38:22+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048538/nab-declared-funds-frozen-by-british-agency-clean-money-ihc-told-in-ps190m-case"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048538/nab-declared-funds-frozen-by-british-agency-clean-money-ihc-told-in-ps190m-case",
+     "title": "",
+     "text": [
+      "ISLAMABAD: Der Anwalt des inhaftierten ehemaligen Premierministers Imran Khan und seiner Frau Bushra Bibi argumentierten am Mittwoch vor dem Obersten Gerichtshof von Islamabad (IHC), dass die Gelder des Immobilientycoons Malik Riaz, die von der britischen National Crime Agency (NCA) eingefroren wurden, vom National Accountability Bureau (NAB) für \"sauberes Geld\" erklärt worden seien.",
+      "Imran - seit dem 5. August 2023 inhaftiert, weil er Details von Toshakhana-Geschenken verschwiegen hat - verbüßt eine 14-jährige Haftstrafe im Adiala-Gefängnis von Rawalpindi im Fall von 190 Millionen Pfund, auch bekannt als Al-Qadir Trust Fall."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 51,
+   "topic": "europa",
+   "title": "Big Tobacco Rampen bis UK Nikotinbeutel-marketing vor ad ban",
+   "summary": [
+    "Große Tabakunternehmen treiben die Vermarktung von Nikotinbeuteln voran und unterzeichnen Sponsoring-Deals, bevor ein britisches Verbot solcher Aktivitäten im nächsten Jahr in Kraft tritt, um Marken in einem der am schnellsten wachsenden Märkte der Branche zu zementieren, so Führungskräfte und Branchendaten."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T11:35:45+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-big-tobacco-ramps-up-uk-nicotine-pouch-marketing-ahead-of-ad-ban/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 52,
+   "topic": "gesundheit",
+   "title": "Islamabad Bezirksverwaltung verbietet Verkauf von Antibiotika ohne Rezept",
+   "summary": [
+    "Laut Experten des NIH und der Weltgesundheitsorganisation (WHO) sind in Pakistan jährlich mehr als 200.000 Todesfälle zu verzeichnen.",
+    "Laut einer Empfehlung der DHO wurden alle Apotheken und medizinischen Geschäfte angewiesen, die ICT Drug Sale Rules 2013 strikt einzuhalten und sicherzustellen, dass kein Antibiotikum ohne gültiges Rezept eines registrierten Arztes verkauft oder abgegeben wird."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T15:59:42+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048566/islamabad-district-administration-bans-sale-of-antibiotics-sans-prescription"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048566/islamabad-district-administration-bans-sale-of-antibiotics-sans-prescription",
+     "title": "",
+     "text": [
+      "ISLAMABAD: Das Bezirksgesundheitsamt (DHO) hat alle Apotheken und Krankenkassen in der Bundeshauptstadt angewiesen, den Verkauf von Antibiotika ohne Rezepte von registrierten Ärzten einzustellen und vor rechtlichen Schritten gegen Verletzer zu warnen.",
+      "Die von der Bezirksgesundheitsbeauftragten Dr. Syeda Rashida Batool erlassene Richtlinie zielt darauf ab, den unnötigen und unangemessenen Einsatz von Antibiotika einzudämmen und die wachsende Bedrohung durch antimikrobielle Resistenzen (AMR) anzugehen.",
+      "Apotheker wurden auch angewiesen, Patienten angemessen zu führen und den unnötigen, wahllosen und unsachgemäßen Gebrauch von Antibiotika zu verhindern."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 53,
+   "topic": "europa",
+   "title": "Mindestens 4 Tote, 11 Verletzte bei Gebäudebrand in der Nähe von Spaniens Barcelona",
+   "summary": [
+    "Mindestens 4 Menschen wurden bei einem Brand in einem Wohngebäude in der Nähe der nordöstlichen spanischen Stadt Barcelona getötet und 11 verletzt, teilte die regionale Feuerwehr Kataloniens am Mittwoch mit."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T11:35:21+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-at-least-4-killed-11-injured-in-building-fire-near-spains-barcelona/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 54,
+   "topic": "europa",
+   "title": "Innenministerkonferenz in Hamburg: Länder wollen obdachlose EU-Bürger abschieben",
+   "summary": [
+    "Die Länder wollen hart gegen Menschen vorgehen, die auf der Straße leben.",
+    "Doch selbst einer zuständigen Ministerin scheint das nicht zu behagen.",
+    "Bei der Innenministerkonferenz bringt Hamburg einen Antrag ein, durch den osteuropäische Obdachlose leichter abgeschoben werden sollen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T16:56:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Innenministerkonferenz-in-Hamburg/!6235074/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Neue-Ausreiseregelung-fuer-Obdachlose/!6235125/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Neue-Ausreiseregelung-fuer-Obdachlose/!6235125/",
+     "title": "Neue Ausreiseregelung für Obdachlose: Hamburg wirbt für Herzlosigkeit",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 55,
+   "topic": "europa",
+   "title": "Neuübersetzung von „Les Misérables“: Archetypen auf den Barrikaden",
+   "summary": [
+    "Während in Frankreich die Barrikaden brennen, erscheint Victor Hugos Buch „Les Misérables“ von 1862 erstmals in vollständiger Neuübersetzung."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T16:14:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Neuuebersetzung-von-Les-Miserables/!6234840/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 56,
+   "topic": "kultur",
+   "title": "Die Versiegelung des Tollinton-Blocks der NCA Lahore inmitten einer pro-palästinensischen Veranstaltung löst Protest aus",
+   "summary": [
+    "Er sagte, palästinensische Künstler zeigten ihre Kunstwerke am Veranstaltungsort und ihr Kunstmaterial sei im Gebäude versiegelt worden.",
+    "Er sagte, das historische Marktgebäude sei 2019 an die NCA für öffentliche Öffentlichkeitsarbeit und Aktivitäten mit Künstlern und der breiteren Gemeinschaft übergeben worden.",
+    "Sie sagte, der NCA-Administration sei genügend Zeit gegeben worden, um das Gebäude zu räumen und eine geordnete Übergabe zu ermöglichen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T04:24:32+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048618/sealing-of-nca-lahores-tollinton-block-amid-pro-palestine-event-triggers-protest"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048618/sealing-of-nca-lahores-tollinton-block-amid-pro-palestine-event-triggers-protest",
+     "title": "",
+     "text": [
+      "LAHORE: Die Punjab-Regierung übernahm den historischen Tollinton-Block des National College of Arts und versiegelte seine Räumlichkeiten am Mittwoch inmitten einer laufenden Veranstaltung mit Kunstuniversitäten aus den Mitgliedstaaten der Economic Cooperation Organization (ECO) und damit verbundenen Aktivitäten, um Solidarität mit dem palästinensischen Volk auszudrücken und Proteste von Studenten, Künstlern, Anwälten, Vertretern der Zivilgesellschaft und palästinensischen Künstlern in der Mall auszulösen.",
+      "In einer Presseerklärung der NCA heißt es, der Block beherberge eine Ausstellung mit Kunstwerken von rund 150 Künstlern aus 11 Ländern, darunter Palästina, mit dem Ziel, die israelischen Gräueltaten hervorzuheben und das reiche kulturelle Erbe Palästinas zu präsentieren."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 57,
+   "topic": "wissenschaft",
+   "title": "UNILAG zeigt 20 Innovationen, die von nigerianischen Universitäten entwickelt wurden",
+   "summary": [
+    "Das Forum würdigte auch zehn Forscher und Innovatoren, die im Rahmen eines offenen Aufrufs zur Einreichung von Vorschlägen ausgewählt wurden, um die Bandbreite und das kommerzielle Potenzial der Forschung an nigerianischen Universitäten zu präsentieren."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T21:46:21+00:00",
+   "links": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/news/headlines/929710-unilag-showcases-20-innovations-developed-by-nigerian-universities.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 58,
+   "topic": "kultur",
+   "title": "Britisches Parlament verbietet Smart Glasses auf seinem Gelände",
+   "summary": [
+    "Das britische Parlament sagte am Mittwoch, dass die Verwendung von Datenbrille und anderer tragbarer Kameratechnologie auf seinem zentralen Londoner Standort als Teil der aktualisierten Sicherheitsmaßnahmen verboten wird.",
+    "Das Verbot wird ab dem 7. Dezember in Kraft treten.",
+    "\"Nach Konsultationen in beiden Kammern des Parlaments wird der Einsatz von tragbarer Kameratechnologie auf dem parlamentarischen Anwesen verboten\", sagte ein Sprecher der Institution in einer Erklärung."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-03T02:49:59+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2048666/british-parliament-bans-smart-glasses-on-its-grounds"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2048666/british-parliament-bans-smart-glasses-on-its-grounds",
+     "title": "",
+     "text": [
+      "Personen, die eine Datenbrille und ähnliche Geräte tragen, können unter anderem typischerweise Fotos machen, Videos filmen, Musik hören, telefonieren und mit einem KI-Assistenten interagieren.",
+      "Kritiker warnen jedoch davor, dass sie eine ernsthafte Bedrohung der Privatsphäre darstellen, da Einzelpersonen ohne ihr Wissen aufgezeichnet werden können.",
+      "Es stellte fest, dass der jahrhundertealte Standort in Westminster ein öffentliches Gebäude war, das jede Woche Tausende von Besuchern willkommen heißt, mit \"robusten Sicherheitsmaßnahmen\", um ihre Sicherheit zu gewährleisten.",
+      "Ausnahmen können unter bestimmten Umständen aus medizinischen Gründen oder aus Gründen der Zugänglichkeit oder Behinderung gewährt werden."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 59,
+   "topic": "kultur",
+   "title": "20 Fragen: 20 Fragen mit Caitie Visser",
+   "summary": [
+    "Sie hat einen MA in Business of Film von der University of Westminster und hat in einer Reihe von Produktionen gearbeitet, von Dokumentarfilmen bis hin zu kommerziellen Projekten.",
+    "Caitie Visser ist eine in Kapstadt ansässige Film- und Medienproduzentin mit einem Hintergrund im Produktionsmanagement und einer Leidenschaft für Storytelling.",
+    "Nachdem sie kürzlich nach ihrem studium in london nach südafrika zurückgekehrt war, freut sie sich, ihre erfahrungen bei daily maverick einzubringen und zu dessen live-journalismus und -veranstaltungen beizutragen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T15:01:13+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-20-questions-with-caitie-visser/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 60,
+   "topic": "gesundheit",
+   "title": "Gematik: Volltextsuche in der elektronischen Patientenakte kommendes Jahr für alle verfügbar",
+   "summary": [
+    "Dortmund – Die Volltextsuche in der elektronischen Patientenakte (ePA) werde „nächstes Jahr für alle verfügbar“ sein.",
+    "Das kündigte heute Florian Fuhrmann, Vorsitzender der Geschäftsführung der Gematik, an."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-02T15:51:37+00:00",
+   "links": [
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/gematik-volltextsuche-in-der-elektronischen-patientenakte-kommendes-jahr-fur-alle-verfugbar-b4e98981-6f56-4895-8534-9374f9dd0499"
+    }
+   ],
+   "details": []
+  }
+ ],
+ "sources": [
+  {
+   "name": "ZDFheute",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "taz",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Genossenschaft",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Golem",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "privat",
+   "ok": true,
+   "items": 39,
+   "reason": ""
+  },
+  {
+   "name": "Euronews",
+   "country": "Frankreich",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Carbon Brief",
+   "country": "Großbritannien",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 12,
+   "reason": ""
+  },
+  {
+   "name": "NPR",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "TechCrunch",
+   "country": "USA",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 20,
+   "reason": ""
+  },
+  {
+   "name": "Al Jazeera",
+   "country": "Katar",
+   "language": "en",
+   "ownership": "staatlich finanziert",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "MercoPress",
+   "country": "Uruguay",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Daily Maverick",
+   "country": "Südafrika",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Dawn",
+   "country": "Pakistan",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 29,
+   "reason": ""
+  },
+  {
+   "name": "ABC News Australia",
+   "country": "Australien",
+   "language": "en",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "Deutsches Ärzteblatt",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Verbandsverlag",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "KFF Health News",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Premium Times",
+   "country": "Nigeria",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 15,
+   "reason": ""
+  }
+ ],
+ "markets": {
+  "available": true,
+  "source": "Yahoo Finance, Kurse verzögert und ohne Gewähr",
+  "as_of": "2026-12-03",
+  "summary": "Gemischtes Bild: 4 von 7 Indizes im Plus. Stärkster Markt: Nikkei 225 (+1,7 %), schwächster: Hang Seng (−0,9 %).",
+  "groups": [
+   {
+    "label": "Aktienindizes",
+    "items": [
+     {
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 25801.240234,
+      "date": "2026-12-02",
+      "change_1d": 0.95,
+      "change_1w": 4.45,
+      "change_1m": -0.25,
+      "change_ytd": 5.35,
+      "change_1y": 8.82,
+      "from_high": -3.6,
+      "from_low": 15.7,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": 0.9,
+      "spark": [
+       25361.0,
+       25569.0,
+       25441.0,
+       25402.0,
+       25538.0,
+       25717.0,
+       25304.0,
+       25575.0,
+       25579.0,
+       25411.0,
+       25267.0,
+       25409.0,
+       25374.0,
+       25399.0,
+       25199.0,
+       24939.0,
+       25231.0,
+       25254.0,
+       25449.0,
+       25104.0,
+       24807.0,
+       25087.0,
+       25278.0,
+       25260.0,
+       25299.0,
+       25383.0,
+       25623.0,
+       25320.0,
+       25304.0,
+       25645.0,
+       25372.0,
+       25182.0,
+       25411.0,
+       25591.0,
+       25704.0,
+       26040.0,
+       25818.0,
+       25981.0,
+       25865.0,
+       26438.0,
+       26325.0,
+       25820.0,
+       26267.0,
+       26347.0,
+       26663.0,
+       26772.0,
+       26750.0,
+       26599.0,
+       26045.0,
+       25736.0,
+       25464.0,
+       24803.0,
+       25337.0,
+       25018.0,
+       24702.0,
+       25216.0,
+       25441.0,
+       25374.0,
+       25559.0,
+       25801.0
+      ]
+     },
+     {
+      "symbol": "^MDAXI",
+      "name": "MDAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 30311.769531,
+      "date": "2026-12-02",
+      "change_1d": 1.06,
+      "change_1w": 6.0,
+      "change_1m": -1.4,
+      "change_ytd": -1.0,
+      "change_1y": 2.67,
+      "from_high": -9.1,
+      "from_low": 9.6,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.9,
+      "spark": [
+       31596.0,
+       31664.0,
+       31057.0,
+       31136.0,
+       31277.0,
+       31448.0,
+       31084.0,
+       31242.0,
+       31530.0,
+       31216.0,
+       30783.0,
+       31031.0,
+       30896.0,
+       30883.0,
+       30843.0,
+       30251.0,
+       30450.0,
+       30427.0,
+       30543.0,
+       30112.0,
+       29507.0,
+       29990.0,
+       30104.0,
+       30020.0,
+       30050.0,
+       30216.0,
+       30657.0,
+       30513.0,
+       30392.0,
+       30651.0,
+       30086.0,
+       29876.0,
+       30288.0,
+       30495.0,
+       30425.0,
+       30799.0,
+       30472.0,
+       30855.0,
+       30743.0,
+       31178.0,
+       30892.0,
+       30642.0,
+       31073.0,
+       31034.0,
+       31075.0,
+       30858.0,
+       30700.0,
+       30528.0,
+       30147.0,
+       29879.0,
+       29505.0,
+       28740.0,
+       29296.0,
+       28792.0,
+       28595.0,
+       29264.0,
+       29706.0,
+       29677.0,
+       29994.0,
+       30312.0
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Euro Stoxx 50",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 6210.589844,
+      "date": "2026-12-02",
+      "change_1d": 1.19,
+      "change_1w": 5.36,
+      "change_1m": 1.07,
+      "change_ytd": 7.15,
+      "change_1y": 9.22,
+      "from_high": -5.2,
+      "from_low": 12.9,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": 1.1,
+      "spark": [
+       6269.0,
+       6325.1,
+       6260.4,
+       6236.5,
+       6266.5,
+       6322.9,
+       6236.2,
+       6318.2,
+       6324.7,
+       6299.8,
+       6272.5,
+       6302.8,
+       6301.3,
+       6320.3,
+       6269.0,
+       6175.5,
+       6238.5,
+       6242.1,
+       6272.2,
+       6180.3,
+       6126.7,
+       6173.4,
+       6201.2,
+       6167.0,
+       6190.4,
+       6168.3,
+       6204.2,
+       6144.8,
+       6121.7,
+       6207.5,
+       6087.0,
+       6068.2,
+       6116.2,
+       6164.7,
+       6167.8,
+       6207.1,
+       6131.3,
+       6176.1,
+       6144.6,
+       6265.7,
+       6231.5,
+       6170.5,
+       6290.5,
+       6327.9,
+       6393.4,
+       6399.0,
+       6386.9,
+       6348.4,
+       6212.1,
+       6154.4,
+       6113.9,
+       5942.0,
+       6074.5,
+       6003.8,
+       5894.5,
+       6014.7,
+       6089.2,
+       6092.1,
+       6137.4,
+       6210.6
+      ]
+     },
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 7401.259766,
+      "date": "2026-12-02",
+      "change_1d": -0.04,
+      "change_1w": 2.78,
+      "change_1m": -1.86,
+      "change_ytd": 8.12,
+      "change_1y": 8.05,
+      "from_high": -5.3,
+      "from_low": 16.7,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.0,
+      "spark": [
+       7636.4,
+       7591.7,
+       7657.0,
+       7620.0,
+       7585.7,
+       7551.8,
+       7637.8,
+       7650.5,
+       7764.7,
+       7764.6,
+       7706.0,
+       7704.1,
+       7743.4,
+       7683.7,
+       7670.8,
+       7651.5,
+       7666.5,
+       7722.7,
+       7774.0,
+       7818.9,
+       7801.8,
+       7765.4,
+       7811.5,
+       7807.2,
+       7805.5,
+       7718.9,
+       7744.1,
+       7659.4,
+       7690.7,
+       7712.6,
+       7757.2,
+       7663.4,
+       7623.7,
+       7676.8,
+       7722.6,
+       7744.0,
+       7720.4,
+       7580.1,
+       7541.4,
+       7568.9,
+       7688.6,
+       7353.7,
+       7376.9,
+       7549.9,
+       7520.9,
+       7619.4,
+       7592.4,
+       7561.7,
+       7416.6,
+       7340.5,
+       7323.6,
+       7175.8,
+       6910.4,
+       7237.2,
+       7201.1,
+       7182.8,
+       7297.5,
+       7344.7,
+       7404.2,
+       7401.3
+      ]
+     },
+     {
+      "symbol": "^NDX",
+      "name": "Nasdaq 100",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 27367.560547,
+      "date": "2026-12-02",
+      "change_1d": -0.57,
+      "change_1w": 4.4,
+      "change_1m": -2.22,
+      "change_ytd": 8.39,
+      "change_1y": 6.88,
+      "from_high": -12.4,
+      "from_low": 19.2,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.3,
+      "spark": [
+       29422.0,
+       29104.0,
+       29368.0,
+       29127.0,
+       28938.0,
+       28945.0,
+       29447.0,
+       29644.0,
+       30482.0,
+       30732.0,
+       30470.0,
+       30479.0,
+       30608.0,
+       30277.0,
+       30339.0,
+       30408.0,
+       30502.0,
+       30808.0,
+       31076.0,
+       31224.0,
+       31160.0,
+       30726.0,
+       30883.0,
+       30665.0,
+       30569.0,
+       29951.0,
+       29936.0,
+       29188.0,
+       29529.0,
+       29490.0,
+       29823.0,
+       28959.0,
+       28958.0,
+       29273.0,
+       29651.0,
+       29813.0,
+       29403.0,
+       28385.0,
+       27990.0,
+       28180.0,
+       28437.0,
+       26630.0,
+       26990.0,
+       27908.0,
+       27741.0,
+       28374.0,
+       28289.0,
+       27944.0,
+       27197.0,
+       27002.0,
+       27116.0,
+       26517.0,
+       25029.0,
+       26746.0,
+       26214.0,
+       26047.0,
+       26726.0,
+       27065.0,
+       27524.0,
+       27368.0
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 61645.441406,
+      "date": "2026-12-03",
+      "change_1d": 1.67,
+      "change_1w": 7.21,
+      "change_1m": -2.28,
+      "change_ytd": 22.46,
+      "change_1y": 23.63,
+      "from_high": -14.8,
+      "from_low": 25.8,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.9,
+      "spark": [
+       64214.0,
+       65021.0,
+       66400.0,
+       65269.0,
+       65143.0,
+       65271.0,
+       64011.0,
+       63493.0,
+       63484.0,
+       63923.0,
+       64136.0,
+       65019.0,
+       65514.0,
+       66364.0,
+       65878.0,
+       65481.0,
+       66754.0,
+       68957.0,
+       68309.0,
+       69947.0,
+       70684.0,
+       70036.0,
+       69042.0,
+       69031.0,
+       67778.0,
+       67744.0,
+       64426.0,
+       65324.0,
+       64917.0,
+       64075.0,
+       64621.0,
+       62908.0,
+       62693.0,
+       62190.0,
+       63268.0,
+       63954.0,
+       64659.0,
+       63290.0,
+       63082.0,
+       62189.0,
+       61078.0,
+       57435.0,
+       58776.0,
+       60460.0,
+       61249.0,
+       60819.0,
+       61142.0,
+       59662.0,
+       58860.0,
+       59024.0,
+       59444.0,
+       56437.0,
+       58645.0,
+       57012.0,
+       57499.0,
+       58711.0,
+       60071.0,
+       60356.0,
+       60633.0,
+       61645.0
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 22463.599609,
+      "date": "2026-12-03",
+      "change_1d": -0.88,
+      "change_1w": 1.07,
+      "change_1m": -6.09,
+      "change_ytd": -12.36,
+      "change_1y": -12.8,
+      "from_high": -19.7,
+      "from_low": 2.3,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.8,
+      "spark": [
+       25275.0,
+       24954.0,
+       24806.0,
+       24918.0,
+       24667.0,
+       24714.0,
+       24604.0,
+       24751.0,
+       25043.0,
+       25088.0,
+       24834.0,
+       24761.0,
+       24510.0,
+       24643.0,
+       24524.0,
+       24613.0,
+       23972.0,
+       24040.0,
+       24281.0,
+       24130.0,
+       23786.0,
+       24211.0,
+       24271.0,
+       24345.0,
+       24314.0,
+       24063.0,
+       24187.0,
+       23868.0,
+       23652.0,
+       22935.0,
+       23093.0,
+       23212.0,
+       23041.0,
+       23095.0,
+       22959.0,
+       23294.0,
+       23393.0,
+       23526.0,
+       23920.0,
+       24797.0,
+       24482.0,
+       24449.0,
+       24557.0,
+       24316.0,
+       24009.0,
+       23638.0,
+       23754.0,
+       23508.0,
+       23295.0,
+       22842.0,
+       22411.0,
+       22384.0,
+       22220.0,
+       21966.0,
+       22227.0,
+       22695.0,
+       22902.0,
+       22801.0,
+       22663.0,
+       22464.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Devisen, Rohstoffe, Zinsen & Krypto",
+    "items": [
+     {
+      "symbol": "EURUSD=X",
+      "name": "Euro in US-Dollar",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 4,
+      "price": 1.082251,
+      "date": "2026-12-03",
+      "change_1d": -0.33,
+      "change_1w": -1.35,
+      "change_1m": -3.43,
+      "change_ytd": -7.87,
+      "change_1y": -6.93,
+      "from_high": -9.9,
+      "from_low": 0.0,
+      "new_high": false,
+      "new_low": true,
+      "trend": "Abwärtstrend",
+      "unusual": 1.1,
+      "spark": [
+       1.161,
+       1.1594,
+       1.1549,
+       1.1538,
+       1.147,
+       1.1476,
+       1.148,
+       1.1465,
+       1.1448,
+       1.1382,
+       1.1375,
+       1.1378,
+       1.1373,
+       1.1341,
+       1.1327,
+       1.125,
+       1.1255,
+       1.1217,
+       1.1254,
+       1.1201,
+       1.1213,
+       1.1205,
+       1.116,
+       1.1204,
+       1.1195,
+       1.1213,
+       1.1225,
+       1.1216,
+       1.1227,
+       1.1235,
+       1.1221,
+       1.1218,
+       1.1174,
+       1.113,
+       1.1156,
+       1.1183,
+       1.1157,
+       1.1192,
+       1.1207,
+       1.1235,
+       1.1228,
+       1.1147,
+       1.1222,
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0823
+      ]
+     },
+     {
+      "symbol": "GC=F",
+      "name": "Gold (Feinunze)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 3681.899902,
+      "date": "2026-12-03",
+      "change_1d": 0.07,
+      "change_1w": 4.13,
+      "change_1m": -6.56,
+      "change_ytd": -15.19,
+      "change_1y": -13.01,
+      "from_high": -30.8,
+      "from_low": 4.7,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.0,
+      "spark": [
+       4407.3,
+       4408.9,
+       4351.9,
+       4332.8,
+       4387.5,
+       4399.7,
+       4424.9,
+       4383.9,
+       4376.4,
+       4318.4,
+       4298.0,
+       4321.2,
+       4168.4,
+       4179.7,
+       4186.7,
+       4202.3,
+       4162.3,
+       4156.8,
+       4187.1,
+       4140.7,
+       4157.0,
+       4216.3,
+       4190.6,
+       4177.3,
+       4107.9,
+       4170.1,
+       4181.1,
+       4160.1,
+       4142.6,
+       4150.0,
+       4060.4,
+       4007.9,
+       4038.4,
+       4074.6,
+       4051.6,
+       4031.4,
+       3898.9,
+       3969.6,
+       3940.4,
+       4073.0,
+       4113.5,
+       4074.9,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.9,
+       3685.5,
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3681.9
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent-Öl (Barrel)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 91.82,
+      "date": "2026-12-03",
+      "change_1d": -3.68,
+      "change_1w": -2.95,
+      "change_1m": -11.37,
+      "change_ytd": 50.9,
+      "change_1y": 46.51,
+      "from_high": -22.4,
+      "from_low": 55.8,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 1.2,
+      "spark": [
+       107.63,
+       104.61,
+       105.68,
+       108.75,
+       105.83,
+       104.82,
+       103.87,
+       100.34,
+       99.25,
+       103.08,
+       106.6,
+       104.32,
+       105.28,
+       102.59,
+       103.53,
+       102.31,
+       102.25,
+       100.32,
+       100.58,
+       100.2,
+       104.28,
+       104.72,
+       106.65,
+       105.69,
+       106.06,
+       105.92,
+       109.86,
+       109.55,
+       108.79,
+       108.82,
+       113.17,
+       116.72,
+       115.81,
+       113.88,
+       115.32,
+       114.88,
+       117.64,
+       104.77,
+       103.6,
+       94.62,
+       98.29,
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       91.82
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "US-Anleihe 10 Jahre (Rendite)",
+      "kind": "yield",
+      "unit": "%",
+      "decimals": 2,
+      "price": 5.076,
+      "date": "2026-12-02",
+      "change_1d": 0.02,
+      "change_1w": 0.17,
+      "change_1m": 0.18,
+      "change_ytd": 0.91,
+      "change_1y": 0.99,
+      "from_high": -4.4,
+      "from_low": 28.1,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": null,
+      "spark": [
+       4.837,
+       4.944,
+       4.975,
+       4.961,
+       4.996,
+       5.006,
+       4.947,
+       4.998,
+       4.963,
+       4.968,
+       5.114,
+       5.162,
+       5.184,
+       5.24,
+       5.255,
+       5.293,
+       5.237,
+       5.277,
+       5.311,
+       5.269,
+       5.277,
+       5.231,
+       5.244,
+       5.24,
+       5.217,
+       5.19,
+       5.089,
+       5.098,
+       5.136,
+       5.117,
+       5.146,
+       4.953,
+       4.988,
+       4.986,
+       4.993,
+       5.045,
+       4.989,
+       4.929,
+       4.894,
+       4.952,
+       4.894,
+       4.837,
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076
+      ]
+     },
+     {
+      "symbol": "BTC-EUR",
+      "name": "Bitcoin",
+      "kind": "price",
+      "unit": "€",
+      "decimals": 0,
+      "price": 52515.761719,
+      "date": "2026-12-03",
+      "change_1d": -4.36,
+      "change_1w": -3.99,
+      "change_1m": -21.23,
+      "change_ytd": -29.59,
+      "change_1y": -34.49,
+      "from_high": -31.6,
+      "from_low": 2.4,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 2.1,
+      "spark": [
+       76833.0,
+       76473.0,
+       76031.0,
+       74352.0,
+       72842.0,
+       73673.0,
+       74009.0,
+       74684.0,
+       73266.0,
+       74184.0,
+       72858.0,
+       73258.0,
+       72517.0,
+       72413.0,
+       73057.0,
+       72995.0,
+       73882.0,
+       74784.0,
+       72463.0,
+       72376.0,
+       72109.0,
+       71341.0,
+       71603.0,
+       72624.0,
+       72849.0,
+       69551.0,
+       68899.0,
+       69141.0,
+       70136.0,
+       68504.0,
+       69016.0,
+       71568.0,
+       67637.0,
+       67956.0,
+       67957.0,
+       66908.0,
+       67030.0,
+       66007.0,
+       66669.0,
+       64566.0,
+       61912.0,
+       58174.0,
+       59236.0,
+       58967.0,
+       59034.0,
+       57408.0,
+       56441.0,
+       53586.0,
+       54790.0,
+       55745.0,
+       56117.0,
+       54505.0,
+       55038.0,
+       55147.0,
+       54700.0,
+       54193.0,
+       54844.0,
+       54706.0,
+       54912.0,
+       52516.0
+      ]
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 151.720001,
+    "change_1d": -3.16,
+    "change_1w": -2.36,
+    "change_1m": -24.91,
+    "change_ytd": -18.65,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-02",
+    "sector": "Halbleiter",
+    "score": 6.26,
+    "reasons": [
+     "−24,9 % in einem Monat",
+     "In 6 Artikeln von heute erwähnt"
+    ],
+    "mentions": 6,
+    "stories": [
+     {
+      "title": "Jensen Huang: Nvidia-Chef mit Gedächtnislücken in Kongress-Befragung",
+      "url": "https://www.euronews.com/2026/12/02/nvidia-ceo-jensen-huang-makes-surprise-appearance-at-washington-conference"
+     },
+     {
+      "title": "Takeaways von Nvidia CEO's Closed-Door Befragung. Und in Erinnerung an Warren Buffett",
+      "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
+     }
+    ]
+   },
+   {
+    "symbol": "VWS.CO",
+    "name": "Vestas",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 176.800003,
+    "change_1d": 8.33,
+    "change_1w": 4.21,
+    "change_1m": -7.82,
+    "change_ytd": 1.96,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Windkraft",
+    "score": 4.17,
+    "reasons": [
+     "Kurssprung von +8,3 % an einem Handelstag, etwa 3-mal so stark wie üblich"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "META",
+    "name": "Meta",
+    "unit": "$",
+    "decimals": 2,
+    "price": 646.299988,
+    "change_1d": -0.26,
+    "change_1w": 9.58,
+    "change_1m": 6.52,
+    "change_ytd": -2.09,
+    "trend": "uneinheitlich",
+    "date": "2026-12-02",
+    "sector": "Internet",
+    "score": 3.4,
+    "reasons": [
+     "In 4 Artikeln von heute erwähnt"
+    ],
+    "mentions": 4,
+    "stories": []
+   },
+   {
+    "symbol": "1211.HK",
+    "name": "BYD",
+    "unit": "HK$",
+    "decimals": 2,
+    "price": 55.75,
+    "change_1d": 0.0,
+    "change_1w": -2.02,
+    "change_1m": -22.89,
+    "change_ytd": -41.38,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-03",
+    "sector": "Autos",
+    "score": 3.03,
+    "reasons": [
+     "−22,9 % in einem Monat",
+     "Neues Jahrestief"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "AAPL",
+    "name": "Apple",
+    "unit": "$",
+    "decimals": 2,
+    "price": 350.950012,
+    "change_1d": -0.07,
+    "change_1w": -0.88,
+    "change_1m": 3.73,
+    "change_ytd": 29.09,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-02",
+    "sector": "Technik",
+    "score": 2.2,
+    "reasons": [
+     "In 2 Artikeln von heute erwähnt"
+    ],
+    "mentions": 2,
+    "stories": []
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet (Google)",
+    "unit": "$",
+    "decimals": 2,
+    "price": 291.630005,
+    "change_1d": -2.78,
+    "change_1w": 4.51,
+    "change_1m": 4.53,
+    "change_ytd": -6.83,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-02",
+    "sector": "Internet",
+    "score": 2.2,
+    "reasons": [
+     "In 2 Artikeln von heute erwähnt"
+    ],
+    "mentions": 2,
+    "stories": []
+   }
+  ],
+  "companies": [
+   {
+    "symbol": "AIR.PA",
+    "name": "Airbus",
+    "unit": "€",
+    "decimals": 2,
+    "price": 190.419998,
+    "change_1d": -1.61,
+    "change_1w": -1.66,
+    "change_1m": -2.89,
+    "change_ytd": -4.02,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Luftfahrt"
+   },
+   {
+    "symbol": "BABA",
+    "name": "Alibaba",
+    "unit": "$",
+    "decimals": 2,
+    "price": 88.239998,
+    "change_1d": -0.35,
+    "change_1w": 3.98,
+    "change_1m": -13.06,
+    "change_ytd": -39.8,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-02",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "ALV.DE",
+    "name": "Allianz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 465.600006,
+    "change_1d": -0.26,
+    "change_1w": 2.26,
+    "change_1m": 5.72,
+    "change_ytd": 19.23,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet (Google)",
+    "unit": "$",
+    "decimals": 2,
+    "price": 291.630005,
+    "change_1d": -2.78,
+    "change_1w": 4.51,
+    "change_1m": 4.53,
+    "change_ytd": -6.83,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-02",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "AMZN",
+    "name": "Amazon",
+    "unit": "$",
+    "decimals": 2,
+    "price": 262.470001,
+    "change_1d": -0.0,
+    "change_1w": 4.04,
+    "change_1m": 6.86,
+    "change_ytd": 13.71,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-02",
+    "sector": "Handel & Cloud"
+   },
+   {
+    "symbol": "AAPL",
+    "name": "Apple",
+    "unit": "$",
+    "decimals": 2,
+    "price": 350.950012,
+    "change_1d": -0.07,
+    "change_1w": -0.88,
+    "change_1m": 3.73,
+    "change_ytd": 29.09,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-02",
+    "sector": "Technik"
+   },
+   {
+    "symbol": "ASML.AS",
+    "name": "ASML",
+    "unit": "€",
+    "decimals": 2,
+    "price": 1216.199951,
+    "change_1d": -0.47,
+    "change_1w": 1.25,
+    "change_1m": -13.62,
+    "change_ytd": 31.99,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "BA.L",
+    "name": "BAE Systems",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 1950.0,
+    "change_1d": 1.3,
+    "change_1w": 5.12,
+    "change_1m": -5.93,
+    "change_ytd": 13.77,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "BAS.DE",
+    "name": "BASF",
+    "unit": "€",
+    "decimals": 2,
+    "price": 50.869999,
+    "change_1d": -0.29,
+    "change_1w": 3.5,
+    "change_1m": -5.0,
+    "change_ytd": 14.49,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Chemie"
+   },
+   {
+    "symbol": "BAYN.DE",
+    "name": "Bayer",
+    "unit": "€",
+    "decimals": 2,
+    "price": 54.32,
+    "change_1d": 3.31,
+    "change_1w": 4.38,
+    "change_1m": 8.6,
+    "change_ytd": 46.77,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "BMW.DE",
+    "name": "BMW",
+    "unit": "€",
+    "decimals": 2,
+    "price": 58.18,
+    "change_1d": -0.58,
+    "change_1w": 9.24,
+    "change_1m": -1.16,
+    "change_ytd": -37.53,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "unit": "$",
+    "decimals": 2,
+    "price": 340.359985,
+    "change_1d": -0.44,
+    "change_1w": 13.05,
+    "change_1m": 5.63,
+    "change_ytd": -1.66,
+    "trend": "uneinheitlich",
+    "date": "2026-12-02",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "1211.HK",
+    "name": "BYD",
+    "unit": "HK$",
+    "decimals": 2,
+    "price": 55.75,
+    "change_1d": 0.0,
+    "change_1w": -2.02,
+    "change_1m": -22.89,
+    "change_ytd": -41.38,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-03",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "DBK.DE",
+    "name": "Deutsche Bank",
+    "unit": "€",
+    "decimals": 2,
+    "price": 31.09,
+    "change_1d": 2.03,
+    "change_1w": 3.98,
+    "change_1m": 1.63,
+    "change_ytd": -6.1,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "DTE.DE",
+    "name": "Deutsche Telekom",
+    "unit": "€",
+    "decimals": 2,
+    "price": 27.360001,
+    "change_1d": 1.07,
+    "change_1w": 2.01,
+    "change_1m": 5.88,
+    "change_ytd": -1.08,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Telekommunikation"
+   },
+   {
+    "symbol": "DHL.DE",
+    "name": "DHL Group",
+    "unit": "€",
+    "decimals": 2,
+    "price": 59.400002,
+    "change_1d": 1.89,
+    "change_1w": 5.47,
+    "change_1m": 0.34,
+    "change_ytd": 27.11,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Logistik"
+   },
+   {
+    "symbol": "LLY",
+    "name": "Eli Lilly",
+    "unit": "$",
+    "decimals": 2,
+    "price": 1410.550049,
+    "change_1d": 2.44,
+    "change_1w": 0.21,
+    "change_1m": -0.03,
+    "change_ytd": 31.25,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-02",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "HAG.DE",
+    "name": "Hensoldt",
+    "unit": "€",
+    "decimals": 2,
+    "price": 84.779999,
+    "change_1d": 0.78,
+    "change_1w": 9.53,
+    "change_1m": 1.34,
+    "change_ytd": 15.5,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "IFX.DE",
+    "name": "Infineon",
+    "unit": "€",
+    "decimals": 2,
+    "price": 45.375,
+    "change_1d": 2.15,
+    "change_1w": 3.75,
+    "change_1m": -12.74,
+    "change_ytd": 20.26,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase",
+    "unit": "$",
+    "decimals": 2,
+    "price": 325.100006,
+    "change_1d": 0.31,
+    "change_1w": 2.52,
+    "change_1m": -4.55,
+    "change_ytd": 0.89,
+    "trend": "uneinheitlich",
+    "date": "2026-12-02",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "LMT",
+    "name": "Lockheed Martin",
+    "unit": "$",
+    "decimals": 2,
+    "price": 606.650024,
+    "change_1d": 1.23,
+    "change_1w": 3.41,
+    "change_1m": -5.68,
+    "change_ytd": 25.43,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-02",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "MBG.DE",
+    "name": "Mercedes-Benz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 38.529999,
+    "change_1d": 0.2,
+    "change_1w": 3.13,
+    "change_1m": -6.38,
+    "change_ytd": -35.86,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "META",
+    "name": "Meta",
+    "unit": "$",
+    "decimals": 2,
+    "price": 646.299988,
+    "change_1d": -0.26,
+    "change_1w": 9.58,
+    "change_1m": 6.52,
+    "change_ytd": -2.09,
+    "trend": "uneinheitlich",
+    "date": "2026-12-02",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft",
+    "unit": "$",
+    "decimals": 2,
+    "price": 476.540009,
+    "change_1d": 0.23,
+    "change_1w": -3.95,
+    "change_1m": -6.03,
+    "change_ytd": -1.46,
+    "trend": "uneinheitlich",
+    "date": "2026-12-02",
+    "sector": "Software"
+   },
+   {
+    "symbol": "MUV2.DE",
+    "name": "Munich Re",
+    "unit": "€",
+    "decimals": 2,
+    "price": 589.599976,
+    "change_1d": 1.06,
+    "change_1w": 0.48,
+    "change_1m": 3.8,
+    "change_ytd": 4.87,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "NOVO-B.CO",
+    "name": "Novo Nordisk",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 284.399994,
+    "change_1d": 1.48,
+    "change_1w": 3.55,
+    "change_1m": 5.26,
+    "change_ytd": -12.56,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 151.720001,
+    "change_1d": -3.16,
+    "change_1w": -2.36,
+    "change_1m": -24.91,
+    "change_ytd": -18.65,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-02",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "unit": "$",
+    "decimals": 2,
+    "price": 183.839996,
+    "change_1d": 1.82,
+    "change_1w": 14.06,
+    "change_1m": 3.08,
+    "change_ytd": 3.43,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-02",
+    "sector": "Software"
+   },
+   {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "unit": "€",
+    "decimals": 2,
+    "price": 766.200012,
+    "change_1d": -1.06,
+    "change_1w": 4.32,
+    "change_1m": -23.38,
+    "change_ytd": -50.92,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "SAP.DE",
+    "name": "SAP",
+    "unit": "€",
+    "decimals": 2,
+    "price": 189.779999,
+    "change_1d": -1.34,
+    "change_1w": -0.16,
+    "change_1m": -9.84,
+    "change_ytd": -8.91,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Software"
+   },
+   {
+    "symbol": "SHEL.L",
+    "name": "Shell",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 3738.0,
+    "change_1d": 1.26,
+    "change_1w": 5.24,
+    "change_1m": -4.67,
+    "change_ytd": 36.42,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Öl & Gas"
+   },
+   {
+    "symbol": "SIE.DE",
+    "name": "Siemens",
+    "unit": "€",
+    "decimals": 2,
+    "price": 258.549988,
+    "change_1d": 2.23,
+    "change_1w": 1.53,
+    "change_1m": -4.36,
+    "change_ytd": 8.11,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Industrie"
+   },
+   {
+    "symbol": "ENR.DE",
+    "name": "Siemens Energy",
+    "unit": "€",
+    "decimals": 2,
+    "price": 126.099998,
+    "change_1d": 3.89,
+    "change_1w": 6.97,
+    "change_1m": -3.0,
+    "change_ytd": 4.73,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Energietechnik"
+   },
+   {
+    "symbol": "TSLA",
+    "name": "Tesla",
+    "unit": "$",
+    "decimals": 2,
+    "price": 424.589996,
+    "change_1d": 0.03,
+    "change_1w": 10.37,
+    "change_1m": 5.14,
+    "change_ytd": -5.59,
+    "trend": "uneinheitlich",
+    "date": "2026-12-02",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "TSM",
+    "name": "TSMC",
+    "unit": "$",
+    "decimals": 2,
+    "price": 370.609985,
+    "change_1d": -2.04,
+    "change_1w": 6.13,
+    "change_1m": -7.03,
+    "change_ytd": 21.96,
+    "trend": "uneinheitlich",
+    "date": "2026-12-02",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "VWS.CO",
+    "name": "Vestas",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 176.800003,
+    "change_1d": 8.33,
+    "change_1w": 4.21,
+    "change_1m": -7.82,
+    "change_ytd": 1.96,
+    "trend": "uneinheitlich",
+    "date": "2026-12-01",
+    "sector": "Windkraft"
+   },
+   {
+    "symbol": "VOW3.DE",
+    "name": "Volkswagen",
+    "unit": "€",
+    "decimals": 2,
+    "price": 68.059998,
+    "change_1d": -1.1,
+    "change_1w": 9.14,
+    "change_1m": -3.1,
+    "change_ytd": -34.27,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-01",
+    "sector": "Autos"
+   }
+  ],
+  "trends": [
+   {
+    "id": "ki",
+    "label": "Künstliche Intelligenz",
+    "mentions": 31,
+    "average": 15.9,
+    "direction": "mehr als üblich",
+    "basket_1w": 4.5,
+    "basket_1m": -4.9,
+    "members": [
+     {
+      "name": "Nvidia",
+      "change_1m": -24.91
+     },
+     {
+      "name": "Microsoft",
+      "change_1m": -6.03
+     },
+     {
+      "name": "Alphabet (Google)",
+      "change_1m": 4.53
+     },
+     {
+      "name": "Broadcom",
+      "change_1m": 5.63
+     },
+     {
+      "name": "TSMC",
+      "change_1m": -7.03
+     },
+     {
+      "name": "Palantir",
+      "change_1m": 3.08
+     },
+     {
+      "name": "SAP",
+      "change_1m": -9.84
+     }
+    ],
+    "stories": [
+     {
+      "title": "So geht die EU gegen KI-Nacktbilder vor",
+      "url": "https://www.zdfheute.de/politik/nudifier-app-nacktbilder-eu-verbot-100.html"
+     },
+     {
+      "title": "ChatGPT Dots: OpenAI weitet proaktive KI-Agenten auf Europa aus",
+      "url": "https://www.golem.de/news/chatgpt-dots-openai-weitet-proaktive-ki-agenten-auf-europa-aus-2612-215937.html"
+     }
+    ]
+   },
+   {
+    "id": "ruestung",
+    "label": "Rüstung & Verteidigung",
+    "mentions": 10,
+    "average": 6.3,
+    "direction": "mehr als üblich",
+    "basket_1w": 5.6,
+    "basket_1m": -8.4,
+    "members": [
+     {
+      "name": "Rheinmetall",
+      "change_1m": -23.38
+     },
+     {
+      "name": "Hensoldt",
+      "change_1m": 1.34
+     },
+     {
+      "name": "BAE Systems",
+      "change_1m": -5.93
+     },
+     {
+      "name": "Lockheed Martin",
+      "change_1m": -5.68
+     }
+    ],
+    "stories": [
+     {
+      "title": "USA warnen eindringlich vor Eskalation des Ukraine-Kriegs",
+      "url": "https://taz.de/Treffen-der-Nato-Aussenminister/!6235207/"
+     },
+     {
+      "title": "Pentagon: China hat neue Waffe im Weltraum getestet",
+      "url": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says"
+     }
+    ]
+   },
+   {
+    "id": "handel",
+    "label": "Handel & Zölle",
+    "mentions": 8,
+    "average": 5.0,
+    "direction": "mehr als üblich",
+    "basket_1w": 4.8,
+    "basket_1m": -2.4,
+    "members": [
+     {
+      "name": "Volkswagen",
+      "change_1m": -3.1
+     },
+     {
+      "name": "Mercedes-Benz",
+      "change_1m": -6.38
+     },
+     {
+      "name": "BMW",
+      "change_1m": -1.16
+     },
+     {
+      "name": "BASF",
+      "change_1m": -5.0
+     },
+     {
+      "name": "Apple",
+      "change_1m": 3.73
+     }
+    ],
+    "stories": [
+     {
+      "title": "Der Top-Anwalt von Nvidia widersprach CEO Huang in einer Aussage, sagen US-Gesetzgeber",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss"
+     },
+     {
+      "title": "Nepra Blocks Forward Fuel Charge Recovery",
+      "url": "https://www.dawn.com/news/2048668/nepra-blocks-advance-fuel-charge-recovery"
+     }
+    ]
+   },
+   {
+    "id": "energiewende",
+    "label": "Energiewende & Klima",
+    "mentions": 5,
+    "average": 3.2,
+    "direction": "etwa wie üblich",
+    "basket_1w": 5.6,
+    "basket_1m": -5.4,
+    "members": [
+     {
+      "name": "Siemens Energy",
+      "change_1m": -3.0
+     },
+     {
+      "name": "Vestas",
+      "change_1m": -7.82
+     }
+    ],
+    "stories": [
+     {
+      "title": "Überleben der Überschreitung",
+      "url": "https://www.dawn.com/news/2048643/surviving-the-overshoot"
+     },
+     {
+      "title": "Hinter Eskoms Kohleverträgen stehen kostspielige Verpflichtungen, die die Energiewende untergraben könnten",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-02-behind-eskoms-coal-contracts-lie-costly-commitments-that-could-undermine-the-energy-transition/"
+     }
+    ]
+   },
+   {
+    "id": "krypto",
+    "label": "Krypto",
+    "mentions": 0,
+    "average": 1.3,
+    "direction": "etwa wie üblich",
+    "basket_1w": -4.0,
+    "basket_1m": -21.2,
+    "members": [
+     {
+      "name": "Bitcoin",
+      "change_1m": -21.23
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "chips",
+    "label": "Chips & Halbleiter",
+    "mentions": 2,
+    "average": 1.6,
+    "direction": "etwa wie üblich",
+    "basket_1w": 4.4,
+    "basket_1m": -10.5,
+    "members": [
+     {
+      "name": "Nvidia",
+      "change_1m": -24.91
+     },
+     {
+      "name": "Broadcom",
+      "change_1m": 5.63
+     },
+     {
+      "name": "TSMC",
+      "change_1m": -7.03
+     },
+     {
+      "name": "ASML",
+      "change_1m": -13.62
+     },
+     {
+      "name": "Infineon",
+      "change_1m": -12.74
+     }
+    ],
+    "stories": [
+     {
+      "title": "Jensen Huang: Nvidia-Chef mit Gedächtnislücken in Kongress-Befragung",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+     },
+     {
+      "title": "Der Top-Anwalt von Nvidia widersprach CEO Huang in einer Aussage, sagen US-Gesetzgeber",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss"
+     }
+    ]
+   }
+  ],
+  "failed": []
+ }
+}
