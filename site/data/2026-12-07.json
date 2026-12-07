@@ -1,0 +1,3323 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T04:52:19.101134+00:00",
+ "window_hours": 24,
+ "top_count": 5,
+ "translator": "Argos Translate",
+ "embedder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "warnings": [],
+ "topics": [
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "europa",
+   "label": "Europa"
+  },
+  {
+   "id": "weltpolitik",
+   "label": "Weltpolitik"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft & Finanzen"
+  },
+  {
+   "id": "wissenschaft",
+   "label": "Wissenschaft"
+  },
+  {
+   "id": "technologie",
+   "label": "Technologie & KI"
+  },
+  {
+   "id": "klima",
+   "label": "Klima & Umwelt"
+  },
+  {
+   "id": "gesundheit",
+   "label": "Gesundheit"
+  },
+  {
+   "id": "kultur",
+   "label": "Kultur"
+  },
+  {
+   "id": "sport",
+   "label": "Sport"
+  }
+ ],
+ "stories": [
+  {
+   "rank": 1,
+   "topic": "weltpolitik",
+   "title": "Eisenkot will Israel mit Minderheitsregierung führen",
+   "summary": [
+    "Eisenkot teilte Israels Präsident Herzog mit, er habe eine Koalition geschmiedet.",
+    "Gadi Eisenkot will in Israel eine Minderheitsregierung bilden und so Benjamin Netanjahu ablösen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 5,
+   "region_count": 5,
+   "published": "2026-12-07T04:48:55+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/eisenkot-minderheitsregierung-netanjahu-israel-nahost-100.html"
+    },
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
+    },
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss"
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-israels-eisenkot-announces-new-government-set-to-unseat-netanyahu/"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government"
+    }
+   ],
+   "details": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+     "title": "Israels Gadi Eisenkot kündigt Regierungsbildung an",
+     "text": [
+      "Israels Gadi Eisenkot sagt Präsident Herzog, dass er eine Koalition gebildet hat und bereit ist, die Zustimmung der Knesset einzuholen, was den Weg ebnet, Israels 15. Premierminister zu werden."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "NPR",
+     "country": "USA",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+     "title": "Gadi Eisenkot wird Israels nächster Premierminister: Hier ist, was zu wissen",
+     "text": [
+      "Der israelische Oppositionsführer Gadi Eisenkot hat sich genug Unterstützung gesichert, um eine Koalitionsregierung zu bilden und den Weg für eine Knesset-Abstimmung zu ebnen, mit der er Israels 15. Premierminister werden würde."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+     "title": "Der israelische Oppositionsführer Eisenkot bildet eine Regierung. Was kommt als nächstes?",
+     "text": [
+      "Die Knesset trifft sich diese Woche, um über die Regierung von Eisenkot abzustimmen, was das Ende der politischen Karriere von Netanjahu markieren könnte."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-israels-eisenkot-announces-new-government-set-to-unseat-netanyahu/",
+     "title": "Israels Eisenkot kündigt neue Regierung an, die Netanjahu absetzen wird",
+     "text": [
+      "JERUSALEM, 6. Dezember (Reuters) - Gadi Eisenkot, der ehemalige Militärchef, der Premierminister Benjamin Netanjahu verdrängen will, teilte dem israelischen Präsidenten am Sonntag mit, dass er eine Regierung gebildet hat, mit einer Vertrauensabstimmung über die neue Regierung, die innerhalb weniger Tage erwartet wird."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+     "title": "Israels Gadi Eisenkot sagt, dass er eine Regierung gebildet hat, während er Netanjahu als PM ersetzen will",
+     "text": [
+      "Eisenkot sagte dem israelischen Präsidenten am Sonntagabend, dass er genug Stimmen habe, um eine Regierung zu bilden, die er dem Parlament zur Genehmigung vorlegen soll."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "topic": "weltpolitik",
+   "title": "Israel: Militärchef der Hamas in Gaza getötet",
+   "summary": [
+    "Die israelische Armee hat einen führenden Hamas-Kommandeur getötet.",
+    "Die israelische Armee habe Nafez Sabih bei einem Luftangriff in der Stadt Gaza getötet.",
+    "Israel meldet den Tod des Militärchefs der Hamas im Gazastreifen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 4,
+   "region_count": 3,
+   "published": "2026-12-06T17:19:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/gazastreifen-hamas-militaerchef-israel-nahost-100.html"
+    },
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Trotz-Waffenruhe-im-Gazastreifen/!6236572/"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza"
+    }
+   ],
+   "details": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+     "title": "Israelischer Angriff tötet Hamas-Militärchef in Gaza",
+     "text": [
+      "Der Streik kommt, als der Friedensrat der Trump-Regierung versucht, einen Plan für Hamas zur Entwaffnung und den Rückzug der israelischen Streitkräfte aus dem Territorium voranzutreiben."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Trotz-Waffenruhe-im-Gazastreifen/!6236572/",
+     "title": "Trotz Waffenruhe im Gazastreifen: Israelische Armee tötet Militärchef der Hamas",
+     "text": [
+      "Nach palästinensischen Angaben kamen dabei fünf weitere Menschen ums Leben."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+     "title": "Israel sagt, dass seine Streitkräfte den Leiter des militärischen Flügels von Hamas in Gaza getötet haben",
+     "text": [
+      "Nafez Sabih ist der fünfte Hamas Militärflügelchef, der seit Beginn des Gaza-Krieges im Oktober 2023 ins Visier genommen wurde."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "topic": "weltpolitik",
+   "title": "Gambias Amtsinhaber Barrow für dritte Amtszeit wiedergewählt",
+   "summary": [
+    "Die Ergebnisse zeigen, dass Barrow 39 Prozent der Stimmen gewinnt und den Hauptgegner Ousainou Darboe besiegt.",
+    "BANJUL, 6. Dezember (Reuters) - Adama Barrow aus Gambia wurde als Präsident des Landes wiedergewählt, wie die Ergebnisse am Sonntag zeigten, und sicherte sich eine dritte Amtszeit trotz der Besorgnis der Wähler über steigende Preise und Arbeitslosigkeit, die Tausende dazu gebracht hat, gefährliche Seeüberfahrten nach Europa zu riskieren."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-06T21:36:17+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss"
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-06-gambias-barrow-holds-off-six-challengers-to-win-third-term-as-president/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-06-gambias-barrow-holds-off-six-challengers-to-win-third-term-as-president/",
+     "title": "Gambias Barrow hält sechs Herausforderer zurück, um die dritte Amtszeit als Präsident zu gewinnen",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "topic": "technologie",
+   "title": "Straße von Hormus: Drohnenboot rettet F-16-Piloten",
+   "summary": [
+    "Nach dem Absturz eines US-Kampfjets in der Straße von Hormus ist der Pilot von einem unbemannten Boot gerettet worden."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-07T04:38:25+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/strasse-von-hormus-drohnenboot-rettet-f-16-piloten-2612-216058.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+     "title": "Kampfjet, der in der Nähe von Hormuz abgeschossen wurde, wurde von eigener Seite \"falsch gezielt\", sagt das US-Militär",
+     "text": [
+      "Ein Pilot machte einen Notauswurf und wurde gerettet, nachdem ein US-F-16-Kampfjet am Freitag über der Straße von Hormuz abgestürzt war."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "topic": "technologie",
+   "title": "Sicherheit im Internet: KI-Firmen finden Schwächen bei Internet-Verschlüsselung",
+   "summary": [
+    "Der US-Geheimdienst NSA rät, schnell auf modernere Verschlüsselung umzustellen.",
+    "Jetzt wird bekannt: Auslöser waren Entdeckungen von KI-Firmen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-07T00:50:52+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-what-the-easyequities-breach-exposes-about-building-at-ai-speed/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/KI-Firmen-finden-Schwaechen-bei-Internet-Verschluesselung/!6236474/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-what-the-easyequities-breach-exposes-about-building-at-ai-speed/",
+     "title": "Cyber-Verteidigung: Was der EasyEquities-Verstoß über das Bauen mit KI-Geschwindigkeit ausstellt",
+     "text": [
+      "Die Verletzung von EasyEquities zeigt eine wachsende Kluft zwischen KI-gestützten Angriffen und von Menschen geführter Cyberabwehr auf und unterstreicht die dringende Notwendigkeit einer stärkeren Widerstandsfähigkeit, Governance und Anlegerschutz."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "topic": "weltpolitik",
+   "title": "Ein Wolkenkratzer in der Hauptstadt Saudi-Arabiens wird von den vom Iran unterstützten Houthis angegriffen",
+   "summary": [
+    "Der jüngste Huthi-Angriff auf die saudische Hauptstadt kommt, nachdem die Koalition Sanaa getroffen hat.",
+    "Ein Wolkenkratzer in der Hauptstadt Saudi-Arabiens wurde am Sonntag von den vom Iran unterstützten Houthis im benachbarten Jemen getroffen, beim jüngsten hochkarätigen Angriff der Rebellen an der jüngsten Front des Iran-Krieges."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-06T20:24:16+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
+    }
+   ],
+   "details": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+     "title": "Houthi-Drohne schlägt ikonischen Riad-Turm",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "topic": "technologie",
+   "title": "Britischer Geheimdienst: MI6-Chefin warnt vor \"katastrophalen Risiken\" durch KI",
+   "summary": [
+    "Die Chefin des britischen Geheimdienstes fordert Grenzen für die KI-Entwicklung und warnt vor \"kognitiver Kriegsführung\" Russlands."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-06T11:47:01+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/06/mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-cyber-threats"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/britischer-geheimdienst-mi6-chefin-warnt-vor-katastrophalen-risiken-durch-ki-2612-216057.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/06/mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-cyber-threats",
+     "title": "MI6-Chef warnt vor \"potenziell katastrophalen\" KI-Risiken und Cyber-Bedrohungen",
+     "text": [
+      "Der Leiter des MI6 hat davor gewarnt, dass künstliche Intelligenz Cyberangriffe beschleunigen, die Entwicklung gefährlicher Waffen ermöglichen und die menschliche Fähigkeit, sie zu kontrollieren, übertreffen könnte."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "topic": "deutschland",
+   "title": "Berichte: CDU Sachsen-Anhalt schickt Zieschang ins Rennen",
+   "summary": [
+    "Die CDU in Sachsen-Anhalt behält sich kurz vor der Ministerpräsidentenwahl am Dienstag vor, einen eigenen Kandidaten aufzustellen.",
+    "Bei der Ministerpräsidentenwahl in Sachsen-Anhalt würden die Grünen auch einen CDU-Kandidaten wählen, sagt ihr Parteichef Banaszak im ZDF-Interview.",
+    "Für das Ministerpräsidentenamt in Magdeburg gibt es offenbar eine vierte Kandidatur: Nach Berichten hat sich die CDU mit Tamara Zieschang auf eine eigene Kandidatin verständigt."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-06T21:50:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-cdu-zieschang-wahl-ministerpraesidentin-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/gruene-banaszak-interview-sachsen-anhalt-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-kandidat-wahl-ministerpraesident-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/CDU-Spitzenpolitikerinnen-warnen-CDU-Abgeordnete-vor-Wahl-von-Siegmund/!6236498/"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/deutschland/gruene-banaszak-interview-sachsen-anhalt-100.html",
+     "title": "Banaszak nennt Bedingung für möglichen CDU-Kandidaten",
+     "text": [
+      "Aber unter einer Bedingung."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-kandidat-wahl-ministerpraesident-100.html",
+     "title": "Sachsen-Anhalt: CDU erwägt, eigenen Kandidaten aufzustellen",
+     "text": [
+      "Das zeigt ein Schreiben des Landesvorstands."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/CDU-Spitzenpolitikerinnen-warnen-CDU-Abgeordnete-vor-Wahl-von-Siegmund/!6236498/",
+     "title": "Ministerpräsidentenwahl Sachsen-Anhalt: CDU-Spitzenpolitikerinnen warnen vor Wahl von Siegmund",
+     "text": [
+      "Abgeordnete der CDU dürften nicht für AfD-Kandidat Siegmund stimmen, warnen führende CDU-Politikerinnen.",
+      "Linke und Grüne kritisieren das Schweigen des Kanzlers."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "topic": "weltpolitik",
+   "title": "Washington warnt Machado, die mit Venezuela unterzeichneten Ölabkommen nicht zu berühren",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T02:46:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/07/washington-warns-machado-not-to-touch-oil-deals-signed-with-venezuela?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "url": "https://en.mercopress.com/2026/12/07/washington-warns-machado-not-to-touch-oil-deals-signed-with-venezuela?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "title": "",
+     "text": [
+      "Die US-Regierung hat die venezolanische Oppositionsführerin María Corina Machado gewarnt, sich nicht in die Ölgeschäfte einzumischen, die Washington mit der Regierung des amtierenden Präsidenten Delcy Rodríguez ausgehandelt hat, so die US-Nachrichtenseite Axios, nachdem ein Berater von Machado vorgeschlagen hatte, dass eine zukünftige Regierung unter ihrer Führung Verträge rückgängig machen könnte, die gegen das Gesetz verstoßen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "topic": "weltpolitik",
+   "title": "Ecuador verhaftet ehemaligen chilenischen Polizei-major über die Diktatur-ära Morde",
+   "summary": [
+    "Ecuadors Innenminister sagt, der pensionierte chilenische Polizist sei wegen Mordes vor 53 Jahren gesucht worden."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T04:02:28+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 11,
+   "topic": "weltpolitik",
+   "title": "Wie Sie Ihre interne Uhr einstellen",
+   "summary": [
+    "Es gibt einige einfache Verhaltensweisen, die dazu beitragen können, unsere Körperuhren mit unseren Schlafzyklen zu synchronisieren und uns dabei zu helfen, uns leichter und tiefer auszuruhen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T05:30:00+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-how-to-set-your-internal-clock/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 12,
+   "topic": "technologie",
+   "title": "Mercedes-Benz und IG Metall: Hilflosigkeit gegenüber der Macht des Kapitals",
+   "summary": [
+    "Die Beschäftigten, die ihren Job behalten, müssen einen Reallohnverlust hinnehmen.",
+    "Einigung auf ein Sparpaket: keine Werksschließungen und Investitionen in Milliardenhöhe – dafür zwei Stunden pro Woche mehr arbeiten ohne Lohnausgleich.",
+    "In der Debatte um Kostensenkungen an deutschen Standorten hat sich das Mercedes-Management mit IG Metall und Betriebrat geeinigt."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-06T17:26:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Mercedes-Benz-und-IG-Metall/!6236472/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Einigung-auf-Sparpaket-bei-Mercedes-Benz/!6236506/"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/werke-bleiben-erhalten-mercedes-benz-kippt-35-stunden-woche-2612-216054.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Mercedes-Benz-und-IG-Metall/!6236472/",
+     "title": "",
+     "text": [
+      "Keine Werksschließungen?",
+      "Klingt gut, ist es aber nicht."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Einigung-auf-Sparpaket-bei-Mercedes-Benz/!6236506/",
+     "title": "Einigung auf Sparpaket bei Mercedes-Benz: Mercedes kippt die 35-Stunden-Woche",
+     "text": [],
+     "machine_translated": false
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "url": "https://www.golem.de/news/werke-bleiben-erhalten-mercedes-benz-kippt-35-stunden-woche-2612-216054.html",
+     "title": "Werke bleiben erhalten: Mercedes-Benz kippt 35-Stunden-Woche",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "topic": "weltpolitik",
+   "title": "Punta Arenas veranstaltet 2027 den Southern Cone Cruise Congress, eine Premiere für Chile",
+   "summary": [
+    "Die chilenische Stadt Punta Arenas wird Gastgeber des 12. Kreuzfahrtkongresses im Jahr 2027 sein, der erste, der in Chile stattfindet, kündigte das Untersekretariat für Tourismus des Landes an, das Behörden, Kreuzfahrtlinien, Hafenverwaltungen und Reiseveranstalter aus Chile, Argentinien, Brasilien und Uruguay zusammenbringt."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T02:41:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/07/punta-arenas-to-host-the-southern-cone-cruise-congress-in-2027-a-first-for-chile?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 14,
+   "topic": "europa",
+   "title": "EU sieht \"eine neue Ära\" in Europa-Golf-Beziehungen und die Türkei fordert regionale Sicherheit Eigenständigkeit",
+   "summary": [
+    "Auf dem Doha-Forum kamen Aufrufe zu mehr regionaler Selbständigkeit zusammen mit Aufrufen zur Beendigung der Konflikte und Warnungen, dass 2027 nur wenige diplomatische Durchbrüche bringen könnte."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T21:02:20+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/06/eu-sees-a-new-era-in-europe-gulf-relations-and-turkey-calls-for-regional-security-self-rel"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 15,
+   "topic": "sport",
+   "title": "Hill glaubt, dass AFL eine Ecke mit indigenen Zahlen gedreht hat",
+   "summary": [
+    "Auf der rückseite eines verrückten rookie-entwurfs glaubt st kilda-veteran und indigener anführer brad hill, dass die afl die dinge nach einer rückläufigen anzahl indigener spieler in den letzten jahren verändert hat."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T04:30:48+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-07/brad-hill-indigenous-afl-training-session-numbers-career-length/107470714"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 16,
+   "topic": "sport",
+   "title": "West Coast Eagles Co-Kapitän tritt zurück, aus 2027 Saison",
+   "summary": [
+    "Key West Coast Eagles Spieler Liam Duggan tritt als Co-Kapitän zurück und wird für die gesamte nächste Saison an der Seite stehen, während er sich einer Knierekonstruktion unterzieht."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T02:13:41+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-07/liam-duggan-out-for-2027-afl-stands-down-as-eagles-co-captain/107469916"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 17,
+   "topic": "deutschland",
+   "title": "Siegmund will Ministerpräsident werden: Was man wissen muss",
+   "summary": [
+    "Dezember ist die Wahl des Ministerpräsidenten in Sachsen-Anhalt terminiert.",
+    "Wie läuft die Wahl ab und wann ist mit einem Ergebnis zu rechnen?"
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T21:41:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html",
+     "title": "",
+     "text": [
+      "Für den 8.",
+      "Ein Überblick."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "topic": "technologie",
+   "title": "Vibe-Coding Startup Alles schließt seinen AI-App-Builder ein Jahr nach Erreichen einer Bewertung von 100 Millionen US-Dollar",
+   "summary": [
+    "Alles empfiehlt, dass seine App-Building-Kunden zu Rivalen Replit migrieren."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T21:42:49+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 19,
+   "topic": "sport",
+   "title": "Neuer Trainer, um zu verhindern, dass AFLW-Spieler Exodus von kämpfenden Heiligen",
+   "summary": [
+    "St Kilda ernennt den ehemaligen Brisbane Assistenztrainer Phil Lovett als neuen AFLW-Trainer der Heiligen und seine erste Aufgabe ist es, ein Trio von Spielern, darunter Jesse Tawhiao-Wardlaw, davon zu überzeugen, zu bleiben."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T00:48:57+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-07/st-kilda-saints-coach-phil-lovett-aflw-trade-exodus/107469444"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 20,
+   "topic": "technologie",
+   "title": "SNL verspottet den \"parteiübergreifenden Whoopass\" der Senatsanhörung von Jensen Huang",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T21:03:40+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+    }
+   ],
+   "details": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+     "title": "",
+     "text": [
+      "Das war wahrscheinlich unvermeidlich."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "topic": "gesundheit",
+   "title": "WHO: Eskalation der Gewalt in der DR Kongo droht Bemühungen zur Eindämmung des Ebola-Ausbruchs",
+   "summary": [
+    "Die aktuelle Ebola-Epidemie hat seit ihrer Erklärung im Mai bereits über 6.200 Menschen in der DR Kongo getötet."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T16:20:22+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 22,
+   "topic": "technologie",
+   "title": "Generalstaatsanwalt Todd Blanche glaubt nicht, dass Nvidia irgendwelche Verbrechen begangen hat",
+   "summary": [
+    "Der US-Generalstaatsanwalt erschien in mehreren Sonntagsnachrichtensendungen, um Nvidia zu verteidigen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T20:29:22+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 23,
+   "topic": "deutschland",
+   "title": "Sachsen-Anhalt: Voigt mahnt, \"nicht hysterisch zu sein\"",
+   "summary": [
+    "Es blieben noch 48 Stunden, um einen gemeinsamen Kandidaten zu finden.",
+    "Mit Blick auf die Ministerpräsidentenwahl in Sachsen-Anhalt rät Mario Voigt (CDU) zu Gelassenheit."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T16:57:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/voigt-cdu-sachsen-anhalt-ministerpraesident-wahl-afd-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 24,
+   "topic": "sport",
+   "title": "Rugby 7s 'Trailblazer' schließt sich NRLW Premieren, Aussies behaupten Kapstadt Silber",
+   "summary": [
+    "Die Sydney Roosters unterzeichnen einen australischen Rugby Sevens Great, während sie 2027 auf ihre NRLW Premiership Defense blicken."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T23:57:57+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-07/australia-rugby-sevens-nrlw-sydney-roosters-charlotte-caslick/107469190"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 25,
+   "topic": "deutschland",
+   "title": "Sie beobachtet Abschiebungen: \"Die Kinder haben geschrien\"",
+   "summary": [
+    "Merle Abel hat jahrelang Abschiebungen beobachtet, nun beendet sie die Tätigkeit.",
+    "Im Interview spricht sie über die Arbeit, schwierige Situationen und die Lage von Kindern."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T16:15:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/merle-abel-abschiebungen-beobachterin-hamburg-flughafen-kinder-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 26,
+   "topic": "technologie",
+   "title": "TechCrunch Mobility: Motional CEO für Zoox, AI und Hyundai bei der Skalierung von Robotaxis",
+   "summary": [
+    "Willkommen zurück bei TechCrunch Mobility, Ihrem Hub für die Zukunft des Transports und jetzt mehr denn je die Rolle, die KI dabei spielt."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T17:05:00+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 27,
+   "topic": "gesundheit",
+   "title": "Aktuelle Pressemitteilungen des ZDF",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T04:52:06+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://presseportal.zdf.de/pressemitteilungen/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 28,
+   "topic": "sport",
+   "title": "Kopf reflektiert auf magische Perth Tonne als Kiwis warten",
+   "summary": [
+    "Australien wird für den ersten Test gegen Neuseeland in Perth vorbereitet, und Travis Head hofft auf eine Wiederholung seiner Ashes-Tonne am selben Ort im vergangenen Jahr."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T21:17:28+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-07/head-reflects-on-magical-perth-ton-as-kiwis-await/107468664"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 29,
+   "topic": "wirtschaft",
+   "title": "Trump fordert \"riesige\" Zinssenkung vor dem Treffen der Federal Reserve",
+   "summary": [
+    "Der US-Präsident argumentiert, niedrigere Kreditkosten würden Unternehmen und Verbrauchern trotz Inflationsbedenken zugute kommen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T23:28:36+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 30,
+   "topic": "sport",
+   "title": "Piastri hat sein Lächeln und sein Selbstvertrauen zurück, gerade rechtzeitig, um 2027 zu feuern",
+   "summary": [
+    "Oscar Piastri kämpfte 2026 um Konsistenz, aber seine Weigerung, aufzuhören, hat ihm den Schwung gegeben, an die Spitze der Formel 1 zurückzukehren."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T19:42:26+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-07/oscar-piastri-ends-f1-season-with-three-podiums/106998778"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 31,
+   "topic": "sport",
+   "title": "Vier-Gold-Pallister und schnelle McEvoy Siegel brillante Peking Finale",
+   "summary": [
+    "Lani Pallister schreibt Schwimmgeschichte und fügt den 200-m-Freestyle-Titel den 400-, 800- und 1.500-m-Kronen am letzten Tag der Welt-Kurzstrecken-Titel hinzu."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T19:41:08+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-07/four-gold-pallister-speedy-mcevoy-beijing-short-course/107468526"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 32,
+   "topic": "sport",
+   "title": "Piastri verliert Führung in der vorletzten Runde, als Verstappen das Saisonfinale gewinnt",
+   "summary": [
+    "Oscar Piastri wurde Zweiter im Abu Dhabi Grand Prix und verlor die Führung zum Rennsieger Max Verstappen in der vorletzten Runde."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T10:59:28+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772"
+    }
+   ],
+   "details": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "url": "https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772",
+     "title": "",
+     "text": [
+      "Folgen Sie live."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "topic": "deutschland",
+   "title": "Be­am­t*in­nen an den deutschen Grenzen: Bundespolizei setzt auf „Selektionscontainer“",
+   "summary": [
+    "Das Wort „Selektion“ verwendeten die Nazis einst für die Auswahl ihrer Opfer in den Vernichtungslagern.",
+    "Die Bundesregierung nutzt es jetzt wieder."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T19:05:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Beamtinnen-an-den-deutschen-Grenzen/!6236537/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 34,
+   "topic": "deutschland",
+   "title": "AfD-Pläne für Unis: Widerstand der Wissenschaft",
+   "summary": [
+    "Wie bereiten sich De­mo­kra­t*in­nen in Sachsen-Anhalt auf eine mögliche AfD-Regierung vor?",
+    "Sollte die AfD in Sachsen-Anhalt regieren, hat sie autoritäre Umbaupläne für die Hochschulen des Landes.",
+    "Dort bereitet man sich auf den Ernstfall vor."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T19:04:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/AfD-Plaene-fuer-Unis/!6234665/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Afd-in-Sachsen-Anhalt/!6236495/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Gespraechsrunde-vor-Sachsen-Anhalt/!6231891/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Afd-in-Sachsen-Anhalt/!6236495/",
+     "title": "Afd in Sachsen-Anhalt: Schutz vor politischer Justiz",
+     "text": [
+      "Die Grünen befürchten, dass unter einer AfD-Landesregierung Straftaten aus dem Parteiumfeld nicht mehr verfolgt würden.",
+      "Deshalb soll der Generalbundesanwalt mehr Rechte erhalten."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Gespraechsrunde-vor-Sachsen-Anhalt/!6231891/",
+     "title": "Gesprächsrunde vor Sachsen-Anhalt: „Soll der Widerstand etwa am Briefkopf scheitern?“",
+     "text": [
+      "Ver­tre­te­r*in­nen der Zivilgesellschaft diskutieren."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "topic": "europa",
+   "title": "Streit über die Meinungsfreiheit: Frankreich weist Klimaaktivist Andreas Malm aus",
+   "summary": [
+    "Anlass sind seine Äußerungen zum Hamas-Angriff vom 7.",
+    "Der schwedische Wissenschaftler wurde in Paris festgenommen und nach Schweden gebracht."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T15:57:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Streit-ueber-die-Meinungsfreiheit/!6236425/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Streit-ueber-die-Meinungsfreiheit/!6236425/",
+     "title": "",
+     "text": [
+      "Oktober."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "topic": "deutschland",
+   "title": "Mi­nis­ter­prä­si­den­tin Sachsen-Anhalt: Zwischen BSW-Delirium und Union-Halluzinationen",
+   "summary": [
+    "Die SPD entwirft eine Fleißarbeit, die niemand liest."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T15:35:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Ministerpraesidentin-Sachsen-Anhalt/!6236448/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Ministerpraesidentin-Sachsen-Anhalt/!6236448/",
+     "title": "",
+     "text": [
+      "Die Grünen lassen rätseln.",
+      "Spanien verliert.",
+      "Zeit für mehr Klicks gegen rechts."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "topic": "deutschland",
+   "title": "Wahl des DOSB-Präsidenten: Mronz möcht’ München mega machen",
+   "summary": [
+    "Überraschend deutlich wird Michael Mronz an die Spitze des organisierten deutschen Sports gewählt.",
+    "Er soll Olympia nach München holen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T14:33:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Wahl-des-DOSB-Praesidenten/!6236439/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 38,
+   "topic": "gesundheit",
+   "title": "Lieferengpässe bei Medikamenten: Die Magie von Apothekern",
+   "summary": [
+    "Die Arbeit von Apothekern grenzt an Magie: Trotz Lieferengpässen und einem dysfunktionalen Gesundheitssystem setzen sie sich unermüdlich für Patienten ein."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T14:44:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Lieferengpaesse-bei-Medikamenten/!6231852/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 39,
+   "topic": "kultur",
+   "title": "„Echoes“ am Theater Baden-Baden: Die Gewalt ist blau",
+   "summary": [
+    "Am Theater Baden-Baden widmen sich Mattes Herre und Raphael Moussa Hillebrand der verdrängten Gewalt des westlichen Kolonialismus."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-06T11:11:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Echoes-am-Theater-Baden-Baden/!6236433/"
+    }
+   ],
+   "details": []
+  }
+ ],
+ "sources": [
+  {
+   "name": "ZDFheute",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "taz",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Genossenschaft",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Golem",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Euronews",
+   "country": "Frankreich",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Carbon Brief",
+   "country": "Großbritannien",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 12,
+   "reason": ""
+  },
+  {
+   "name": "NPR",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "TechCrunch",
+   "country": "USA",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 20,
+   "reason": ""
+  },
+  {
+   "name": "Al Jazeera",
+   "country": "Katar",
+   "language": "en",
+   "ownership": "staatlich finanziert",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "MercoPress",
+   "country": "Uruguay",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Daily Maverick",
+   "country": "Südafrika",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Dawn",
+   "country": "Pakistan",
+   "language": "en",
+   "ownership": "privat",
+   "ok": false,
+   "items": 0,
+   "reason": "HTTP 403"
+  },
+  {
+   "name": "ABC News Australia",
+   "country": "Australien",
+   "language": "en",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "Deutsches Ärzteblatt",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Verbandsverlag",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "KFF Health News",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Premium Times",
+   "country": "Nigeria",
+   "language": "en",
+   "ownership": "privat",
+   "ok": false,
+   "items": 0,
+   "reason": "HTTP 429"
+  }
+ ],
+ "markets": {
+  "available": true,
+  "source": "Yahoo Finance, Kurse verzögert und ohne Gewähr",
+  "as_of": "2026-12-07",
+  "summary": "Gemischtes Bild: 2 von 7 Indizes im Plus. Stärkster Markt: DAX (+0,4 %), schwächster: Nasdaq 100 (−2,6 %).",
+  "groups": [
+   {
+    "label": "Aktienindizes",
+    "items": [
+     {
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 25917.050781,
+      "date": "2026-12-04",
+      "change_1d": 0.4,
+      "change_1w": 1.87,
+      "change_1m": -1.55,
+      "change_ytd": 5.83,
+      "change_1y": 8.52,
+      "from_high": -3.2,
+      "from_low": 16.2,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": 0.4,
+      "spark": [
+       25441.0,
+       25402.0,
+       25538.0,
+       25717.0,
+       25304.0,
+       25575.0,
+       25579.0,
+       25411.0,
+       25267.0,
+       25409.0,
+       25374.0,
+       25399.0,
+       25199.0,
+       24939.0,
+       25231.0,
+       25254.0,
+       25449.0,
+       25104.0,
+       24807.0,
+       25087.0,
+       25278.0,
+       25260.0,
+       25299.0,
+       25383.0,
+       25623.0,
+       25320.0,
+       25304.0,
+       25645.0,
+       25372.0,
+       25182.0,
+       25411.0,
+       25591.0,
+       25704.0,
+       26040.0,
+       25818.0,
+       25981.0,
+       25865.0,
+       26438.0,
+       26325.0,
+       25820.0,
+       26267.0,
+       26347.0,
+       26663.0,
+       26772.0,
+       26750.0,
+       26599.0,
+       26045.0,
+       25736.0,
+       25464.0,
+       24803.0,
+       25337.0,
+       25018.0,
+       24702.0,
+       25216.0,
+       25441.0,
+       25374.0,
+       25559.0,
+       25801.0,
+       25813.0,
+       25917.0
+      ]
+     },
+     {
+      "symbol": "^MDAXI",
+      "name": "MDAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 30545.039062,
+      "date": "2026-12-04",
+      "change_1d": 0.36,
+      "change_1w": 2.83,
+      "change_1m": -1.12,
+      "change_ytd": -0.24,
+      "change_1y": 3.2,
+      "from_high": -8.4,
+      "from_low": 10.4,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.3,
+      "spark": [
+       31057.0,
+       31136.0,
+       31277.0,
+       31448.0,
+       31084.0,
+       31242.0,
+       31530.0,
+       31216.0,
+       30783.0,
+       31031.0,
+       30896.0,
+       30883.0,
+       30843.0,
+       30251.0,
+       30450.0,
+       30427.0,
+       30543.0,
+       30112.0,
+       29507.0,
+       29990.0,
+       30104.0,
+       30020.0,
+       30050.0,
+       30216.0,
+       30657.0,
+       30513.0,
+       30392.0,
+       30651.0,
+       30086.0,
+       29876.0,
+       30288.0,
+       30495.0,
+       30425.0,
+       30799.0,
+       30472.0,
+       30855.0,
+       30743.0,
+       31178.0,
+       30892.0,
+       30642.0,
+       31073.0,
+       31034.0,
+       31075.0,
+       30858.0,
+       30700.0,
+       30528.0,
+       30147.0,
+       29879.0,
+       29505.0,
+       28740.0,
+       29296.0,
+       28792.0,
+       28595.0,
+       29264.0,
+       29706.0,
+       29677.0,
+       29994.0,
+       30312.0,
+       30436.0,
+       30545.0
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Euro Stoxx 50",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 6201.540039,
+      "date": "2026-12-04",
+      "change_1d": -0.31,
+      "change_1w": 1.84,
+      "change_1m": -0.48,
+      "change_ytd": 6.99,
+      "change_1y": 8.45,
+      "from_high": -5.3,
+      "from_low": 12.7,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": 0.3,
+      "spark": [
+       6260.4,
+       6236.5,
+       6266.5,
+       6322.9,
+       6236.2,
+       6318.2,
+       6324.7,
+       6299.8,
+       6272.5,
+       6302.8,
+       6301.3,
+       6320.3,
+       6269.0,
+       6175.5,
+       6238.5,
+       6242.1,
+       6272.2,
+       6180.3,
+       6126.7,
+       6173.4,
+       6201.2,
+       6167.0,
+       6190.4,
+       6168.3,
+       6204.2,
+       6144.8,
+       6121.7,
+       6207.5,
+       6087.0,
+       6068.2,
+       6116.2,
+       6164.7,
+       6167.8,
+       6207.1,
+       6131.3,
+       6176.1,
+       6144.6,
+       6265.7,
+       6231.5,
+       6170.5,
+       6290.5,
+       6327.9,
+       6393.4,
+       6399.0,
+       6386.9,
+       6348.4,
+       6212.1,
+       6154.4,
+       6113.9,
+       5942.0,
+       6074.5,
+       6003.8,
+       5894.5,
+       6014.7,
+       6089.2,
+       6092.1,
+       6137.4,
+       6210.6,
+       6221.0,
+       6201.5
+      ]
+     },
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 7297.069824,
+      "date": "2026-12-04",
+      "change_1d": -1.47,
+      "change_1w": -0.01,
+      "change_1m": -5.09,
+      "change_ytd": 6.6,
+      "change_1y": 6.21,
+      "from_high": -6.7,
+      "from_low": 15.0,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 1.1,
+      "spark": [
+       7657.0,
+       7620.0,
+       7585.7,
+       7551.8,
+       7637.8,
+       7650.5,
+       7764.7,
+       7764.6,
+       7706.0,
+       7704.1,
+       7743.4,
+       7683.7,
+       7670.8,
+       7651.5,
+       7666.5,
+       7722.7,
+       7774.0,
+       7818.9,
+       7801.8,
+       7765.4,
+       7811.5,
+       7807.2,
+       7805.5,
+       7718.9,
+       7744.1,
+       7659.4,
+       7690.7,
+       7712.6,
+       7757.2,
+       7663.4,
+       7623.7,
+       7676.8,
+       7722.6,
+       7744.0,
+       7720.4,
+       7580.1,
+       7541.4,
+       7568.9,
+       7688.6,
+       7353.7,
+       7376.9,
+       7549.9,
+       7520.9,
+       7619.4,
+       7592.4,
+       7561.7,
+       7416.6,
+       7340.5,
+       7323.6,
+       7175.8,
+       6910.4,
+       7237.2,
+       7201.1,
+       7182.8,
+       7297.5,
+       7344.7,
+       7404.2,
+       7401.3,
+       7406.0,
+       7297.1
+      ]
+     },
+     {
+      "symbol": "^NDX",
+      "name": "Nasdaq 100",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 26895.390625,
+      "date": "2026-12-04",
+      "change_1d": -2.59,
+      "change_1w": 0.63,
+      "change_1m": -5.42,
+      "change_ytd": 6.52,
+      "change_1y": 4.68,
+      "from_high": -13.9,
+      "from_low": 17.2,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 1.3,
+      "spark": [
+       29368.0,
+       29127.0,
+       28938.0,
+       28945.0,
+       29447.0,
+       29644.0,
+       30482.0,
+       30732.0,
+       30470.0,
+       30479.0,
+       30608.0,
+       30277.0,
+       30339.0,
+       30408.0,
+       30502.0,
+       30808.0,
+       31076.0,
+       31224.0,
+       31160.0,
+       30726.0,
+       30883.0,
+       30665.0,
+       30569.0,
+       29951.0,
+       29936.0,
+       29188.0,
+       29529.0,
+       29490.0,
+       29823.0,
+       28959.0,
+       28958.0,
+       29273.0,
+       29651.0,
+       29813.0,
+       29403.0,
+       28385.0,
+       27990.0,
+       28180.0,
+       28437.0,
+       26630.0,
+       26990.0,
+       27908.0,
+       27741.0,
+       28374.0,
+       28289.0,
+       27944.0,
+       27197.0,
+       27002.0,
+       27116.0,
+       26517.0,
+       25029.0,
+       26746.0,
+       26214.0,
+       26047.0,
+       26726.0,
+       27065.0,
+       27524.0,
+       27368.0,
+       27611.0,
+       26895.0
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 59675.261719,
+      "date": "2026-12-07",
+      "change_1d": -0.45,
+      "change_1w": -0.66,
+      "change_1m": -2.3,
+      "change_ytd": 18.55,
+      "change_1y": 17.98,
+      "from_high": -17.5,
+      "from_low": 21.8,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.2,
+      "spark": [
+       66400.0,
+       65269.0,
+       65143.0,
+       65271.0,
+       64011.0,
+       63493.0,
+       63484.0,
+       63923.0,
+       64136.0,
+       65019.0,
+       65514.0,
+       66364.0,
+       65878.0,
+       65481.0,
+       66754.0,
+       68957.0,
+       68309.0,
+       69947.0,
+       70684.0,
+       70036.0,
+       69042.0,
+       69031.0,
+       67778.0,
+       67744.0,
+       64426.0,
+       65324.0,
+       64917.0,
+       64075.0,
+       64621.0,
+       62908.0,
+       62693.0,
+       62190.0,
+       63268.0,
+       63954.0,
+       64659.0,
+       63290.0,
+       63082.0,
+       62189.0,
+       61078.0,
+       57435.0,
+       58776.0,
+       60460.0,
+       61249.0,
+       60819.0,
+       61142.0,
+       59662.0,
+       58860.0,
+       59024.0,
+       59444.0,
+       56437.0,
+       58645.0,
+       57012.0,
+       57499.0,
+       58711.0,
+       60071.0,
+       60356.0,
+       60633.0,
+       61610.0,
+       59945.0,
+       59675.0
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 22266.779297,
+      "date": "2026-12-07",
+      "change_1d": -0.03,
+      "change_1w": -2.78,
+      "change_1m": -9.05,
+      "change_ytd": -13.12,
+      "change_1y": -13.58,
+      "from_high": -20.4,
+      "from_low": 1.4,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.0,
+      "spark": [
+       24806.0,
+       24918.0,
+       24667.0,
+       24714.0,
+       24604.0,
+       24751.0,
+       25043.0,
+       25088.0,
+       24834.0,
+       24761.0,
+       24510.0,
+       24643.0,
+       24524.0,
+       24613.0,
+       23972.0,
+       24040.0,
+       24281.0,
+       24130.0,
+       23786.0,
+       24211.0,
+       24271.0,
+       24345.0,
+       24314.0,
+       24063.0,
+       24187.0,
+       23868.0,
+       23652.0,
+       22935.0,
+       23093.0,
+       23212.0,
+       23041.0,
+       23095.0,
+       22959.0,
+       23294.0,
+       23393.0,
+       23526.0,
+       23920.0,
+       24797.0,
+       24482.0,
+       24449.0,
+       24557.0,
+       24316.0,
+       24009.0,
+       23638.0,
+       23754.0,
+       23508.0,
+       23295.0,
+       22842.0,
+       22411.0,
+       22384.0,
+       22220.0,
+       21966.0,
+       22227.0,
+       22695.0,
+       22902.0,
+       22801.0,
+       22663.0,
+       22537.0,
+       22273.0,
+       22267.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Devisen, Rohstoffe, Zinsen & Krypto",
+    "items": [
+     {
+      "symbol": "EURUSD=X",
+      "name": "Euro in US-Dollar",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 4,
+      "price": 1.082251,
+      "date": "2026-12-07",
+      "change_1d": 0.09,
+      "change_1w": -1.01,
+      "change_1m": -3.61,
+      "change_ytd": -7.87,
+      "change_1y": -7.02,
+      "from_high": -9.9,
+      "from_low": 0.1,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.3,
+      "spark": [
+       1.1549,
+       1.1538,
+       1.147,
+       1.1476,
+       1.148,
+       1.1465,
+       1.1448,
+       1.1382,
+       1.1375,
+       1.1378,
+       1.1373,
+       1.1341,
+       1.1327,
+       1.125,
+       1.1255,
+       1.1217,
+       1.1254,
+       1.1201,
+       1.1213,
+       1.1205,
+       1.116,
+       1.1204,
+       1.1195,
+       1.1213,
+       1.1225,
+       1.1216,
+       1.1227,
+       1.1235,
+       1.1221,
+       1.1218,
+       1.1174,
+       1.113,
+       1.1156,
+       1.1183,
+       1.1157,
+       1.1192,
+       1.1207,
+       1.1235,
+       1.1228,
+       1.1147,
+       1.1222,
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0823
+      ]
+     },
+     {
+      "symbol": "GC=F",
+      "name": "Gold (Feinunze)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 3794.399902,
+      "date": "2026-12-07",
+      "change_1d": 0.29,
+      "change_1w": 3.51,
+      "change_1m": -7.76,
+      "change_ytd": -12.59,
+      "change_1y": -10.04,
+      "from_high": -28.7,
+      "from_low": 7.9,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.2,
+      "spark": [
+       4351.9,
+       4332.8,
+       4387.5,
+       4399.7,
+       4424.9,
+       4383.9,
+       4376.4,
+       4318.4,
+       4298.0,
+       4321.2,
+       4168.4,
+       4179.7,
+       4186.7,
+       4202.3,
+       4162.3,
+       4156.8,
+       4187.1,
+       4140.7,
+       4157.0,
+       4216.3,
+       4190.6,
+       4177.3,
+       4107.9,
+       4170.1,
+       4181.1,
+       4160.1,
+       4142.6,
+       4150.0,
+       4060.4,
+       4007.9,
+       4038.4,
+       4074.6,
+       4051.6,
+       4031.4,
+       3898.9,
+       3969.6,
+       3940.4,
+       4073.0,
+       4113.5,
+       4074.9,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.9,
+       3685.5,
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3794.4
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent-Öl (Barrel)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 92.989998,
+      "date": "2026-12-07",
+      "change_1d": 1.48,
+      "change_1w": -2.79,
+      "change_1m": -5.39,
+      "change_ytd": 52.82,
+      "change_1y": 48.81,
+      "from_high": -21.4,
+      "from_low": 57.8,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.5,
+      "spark": [
+       105.68,
+       108.75,
+       105.83,
+       104.82,
+       103.87,
+       100.34,
+       99.25,
+       103.08,
+       106.6,
+       104.32,
+       105.28,
+       102.59,
+       103.53,
+       102.31,
+       102.25,
+       100.32,
+       100.58,
+       100.2,
+       104.28,
+       104.72,
+       106.65,
+       105.69,
+       106.06,
+       105.92,
+       109.86,
+       109.55,
+       108.79,
+       108.82,
+       113.17,
+       116.72,
+       115.81,
+       113.88,
+       115.32,
+       114.88,
+       117.64,
+       104.77,
+       103.6,
+       94.62,
+       98.29,
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       92.99
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "US-Anleihe 10 Jahre (Rendite)",
+      "kind": "yield",
+      "unit": "%",
+      "decimals": 2,
+      "price": 5.022,
+      "date": "2026-12-04",
+      "change_1d": -0.05,
+      "change_1w": 0.09,
+      "change_1m": 0.13,
+      "change_ytd": 0.86,
+      "change_1y": 0.91,
+      "from_high": -5.4,
+      "from_low": 26.8,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": null,
+      "spark": [
+       4.975,
+       4.961,
+       4.996,
+       5.006,
+       4.947,
+       4.998,
+       4.963,
+       4.968,
+       5.114,
+       5.162,
+       5.184,
+       5.24,
+       5.255,
+       5.293,
+       5.237,
+       5.277,
+       5.311,
+       5.269,
+       5.277,
+       5.231,
+       5.244,
+       5.24,
+       5.217,
+       5.19,
+       5.089,
+       5.098,
+       5.136,
+       5.117,
+       5.146,
+       4.953,
+       4.988,
+       4.986,
+       4.993,
+       5.045,
+       4.989,
+       4.929,
+       4.894,
+       4.952,
+       4.894,
+       4.837,
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022
+      ]
+     },
+     {
+      "symbol": "BTC-EUR",
+      "name": "Bitcoin",
+      "kind": "price",
+      "unit": "€",
+      "decimals": 0,
+      "price": 43858.320312,
+      "date": "2026-12-07",
+      "change_1d": 10.39,
+      "change_1w": -20.13,
+      "change_1m": -25.96,
+      "change_ytd": -41.2,
+      "change_1y": -43.53,
+      "from_high": -42.9,
+      "from_low": 10.4,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 3.2,
+      "spark": [
+       72842.0,
+       73673.0,
+       74009.0,
+       74684.0,
+       73266.0,
+       74184.0,
+       72858.0,
+       73258.0,
+       72517.0,
+       72413.0,
+       73057.0,
+       72995.0,
+       73882.0,
+       74784.0,
+       72463.0,
+       72376.0,
+       72109.0,
+       71341.0,
+       71603.0,
+       72624.0,
+       72849.0,
+       69551.0,
+       68899.0,
+       69141.0,
+       70136.0,
+       68504.0,
+       69016.0,
+       71568.0,
+       67637.0,
+       67956.0,
+       67957.0,
+       66908.0,
+       67030.0,
+       66007.0,
+       66669.0,
+       64566.0,
+       61912.0,
+       58174.0,
+       59236.0,
+       58967.0,
+       59034.0,
+       57408.0,
+       56441.0,
+       53586.0,
+       54790.0,
+       55745.0,
+       56117.0,
+       54505.0,
+       55038.0,
+       55147.0,
+       54700.0,
+       54193.0,
+       54844.0,
+       54706.0,
+       54912.0,
+       54289.0,
+       48795.0,
+       41880.0,
+       39729.0,
+       43858.0
+      ]
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 138.809998,
+    "change_1d": -7.81,
+    "change_1w": -7.76,
+    "change_1m": -30.64,
+    "change_ytd": -25.57,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Halbleiter",
+    "score": 7.55,
+    "reasons": [
+     "Kursrutsch von −7,8 % an einem Handelstag",
+     "−30,6 % in einem Monat",
+     "In 1 Artikel von heute erwähnt"
+    ],
+    "mentions": 1,
+    "stories": [
+     {
+      "title": "Generalstaatsanwalt Todd Blanche glaubt nicht, dass Nvidia irgendwelche Verbrechen begangen hat",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+     }
+    ]
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "unit": "$",
+    "decimals": 2,
+    "price": 317.179993,
+    "change_1d": -7.82,
+    "change_1w": 1.55,
+    "change_1m": -2.55,
+    "change_ytd": -8.36,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Halbleiter",
+    "score": 3.91,
+    "reasons": [
+     "Kursrutsch von −7,8 % an einem Handelstag, etwa 2-mal so stark wie üblich"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "MBG.DE",
+    "name": "Mercedes-Benz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 37.48,
+    "change_1d": 0.66,
+    "change_1w": -3.77,
+    "change_1m": -12.65,
+    "change_ytd": -37.61,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Autos",
+    "score": 3.4,
+    "reasons": [
+     "In 4 Artikeln von heute erwähnt"
+    ],
+    "mentions": 4,
+    "stories": [
+     {
+      "title": "Mercedes-Benz und IG Metall: Hilflosigkeit gegenüber der Macht des Kapitals",
+      "url": "https://taz.de/Mercedes-Benz-und-IG-Metall/!6236472/"
+     }
+    ]
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft",
+    "unit": "$",
+    "decimals": 2,
+    "price": 450.0,
+    "change_1d": -3.66,
+    "change_1w": -8.69,
+    "change_1m": -19.04,
+    "change_ytd": -6.95,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Software",
+    "score": 3.27,
+    "reasons": [
+     "Kursrutsch von −3,7 % an einem Handelstag, etwa 2-mal so stark wie üblich",
+     "−19,0 % in einem Monat"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "TSM",
+    "name": "TSMC",
+    "unit": "$",
+    "decimals": 2,
+    "price": 358.410004,
+    "change_1d": -4.69,
+    "change_1w": 1.43,
+    "change_1m": -9.44,
+    "change_ytd": 17.94,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Halbleiter",
+    "score": 2.35,
+    "reasons": [
+     "Kursrutsch von −4,7 % an einem Handelstag"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "unit": "€",
+    "decimals": 2,
+    "price": 800.200012,
+    "change_1d": 4.55,
+    "change_1w": 1.15,
+    "change_1m": -4.91,
+    "change_ytd": -48.74,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Rüstung",
+    "score": 2.27,
+    "reasons": [
+     "Kurssprung von +4,5 % an einem Handelstag"
+    ],
+    "mentions": 0,
+    "stories": []
+   }
+  ],
+  "companies": [
+   {
+    "symbol": "AIR.PA",
+    "name": "Airbus",
+    "unit": "€",
+    "decimals": 2,
+    "price": 200.850006,
+    "change_1d": -0.99,
+    "change_1w": 2.62,
+    "change_1m": 0.99,
+    "change_ytd": 1.23,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Luftfahrt"
+   },
+   {
+    "symbol": "BABA",
+    "name": "Alibaba",
+    "unit": "$",
+    "decimals": 2,
+    "price": 85.379997,
+    "change_1d": -2.15,
+    "change_1w": -4.79,
+    "change_1m": -18.91,
+    "change_ytd": -41.75,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "ALV.DE",
+    "name": "Allianz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 467.5,
+    "change_1d": 0.71,
+    "change_1w": 0.88,
+    "change_1m": 0.52,
+    "change_ytd": 19.72,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet (Google)",
+    "unit": "$",
+    "decimals": 2,
+    "price": 285.390015,
+    "change_1d": -2.17,
+    "change_1w": 3.79,
+    "change_1m": -1.23,
+    "change_ytd": -8.82,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "AMZN",
+    "name": "Amazon",
+    "unit": "$",
+    "decimals": 2,
+    "price": 254.520004,
+    "change_1d": -1.65,
+    "change_1w": 0.16,
+    "change_1m": -4.33,
+    "change_ytd": 10.27,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Handel & Cloud"
+   },
+   {
+    "symbol": "AAPL",
+    "name": "Apple",
+    "unit": "$",
+    "decimals": 2,
+    "price": 345.869995,
+    "change_1d": -0.28,
+    "change_1w": -3.53,
+    "change_1m": -1.04,
+    "change_ytd": 27.22,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Technik"
+   },
+   {
+    "symbol": "ASML.AS",
+    "name": "ASML",
+    "unit": "€",
+    "decimals": 2,
+    "price": 1235.0,
+    "change_1d": -2.28,
+    "change_1w": 3.09,
+    "change_1m": -1.2,
+    "change_ytd": 34.04,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "BA.L",
+    "name": "BAE Systems",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 2079.0,
+    "change_1d": 0.87,
+    "change_1w": 7.78,
+    "change_1m": 10.56,
+    "change_ytd": 21.3,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "BAS.DE",
+    "name": "BASF",
+    "unit": "€",
+    "decimals": 2,
+    "price": 51.139999,
+    "change_1d": 0.18,
+    "change_1w": 1.19,
+    "change_1m": -8.83,
+    "change_ytd": 15.1,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Chemie"
+   },
+   {
+    "symbol": "BAYN.DE",
+    "name": "Bayer",
+    "unit": "€",
+    "decimals": 2,
+    "price": 55.240002,
+    "change_1d": 1.21,
+    "change_1w": 4.5,
+    "change_1m": -1.74,
+    "change_ytd": 49.26,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "BMW.DE",
+    "name": "BMW",
+    "unit": "€",
+    "decimals": 2,
+    "price": 57.400002,
+    "change_1d": 1.56,
+    "change_1w": -2.15,
+    "change_1m": -6.42,
+    "change_ytd": -38.37,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "unit": "$",
+    "decimals": 2,
+    "price": 317.179993,
+    "change_1d": -7.82,
+    "change_1w": 1.55,
+    "change_1m": -2.55,
+    "change_ytd": -8.36,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "1211.HK",
+    "name": "BYD",
+    "unit": "HK$",
+    "decimals": 2,
+    "price": 56.150002,
+    "change_1d": 2.56,
+    "change_1w": -5.79,
+    "change_1m": -24.28,
+    "change_ytd": -40.96,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-07",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "DBK.DE",
+    "name": "Deutsche Bank",
+    "unit": "€",
+    "decimals": 2,
+    "price": 30.125,
+    "change_1d": -1.73,
+    "change_1w": -0.84,
+    "change_1m": -7.55,
+    "change_ytd": -9.02,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "DTE.DE",
+    "name": "Deutsche Telekom",
+    "unit": "€",
+    "decimals": 2,
+    "price": 27.42,
+    "change_1d": 1.22,
+    "change_1w": 0.37,
+    "change_1m": 4.66,
+    "change_ytd": -0.87,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Telekommunikation"
+   },
+   {
+    "symbol": "DHL.DE",
+    "name": "DHL Group",
+    "unit": "€",
+    "decimals": 2,
+    "price": 59.799999,
+    "change_1d": 0.44,
+    "change_1w": 4.0,
+    "change_1m": -0.96,
+    "change_ytd": 27.97,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Logistik"
+   },
+   {
+    "symbol": "LLY",
+    "name": "Eli Lilly",
+    "unit": "$",
+    "decimals": 2,
+    "price": 1424.069946,
+    "change_1d": 2.38,
+    "change_1w": 2.28,
+    "change_1m": 0.43,
+    "change_ytd": 32.51,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "HAG.DE",
+    "name": "Hensoldt",
+    "unit": "€",
+    "decimals": 2,
+    "price": 91.940002,
+    "change_1d": 0.15,
+    "change_1w": 10.48,
+    "change_1m": 11.33,
+    "change_ytd": 25.26,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "IFX.DE",
+    "name": "Infineon",
+    "unit": "€",
+    "decimals": 2,
+    "price": 47.029999,
+    "change_1d": -1.73,
+    "change_1w": 8.14,
+    "change_1m": 2.35,
+    "change_ytd": 24.65,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase",
+    "unit": "$",
+    "decimals": 2,
+    "price": 317.850006,
+    "change_1d": -0.95,
+    "change_1w": -1.58,
+    "change_1m": -9.73,
+    "change_ytd": -1.36,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "LMT",
+    "name": "Lockheed Martin",
+    "unit": "$",
+    "decimals": 2,
+    "price": 627.109985,
+    "change_1d": 1.43,
+    "change_1w": 3.5,
+    "change_1m": 5.39,
+    "change_ytd": 29.66,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "MBG.DE",
+    "name": "Mercedes-Benz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 37.48,
+    "change_1d": 0.66,
+    "change_1w": -3.77,
+    "change_1m": -12.65,
+    "change_ytd": -37.61,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "META",
+    "name": "Meta",
+    "unit": "$",
+    "decimals": 2,
+    "price": 625.700012,
+    "change_1d": -0.29,
+    "change_1w": -0.52,
+    "change_1m": -0.68,
+    "change_ytd": -5.21,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft",
+    "unit": "$",
+    "decimals": 2,
+    "price": 450.0,
+    "change_1d": -3.66,
+    "change_1w": -8.69,
+    "change_1m": -19.04,
+    "change_ytd": -6.95,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Software"
+   },
+   {
+    "symbol": "MUV2.DE",
+    "name": "Munich Re",
+    "unit": "€",
+    "decimals": 2,
+    "price": 571.400024,
+    "change_1d": 0.25,
+    "change_1w": -2.39,
+    "change_1m": -3.9,
+    "change_ytd": 1.64,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "NOVO-B.CO",
+    "name": "Novo Nordisk",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 286.200012,
+    "change_1d": -0.66,
+    "change_1w": 2.0,
+    "change_1m": 5.51,
+    "change_ytd": -12.01,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 138.809998,
+    "change_1d": -7.81,
+    "change_1w": -7.76,
+    "change_1m": -30.64,
+    "change_ytd": -25.57,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "unit": "$",
+    "decimals": 2,
+    "price": 177.919998,
+    "change_1d": -2.12,
+    "change_1w": 3.34,
+    "change_1m": 3.62,
+    "change_ytd": 0.1,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Software"
+   },
+   {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "unit": "€",
+    "decimals": 2,
+    "price": 800.200012,
+    "change_1d": 4.55,
+    "change_1w": 1.15,
+    "change_1m": -4.91,
+    "change_ytd": -48.74,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "SAP.DE",
+    "name": "SAP",
+    "unit": "€",
+    "decimals": 2,
+    "price": 191.059998,
+    "change_1d": 2.71,
+    "change_1w": -2.34,
+    "change_1m": -11.44,
+    "change_ytd": -8.3,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Software"
+   },
+   {
+    "symbol": "SHEL.L",
+    "name": "Shell",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 3757.5,
+    "change_1d": -0.21,
+    "change_1w": 3.14,
+    "change_1m": -0.7,
+    "change_ytd": 37.14,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Öl & Gas"
+   },
+   {
+    "symbol": "SIE.DE",
+    "name": "Siemens",
+    "unit": "€",
+    "decimals": 2,
+    "price": 267.799988,
+    "change_1d": -0.54,
+    "change_1w": 6.02,
+    "change_1m": -1.99,
+    "change_ytd": 11.98,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Industrie"
+   },
+   {
+    "symbol": "ENR.DE",
+    "name": "Siemens Energy",
+    "unit": "€",
+    "decimals": 2,
+    "price": 130.039993,
+    "change_1d": -2.5,
+    "change_1w": 9.11,
+    "change_1m": 14.23,
+    "change_ytd": 8.01,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Energietechnik"
+   },
+   {
+    "symbol": "TSLA",
+    "name": "Tesla",
+    "unit": "$",
+    "decimals": 2,
+    "price": 410.649994,
+    "change_1d": -3.32,
+    "change_1w": 2.66,
+    "change_1m": 6.61,
+    "change_ytd": -8.69,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "TSM",
+    "name": "TSMC",
+    "unit": "$",
+    "decimals": 2,
+    "price": 358.410004,
+    "change_1d": -4.69,
+    "change_1w": 1.43,
+    "change_1m": -9.44,
+    "change_ytd": 17.94,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "VWS.CO",
+    "name": "Vestas",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 186.25,
+    "change_1d": 0.87,
+    "change_1w": 9.27,
+    "change_1m": -9.23,
+    "change_ytd": 7.41,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Windkraft"
+   },
+   {
+    "symbol": "VOW3.DE",
+    "name": "Volkswagen",
+    "unit": "€",
+    "decimals": 2,
+    "price": 64.0,
+    "change_1d": -0.93,
+    "change_1w": -6.71,
+    "change_1m": -11.01,
+    "change_ytd": -38.19,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Autos"
+   }
+  ],
+  "trends": [
+   {
+    "id": "ki",
+    "label": "Künstliche Intelligenz",
+    "mentions": 10,
+    "average": 19.4,
+    "direction": "weniger als üblich",
+    "basket_1w": -1.2,
+    "basket_1m": -10.1,
+    "members": [
+     {
+      "name": "Nvidia",
+      "change_1m": -30.64
+     },
+     {
+      "name": "Microsoft",
+      "change_1m": -19.04
+     },
+     {
+      "name": "Alphabet (Google)",
+      "change_1m": -1.23
+     },
+     {
+      "name": "Broadcom",
+      "change_1m": -2.55
+     },
+     {
+      "name": "TSMC",
+      "change_1m": -9.44
+     },
+     {
+      "name": "Palantir",
+      "change_1m": 3.62
+     },
+     {
+      "name": "SAP",
+      "change_1m": -11.44
+     }
+    ],
+    "stories": [
+     {
+      "title": "Sicherheit im Internet: KI-Firmen finden Schwächen bei Internet-Verschlüsselung",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-07-what-the-easyequities-breach-exposes-about-building-at-ai-speed/"
+     },
+     {
+      "title": "Britischer Geheimdienst: MI6-Chefin warnt vor \"katastrophalen Risiken\" durch KI",
+      "url": "https://www.golem.de/news/britischer-geheimdienst-mi6-chefin-warnt-vor-katastrophalen-risiken-durch-ki-2612-216057.html"
+     }
+    ]
+   },
+   {
+    "id": "krypto",
+    "label": "Krypto",
+    "mentions": 0,
+    "average": 1.4,
+    "direction": "etwa wie üblich",
+    "basket_1w": -20.1,
+    "basket_1m": -26.0,
+    "members": [
+     {
+      "name": "Bitcoin",
+      "change_1m": -25.96
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "ruestung",
+    "label": "Rüstung & Verteidigung",
+    "mentions": 4,
+    "average": 5.0,
+    "direction": "etwa wie üblich",
+    "basket_1w": 5.7,
+    "basket_1m": 5.6,
+    "members": [
+     {
+      "name": "Rheinmetall",
+      "change_1m": -4.91
+     },
+     {
+      "name": "Hensoldt",
+      "change_1m": 11.33
+     },
+     {
+      "name": "BAE Systems",
+      "change_1m": 10.56
+     },
+     {
+      "name": "Lockheed Martin",
+      "change_1m": 5.39
+     }
+    ],
+    "stories": [
+     {
+      "title": "Ein Wolkenkratzer in der Hauptstadt Saudi-Arabiens wird von den vom Iran unterstützten Houthis angegriffen",
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
+     },
+     {
+      "title": "Britischer Geheimdienst: MI6-Chefin warnt vor \"katastrophalen Risiken\" durch KI",
+      "url": "https://www.euronews.com/2026/12/06/mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-cyber-threats"
+     }
+    ]
+   },
+   {
+    "id": "handel",
+    "label": "Handel & Zölle",
+    "mentions": 3,
+    "average": 4.3,
+    "direction": "etwa wie üblich",
+    "basket_1w": -3.0,
+    "basket_1m": -8.0,
+    "members": [
+     {
+      "name": "Volkswagen",
+      "change_1m": -11.01
+     },
+     {
+      "name": "Mercedes-Benz",
+      "change_1m": -12.65
+     },
+     {
+      "name": "BMW",
+      "change_1m": -6.42
+     },
+     {
+      "name": "BASF",
+      "change_1m": -8.83
+     },
+     {
+      "name": "Apple",
+      "change_1m": -1.04
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "emobil",
+    "label": "Elektroautos & Batterien",
+    "mentions": 1,
+    "average": 3.0,
+    "direction": "weniger als üblich",
+    "basket_1w": -3.0,
+    "basket_1m": -8.8,
+    "members": [
+     {
+      "name": "Tesla",
+      "change_1m": 6.61
+     },
+     {
+      "name": "BYD",
+      "change_1m": -24.28
+     },
+     {
+      "name": "Volkswagen",
+      "change_1m": -11.01
+     },
+     {
+      "name": "BMW",
+      "change_1m": -6.42
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "zinsen",
+    "label": "Zinsen & Inflation",
+    "mentions": 1,
+    "average": null,
+    "direction": "",
+    "basket_1w": -1.0,
+    "basket_1m": -5.2,
+    "members": [
+     {
+      "name": "Deutsche Bank",
+      "change_1m": -7.55
+     },
+     {
+      "name": "Allianz",
+      "change_1m": 0.52
+     },
+     {
+      "name": "Munich Re",
+      "change_1m": -3.9
+     },
+     {
+      "name": "JPMorgan Chase",
+      "change_1m": -9.73
+     },
+     {
+      "name": "US-Anleihe 10 Jahre (Rendite)",
+      "change_1m": 0.13
+     }
+    ],
+    "stories": [
+     {
+      "title": "Trump fordert \"riesige\" Zinssenkung vor dem Treffen der Federal Reserve",
+      "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss"
+     }
+    ]
+   }
+  ],
+  "failed": []
+ }
+}
