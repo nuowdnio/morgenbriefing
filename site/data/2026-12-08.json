@@ -1,0 +1,4257 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T04:42:45.852667+00:00",
+ "window_hours": 24,
+ "top_count": 5,
+ "translator": "Argos Translate",
+ "embedder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "warnings": [],
+ "topics": [
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "europa",
+   "label": "Europa"
+  },
+  {
+   "id": "weltpolitik",
+   "label": "Weltpolitik"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft & Finanzen"
+  },
+  {
+   "id": "wissenschaft",
+   "label": "Wissenschaft"
+  },
+  {
+   "id": "technologie",
+   "label": "Technologie & KI"
+  },
+  {
+   "id": "klima",
+   "label": "Klima & Umwelt"
+  },
+  {
+   "id": "gesundheit",
+   "label": "Gesundheit"
+  },
+  {
+   "id": "kultur",
+   "label": "Kultur"
+  },
+  {
+   "id": "sport",
+   "label": "Sport"
+  }
+ ],
+ "stories": [
+  {
+   "rank": 1,
+   "topic": "weltpolitik",
+   "title": "Regierungsbildung in Israel: Minderheitskoalition sucht Freunde",
+   "summary": [
+    "Der israelische Oppositionspolitiker Gadi Eisenkot will in der Knesset über eine Minderheitskoalition abstimmen lassen.",
+    "Ist Premier Netanjahu damit am Ende?"
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 4,
+   "region_count": 4,
+   "published": "2026-12-08T03:14:47+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049768/eisenkot-looks-to-broaden-israel-coalition-before-key-vote"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Regierungsbildung-in-Israel/!6236650/"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/07/israelis-react-as-eisenkot-forms-new-government-to-replace-netanyahu"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government"
+    }
+   ],
+   "details": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+     "title": "Gadi Eisenkot sollte Israels neuer Premierminister werden. Chuck Schumer will keine Wiederwahl",
+     "text": [
+      "Gadi Eisenkot sagt, er habe sich genug Unterstützung gesichert, um eine Regierungskoalition zu bilden und Benjamin Netanjahu zu verdrängen.",
+      "Und nachdem er sich die Position des Senatsmehrheitsführers gesichert hat, sagt Schumer, dass er 2028 in den Ruhestand gehen wird."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049768/eisenkot-looks-to-broaden-israel-coalition-before-key-vote",
+     "title": "Eisenkot will die israelische Koalition vor Schlüsselabstimmung erweitern",
+     "text": [
+      "• Rechtsextreme verleumdet Eisenkot, weil er arabische Abgeordnete für die Regierungsbildung geworben hat • Israel Katz wirft ihm vor, überstürzte Dinge zu unternehmen, um Angriffen auf den Iran vorzubeugen, da es ihn „der arabischen Unterstützung berauben wird JERUSALEM: Gadi Eise­nkot, der angekündigt hat, er könne eine Minderheitsregierung bilden, um Benjamin Netanjahu abzusetzen, beeilte sich, am Montag vor einer Parlamentsabstimmung eine breitere Unterstützung aufzubauen, als die extreme Rechte ihn angriff, weil er mit arabischen Gesetzgebern zusammenarbeitete.",
+      "Nach vierwöchigen Verhandlungen teilte der 66-jährige ehemalige Armeechef Präsident Isaac Herzog am Sonntag mit, dass er bereit sei, Netanjahu, Israels dienstältesten Premierminister, der mit der extremen Rechten regiert, zu ersetzen."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/07/israelis-react-as-eisenkot-forms-new-government-to-replace-netanyahu",
+     "title": "Israelis reagieren, als Eisenkot eine neue Regierung bildet, um Netanjahu zu ersetzen",
+     "text": [
+      "Die Bewohner Jerusalems reagierten gemischt, nachdem der Oppositionsführer Gadi Eisenkot sagte, er habe eine Koalition gebildet, um Premierminister Benjamin Netanjahu zu ersetzen.",
+      "Die vorgeschlagene Regierung braucht immer noch die Zustimmung des Parlaments und hat keine Mehrheit, so dass ihre Zukunft unsicher ist."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
+     "title": "Israels Gadi Eisenkot will Koalition erweitern, nachdem er eine Minderheitsregierung angekündigt hat",
+     "text": [
+      "Rechtsextreme Politiker haben die Abhängigkeit von Eisenkot von arabischen Parteien kritisiert, deren Führer es größtenteils abgelehnt haben, Hamas, das am 7. Oktober 2023 den tödlichsten Angriff auf Israel führte, eindeutig ein terroristisches Etikett zuzuweisen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "topic": "technologie",
+   "title": "Autobauer und Raumfahrtunternehmen: Fusion von Tesla und SpaceX vorerst gescheitert",
+   "summary": [
+    "Tesla und SpaceX kommen vorerst nicht zusammen, weil es unterschiedliche Vorstellungen über die Bewertung gibt.",
+    "E-Autos und Starlink kommen nicht unter ein Dach: Die beide Konzerne Tesla und SpaceX, die von Elon Musk geleitet werden, bleiben vorerst eigenständig."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 4,
+   "region_count": 3,
+   "published": "2026-12-07T19:08:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Tesla-Fusion-mit-SpaceX-vorerst-gescheitert/!6236833/"
+    },
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/streit-um-bewertung-tesla-spacex-fusion-vorerst-gescheitert-2612-216088.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "url": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "title": "Tesla und SpaceX kündigen Fusion wegen Bewertungsstreit ab und senden Tesla-Aktien ins Wanken",
+     "text": [
+      "Tesla und SpaceX beendeten die Fusionsgespräche, nachdem sie sich nicht auf die Bewertungsbedingungen geeinigt hatten, und schickten Tesla-Aktien an der Wall Street um mehr als 11%."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+     "title": "Tesla, SpaceX kündigen Fusion über Meinungsverschiedenheiten bei der Bewertung ab",
+     "text": [
+      "Tesla sagte, dass es auch sein spezielles Komitee auflöst, das gebildet wurde, um die Fusion zu behandeln."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "url": "https://www.golem.de/news/streit-um-bewertung-tesla-spacex-fusion-vorerst-gescheitert-2612-216088.html",
+     "title": "Streit um Bewertung: Tesla-SpaceX-Fusion vorerst gescheitert",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "topic": "technologie",
+   "title": "Kinderschutz-Vergleich: Trump-Regierung will Triumphbogen mit Tiktok-Geld bezahlen",
+   "summary": [
+    "Die US-Regierung erwägt, 300 Millionen Dollar aus einem Vergleich mit Tiktok für Trumps Triumphbogen und andere Bauprojekte in Washington zu nutzen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 3,
+   "published": "2026-12-08T04:40:52+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/kinderschutz-vergleich-trump-regierung-will-triumphbogen-mit-tiktok-geld-bezahlen-2612-216099.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
+     "title": "Trump-Administration leitet $300m TikTok-Abwicklung zu DC-Projekten um",
+     "text": [
+      "US-Gesetzgeber und Überwachungsgruppen sagen, dass der Schritt zur Zweckbindung von Siedlungsfonds für Bauprojekte illegal ist."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington",
+     "title": "Trump verwendet $ 300 Millionen TikTok-Siedlung, um den Bau des Triumphbogens in Washington zu finanzieren",
+     "text": [
+      "Trump hat mehrere Projekte gestartet, ohne die Zustimmung oder Finanzierung des Kongresses einzuholen, während er versucht, die Hauptstadt des Landes neu zu gestalten, einschließlich eines vorgeschlagenen 76-Meter-Triumphbogens.",
+      "Weitere Projekte sind ein massiver neuer Ballsaal des Weißen Hauses und Renovierungen eines historischen öffentlichen Golfplatzes."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "topic": "weltpolitik",
+   "title": "Suche nach vermisstem Flugzeug MH370 nach 12 Jahren wieder aufgenommen",
+   "summary": [
+    "Die Suche nach MH370 ist die größte in der Luftfahrtgeschichte.",
+    "Die Suche umfasst ein 15.000 Quadratkilometer großes Gebiet im südlichen Indischen Ozean.",
+    "Ocean Infinitys letzte Erklärung zur Suche wurde im März auf seiner Website veröffentlicht."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-08T03:01:37+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049764/search-for-missing-plane-mh370-resumes-after-12-years"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/07/malaysia-says-search-for-missing-flight-mh370-that-went-down-with-239-on-board-has-resumed"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049764/search-for-missing-plane-mh370-resumes-after-12-years",
+     "title": "",
+     "text": [
+      "Die Suche nach dem lange vermissten Flugzeug von Malaysia Airlines wurde wieder aufgenommen, und die Familien der Opfer äußerten die Hoffnung, dass eines der größten Geheimnisse der Luftfahrt endlich gelöst würde, berichtete BBC News.",
+      "Zahlreiche Versuche, MH370 zu finden, waren erfolglos.",
+      "Die aktuelle Suche, angeführt vom Explorationsunternehmen Ocean Infinity, wurde am Sonntag im südlichen Indischen Ozean wieder aufgenommen.",
+      "Flug MH370, eine Boeing 777, beförderte 239 Menschen, als er 2014 auf der Reise von Kuala Lumpur nach Peking verschwand und die größte Suche in der Luftfahrtgeschichte auslöste.",
+      "\"Wir bleiben zuversichtlich, dass diese erneute Suche uns den Antworten, auf die wir alle gewartet haben, näher bringen wird\", sagten die Familien am Samstag."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/07/malaysia-says-search-for-missing-flight-mh370-that-went-down-with-239-on-board-has-resumed",
+     "title": "Malaysia sagt Suche nach fehlendem Flug MH370, der mit 239 an Bord untergegangen ist, wurde wieder aufgenommen",
+     "text": [
+      "Seit 2015 wurden weniger als 30 Teile des Flugzeugs, darunter Flügel, Fahrwerk und Rumpf, von Réunion bis Mosambik an Land gespült."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "topic": "weltpolitik",
+   "title": "Malaysia deportiert 1.450 Bürger Myanmars, darunter Kinder, trotz Sicherheitsbedenken",
+   "summary": [
+    "Rund 1.450 Myanmar-Bürger an Bord Marineschiffe in Malaysia am Montag für die Rückführung, trotz Warnungen von Menschenrechtsgruppen, dass die Rückkehr in das vom Krieg zerrüttete Land könnte sie in Gefahr bringen.",
+    "Die Vereinten Nationen und Menschenrechtsgruppen haben die Entscheidung unter Berufung auf Sicherheitsbedenken in Myanmar kritisiert.",
+    "Das malaysische Innenministerium sagte, der Umzug ziele darauf ab, die Überfüllung in Haftanstalten anzugehen und die Kosten zu senken."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-07T13:51:42+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/07/malaysia-begins-repatriating-myanmar-migrants-aboard-naval-vessels"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/07/malaysia-begins-repatriating-myanmar-migrants-aboard-naval-vessels",
+     "title": "Malaysia beginnt mit der Rückführung von Myanmar-Migranten an Bord von Marineschiffen",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "topic": "europa",
+   "title": "\"Du bist ein Dieb\": Der französische Milliardär Bollore schlug vor Gericht, als der Korruptionsprozess begann",
+   "summary": [
+    "Bollore steht neben zwei ehemaligen Führungskräften der Bollore-Gruppe vor Gericht.",
+    "Der Mann schlug Bollore dann ins Gesicht.",
+    "Bollores Angreifer wurde von der Polizei festgenommen."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-07T17:37:12+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049681/you-are-a-thief-french-billionaire-bollore-slapped-upon-entering-court-as-corruption-trial-begins"
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-french-billionaire-vincent-bollore-stands-trial-on-corruption-charges/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049681/you-are-a-thief-french-billionaire-bollore-slapped-upon-entering-court-as-corruption-trial-begins",
+     "title": "",
+     "text": [
+      "Der französische Medientycoon Vincent Bollore wurde von einem Zuschauer geschlagen, als er am Montag ein Pariser Gericht betrat, um wegen Korruptionsvorwürfen im Zusammenhang mit Wahlkampagnen in Togo und Guinea vor über einem Jahrzehnt vor Gericht zu stehen.",
+      "Der unbekannte weißhaarige Mann, der in einem dunklen Anzug gekleidet war, näherte sich Bollore, als er außerhalb des Gerichtssaals ankam, und veranlasste den Milliardär, seine Hand zum Schütteln anzubieten.",
+      "\"Du bist ein Dieb\", schrie der Mann und zeigte mit dem Finger auf Bollore.",
+      "\"Sie haben Michel Rocard gestohlen\", fügte der Mann hinzu, ein offensichtlicher Hinweis auf den ehemaligen französischen Premierminister.",
+      "Rocard und Bollore waren in einem Streit um ein westafrikanisches Eisenbahnprojekt verwickelt, das der ehemalige Premierminister 2015 beschuldigte, Bollore gestohlen zu haben."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-french-billionaire-vincent-bollore-stands-trial-on-corruption-charges/",
+     "title": "Der französische Milliardär Vincent Bollore steht vor Gericht",
+     "text": [
+      "Der französische Medientycoon Vincent Bollore wird am Montag in Paris zusammen mit zwei ehemaligen Führungskräften der Bollore-Gruppe wegen Korruption und Vertrauensverletzung im Zusammenhang mit Wahlkampagnen in Togo und Guinea zwischen 2009 und 2011 vor Gericht gestellt."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "topic": "weltpolitik",
+   "title": "Völkerrecht-Konferenz: Steinmeier darf noch einmal mahnen",
+   "summary": [
+    "Über 100 Staaten haben sich in Jordanien getroffen, um das humanitäre Völkerrecht zu stärken.",
+    "Einer der letzten Auftritte für Bundespräsident Steinmeier."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-07T23:28:56+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Voelkerrecht-Konferenz/!6236849/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+     "title": "Mehr als 100 Staaten verpflichten sich, die Kriegsregeln auf der Jordanien-Konferenz einzuhalten",
+     "text": [
+      "Myanmar und Israel gehören nicht zu den 133 Unterzeichnern einer Erklärung zur Einhaltung der Kriegsregeln."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "topic": "weltpolitik",
+   "title": "UN-Hilfsappell für 2027: 148 Millionen Menschenleben retten",
+   "summary": [
+    "Der jährliche UN-Appell für humanitäre Hilfe weltweit ist 2027 höher denn je.",
+    "Zugleich sinken die Zusagen der Regierungen reicher Länder jedes Jahr."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-07T13:02:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/UN-Hilfsappell-fuer-2027/!6236759/"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/07/un-appeals-for-34-billion-for-humanitarian-aid-in-2027-up-3-billion-from-2026"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/07/un-appeals-for-34-billion-for-humanitarian-aid-in-2027-up-3-billion-from-2026",
+     "title": "UN fordert 34 Milliarden Euro für humanitäre Hilfe im Jahr 2027, mehr als 3 Milliarden Euro ab 2026",
+     "text": [
+      "Mit brutalen Konflikten wie Gaza, Sudan und der Ukraine, einer Ebola-Epidemie in Afrika und extremen Wetterkatastrophen, die einen hohen Tribut fordern, betonte die UNO, dass die Hilfe \"eine Lebensader\" für Millionen sei."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "topic": "weltpolitik",
+   "title": "Trump droht Ukraine-Hilfe, militärische Verschiebung über Haushaltszeile mit Demokraten",
+   "summary": [
+    "Demokraten haben vorgeschlagen, dass sie versuchen werden, die Finanzierung für den Iran-Krieg in den bevorstehenden Haushaltsverhandlungen zurückzuhalten.",
+    "In seiner Rede auf dem Reagan National Defense Forum am Freitag forderte Trump die US-Gesetzgeber auf, \"den Job zu beenden\" und die \"umfassendste Investition in Amerikas Militär aller Zeiten\" zu verabschieden."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-07T22:59:50+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
+     "title": "Trump droht Truppen und Ukraine schneidet, wenn die US-Regierung schließt",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "topic": "weltpolitik",
+   "title": "Hisbollah-Unterstützer blockieren Straßen, verbrennen Reifen, während Proteste im Libanon andauern",
+   "summary": [
+    "Ein politischer und rechtlicher Kampf spielt sich auf den Straßen von Beirut ab, während der Libanon versucht, den Einfluss von Hisbollah zu beenden.",
+    "Hisbollah-Unterstützer blockierten die Hauptstraßen in Beirut und seinen Vororten für einen sechsten Tag in Folge, als die Spannungen über eine Regierungsentscheidung zunahmen, die eine beschlagnahmte Waffenlieferung beinhaltete."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-07T21:11:38+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/07/hezbollah-supporters-block-beirut-roads-for-sixth-consecutive-day-amid-rising-tensions"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/07/hezbollah-supporters-block-beirut-roads-for-sixth-consecutive-day-amid-rising-tensions",
+     "title": "Hisbollah-Unterstützer blockieren Beirut Straßen für den sechsten Tag in Folge inmitten steigender Spannungen",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "topic": "technologie",
+   "title": "\"White Tiger\"-Prozess: Mord über zwei Kontinente",
+   "summary": [
+    "Im Internet soll ein 22-jähriger Deutscher weltweit mehr als 200 Straftaten begangen haben, darunter ein Mord und fünf versuchte Morde.",
+    "Neuneinhalb Jahre Jugendstrafe, Sicherungsverwahrung vorbehalten: Hamburgs Landgericht hat Shahriar J. wegen Mordes an einem 13-Jährigen in den USA verurteilt.",
+    "Er soll Kopf eines sadistischen Online-Netzwerks gewesen sein."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 1,
+   "published": "2026-12-07T15:23:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/panorama/kriminalitaet/white-tiger-urteil-prozess-hamburg-paedokrimineller-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/White-Tiger-Prozess/!6236783/"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/sadisten-netzwerk-white-tiger-zu-haftstrafe-wegen-mordes-verurteilt-2612-216083.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/panorama/kriminalitaet/white-tiger-urteil-prozess-hamburg-paedokrimineller-100.html",
+     "title": "",
+     "text": [
+      "Ein Präzedenzfall."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/White-Tiger-Prozess/!6236783/",
+     "title": "„White Tiger“-Prozess: Über neun Jahre Haft für Onlinemörder",
+     "text": [
+      "Nun wurde er verurteilt."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "url": "https://www.golem.de/news/sadisten-netzwerk-white-tiger-zu-haftstrafe-wegen-mordes-verurteilt-2612-216083.html",
+     "title": "White Tiger: Drahtzieher eines Sadisten-Netzwerks wegen Mordes verurteilt",
+     "text": [
+      "Shariar J. hat nach Auffassung des Hamburger Landgerichts einen Jugendlichen ermordet."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "topic": "weltpolitik",
+   "title": "Britische Polizei Sondenpakete an Kasernen geschickt, Irland Links vermutet",
+   "summary": [
+    "Die britische Anti-Terror-Polizei leitet eine Untersuchung eines verdächtigen Pakets, das in einer Militärkaserne in Südengland gefunden wurde, sagten die Behörden am Montag.",
+    "Die Polizei in der britischen Grafschaft hat gesagt, dass diese Geräte lebensfähig waren und dass dissidente irische republikanische Kämpfer für verantwortlich gehalten wurden.",
+    "Die örtliche Polizei sagte in einer Erklärung, dass das Paket von forensischen Experten untersucht wurde und die Untersuchung von Spezialisten für Terrorismusbekämpfung durchgeführt wurde."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-07T20:57:40+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049673/uk-counter-terrorism-police-investigate-package-found-at-army-barracks"
+    }
+   ],
+   "details": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "url": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss",
+     "title": "",
+     "text": [
+      "Pakete ähneln Sprengsätzen, die kürzlich in Nordirland per Post verschickt wurden, was den Verdacht der republikanischen Rolle anregt."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049673/uk-counter-terrorism-police-investigate-package-found-at-army-barracks",
+     "title": "UK Anti-Terror-Polizei untersucht Paket in Armee-Kaserne gefunden",
+     "text": [
+      "Häuser in Vauxhall Barracks, einer Armeebasis in Didcot, Oxfordshire, wurden am Sonntagmorgen evakuiert und ein Sicherheitskordon wurde als Vorsichtsmaßnahme eingeführt, nachdem das Paket gefunden worden war.",
+      "Die Bewohner durften später am Tag nach Hause zurückkehren.",
+      "\"Es wurden derzeit keine Verhaftungen vorgenommen, aber eine Reihe von Ermittlungslinien werden verfolgt\", heißt es in der Erklärung.",
+      "Berichten in britischen Zeitungen zufolge hatte das Paket Ähnlichkeiten mit einigen improvisierten Sprengkörpern, die kürzlich in Nordirland per Post verschickt wurden."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "topic": "technologie",
+   "title": "Cloudsysteme attackiert: Cyberangriff legt gesamte Batterieproduktion von LG lahm",
+   "summary": [
+    "Bei LG Energy Solution stehen nach einem Cyberangriff weltweit alle Produktionsstätten still.",
+    "Auch andere Zweige der LG-Gruppe sind betroffen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-07T14:18:44+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/cloudsysteme-attackiert-cyberangriff-legt-gesamte-batterieproduktion-von-lg-lahm-2612-216069.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+     "title": "Das Batteriegeschäft von LG nimmt nach Cyberangriffen die Teilproduktion wieder auf",
+     "text": [
+      "LG Energy Solution hat sieben seiner 15 Produktionsstätten neu gestartet, nachdem ein Cyberangriff eine weltweite Produktionsstilllegung erzwungen hatte."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "topic": "klima",
+   "title": "Meeresspiegelanstieg: Mindestens ein Drittel des Landes auf tropischen Atollen wird bis 2100 \"unsicher\"",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T20:00:00+00:00",
+   "links": [
+    {
+     "source": "Carbon Brief",
+     "country": "Großbritannien",
+     "ownership": "gemeinnützig",
+     "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 15,
+   "topic": "deutschland",
+   "title": "Während sich Deutschlands rechtsextreme AfD auf die Regierung ihres ersten Staates vorbereitet, wächst der Widerstand",
+   "summary": [
+    "Mit der rechtsextremen Alternative für Ulrich Siegmund, die in dieser Woche der erste AfD-Staatschef werden soll, mobilisieren Einwanderer, Kirchen und andere in der Opposition."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T15:38:13+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 16,
+   "topic": "wissenschaft",
+   "title": "NASA zeigt atemberaubende erste Bilder vom römischen Weltraumteleskop",
+   "summary": [
+    "Die NASA hat die ersten Bilder ihres römischen Weltraumteleskops veröffentlicht, die das Herz der Milchstraße und entfernte Galaxien zeigen.",
+    "Die NASA veröffentlichte am Montag die ersten Bilder von ihrem neuesten Flaggschiff-Observatorium, dem römischen Weltraumteleskop Nancy Grace, die atemberaubende kosmische Szenen wie das wimmelnde Zentrum unserer Milchstraße und exquisite Ansichten von Galaxien in der Nähe und weit, weit weg zeigen."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-08T03:50:23+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-08-nasa-unveils-nancy-grace-roman-space-telescopes-magical-first-images/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-08-nasa-unveils-nancy-grace-roman-space-telescopes-magical-first-images/",
+     "title": "NASA enthüllt die \"magischen\" ersten Bilder des Nancy Grace Roman Space Telescope",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "topic": "deutschland",
+   "title": "Wahl in Sachsen-Anhalt: CDU nominiert Tamara Zieschang",
+   "summary": [
+    "Ihre Fraktion unterstützt nun die CDU-Kandidatin Zieschang.",
+    "SPD und Grüne stützen bei der Wahl zum Ministerpräsidenten die CDU-Kandidatin Tamara Zieschang.",
+    "Petra Grimm-Benne (SPD) zog ihre Kandidatur zurück."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-07T21:20:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-petra-grimm-benne-ministerpraesidentin-kandidatur-rueckzug-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Ministerpraesidentenwahl-Sachsen-Anhalt/!6236936/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6236700/"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html",
+     "title": "",
+     "text": [
+      "Die CDU hat vor der Ministerpräsidentenwahl in Sachsen-Anhalt Tamara Zieschang als Kandidatin nominiert.",
+      "Grüne und SPD unterstützen den Vorschlag.",
+      "Aktuelles und Hintergründe im Blog."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-petra-grimm-benne-ministerpraesidentin-kandidatur-rueckzug-100.html",
+     "title": "SPD-Politikerin Grimm-Benne zieht Kandidatur zurück",
+     "text": [
+      "SPD-Politikerin Petra Grimm-Benne zieht ihre Kandidatur für das Amt der Ministerpräsidentin von Sachsen-Anhalt zurück."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Ministerpraesidentenwahl-Sachsen-Anhalt/!6236936/",
+     "title": "Ministerpräsidentenwahl Sachsen-Anhalt: SPD und Grüne hinter CDU-Kandidatin",
+     "text": [],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6236700/",
+     "title": "Wahl in Sachsen-Anhalt: Frauen oder Faschismus",
+     "text": [
+      "Im letzten Moment zaubert die CDU mit Tamara Zieschang eine Kandidatin aus dem Hut.",
+      "Auch SPD und Grüne wollen für sie stimmen, um Ulrich Siegmund zu verhindern."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "topic": "klima",
+   "title": "Die Luftqualität von Lahore verbessert sich deutlich",
+   "summary": [
+    "Während der Razzia gegen die industrielle Verschmutzung wurden 30 Industrieanlagen inspiziert, drei versiegelt und Rs375.000 in Geldbußen verhängt.",
+    "LAHORE: Die Luftqualität von Lahore verbesserte sich am Montag deutlich, wobei der Luftqualitätsindex (AQI) um 56 Prozent von 265 Uhr morgens auf 117 Uhr morgens fiel, da stärkere Winde, steigende Temperaturen und verbesserte atmosphärische Bedingungen zur Verteilung von Schadstoffen beitrugen.",
+    "Die Wetterbedingungen verbesserten sich jedoch mit fortschreitendem Tag."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T04:14:09+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049703/lahores-air-quality-improves-significantly"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049703/lahores-air-quality-improves-significantly",
+     "title": "",
+     "text": [
+      "Der hochrangige Provinzminister Marriyum Aurangzeb teilte das Update in den sozialen Medien mit und sagte, die Lesung am Nachmittag habe die frühere Prognose eines AQI zwischen 170 und 185 übertroffen.",
+      "Ihr zufolge hatte eine starke Temperaturumkehrung am Morgen, verursacht durch klaren Nachthimmel und Temperaturen von 12 Grad Celsius, Schadstoffe in der Nähe des Bodens eingeschlossen, was zu erhöhten Verschmutzungswerten beitrug.",
+      "Nordwestwinde verstärkten sich zwischen 11 und 15 Uhr auf eine konstante Geschwindigkeit von acht Meilen pro Stunde, wobei Böen 10 Stundenmeilen erreichten und dabei halfen, Schadstoffe zu verteilen.",
+      "Die Tagestemperatur stieg auf 23 ° C, wodurch die Übernachttemperaturinversion unterbrochen und die atmosphärische Mischschicht vertieft wurde."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "topic": "deutschland",
+   "title": "Patt, Neuwahlen, AfD-Ministerpräsident: Das sind die Szenarien",
+   "summary": [
+    "Für Dienstag ist die Wahl des Ministerpräsidenten in Sachsen-Anhalt terminiert.",
+    "Den demokratischen Parteien ist es misslungen, vor der Siegmund-Wahl an einem Strang zu ziehen.",
+    "AfD-Kandidat Siegmund braucht Stimmen aus den anderen Parteien."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-07T20:58:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-szenarien-bsw-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Jurist-zur-Wahl-in-Sachsen-Anhalt/!6236703/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Ministerpraesidentenwahl-Sachsen-Anhalt/!6236563/"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-szenarien-bsw-100.html",
+     "title": "",
+     "text": [
+      "Wer wird in Sachsen-Anhalt die Landesregierung stellen?",
+      "Die Gegenkandidaten sortieren sich noch.",
+      "Mögliche Szenarien."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html",
+     "title": "Siegmund will Ministerpräsident werden: Was man wissen muss",
+     "text": [
+      "Wie läuft die Wahl ab und wann ist mit einem Ergebnis zu rechnen?",
+      "Ein Überblick."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Jurist-zur-Wahl-in-Sachsen-Anhalt/!6236703/",
+     "title": "Jurist zur Wahl in Sachsen-Anhalt: „Die Verfassung will, dass es schnell eine Regierung gibt“",
+     "text": [
+      "Nein-Stimmen, Wahlgänge, Neuwahl: Die Regeln für die Ministerpräsidentenwahl sind kompliziert.",
+      "Experte Janos Richter bringt Licht ins Dunkel."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Ministerpraesidentenwahl-Sachsen-Anhalt/!6236563/",
+     "title": "Ministerpräsidentenwahl Sachsen-Anhalt: Nie wieder war gestern. Der Ernstfall ist jetzt",
+     "text": [
+      "Jetzt hängt alles vom Gewissen der Abgeordneten ab."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "topic": "gesundheit",
+   "title": "Was ist die neue COVID-Variante „Perijove und wo hat sie sich verbreitet?",
+   "summary": [
+    "Die Variante wurde erstmals im Mai entdeckt.",
+    "Die neueste schnell wachsende COVID-19-Variante wurde in mindestens 18 Ländern und 30 US-Bundesstaaten nachgewiesen.",
+    "Bis zum 8. November war es laut WHO in 18 Ländern entdeckt worden."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-07T20:17:46+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049639/no-case-of-new-covid-19-variant-perijove-detected-in-pakistan-so-far-nih"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049639/no-case-of-new-covid-19-variant-perijove-detected-in-pakistan-so-far-nih",
+     "title": "Kein Fall von neuen Covid-19 Variante 'Perijove' in Pakistan bisher entdeckt: NIH",
+     "text": [
+      "ISLAMABAD: Kein Fall einer neuen Coronavirus-Variante, PJ.2.1 oder \"Perijove\", wurde bisher in Pakistan nachgewiesen, sagten die National Institutes of Health (NIH) am Montag.",
+      "Die Weltgesundheitsorganisation (WHO) bezeichnete PJ.2.1 im November als \"Variante, die überwacht wird\", und stellte fest, dass \"die weltweiten Anteile zunehmen, die weitgehend auf Entdeckungen in der Region Amerikas, insbesondere in Kanada und den Vereinigten Staaten, zurückzuführen sind\".",
+      "Die WHO sagte in ihrer Bewertung im November, dass unter Berücksichtigung der verfügbaren Beweise \"das zusätzliche Risiko für die öffentliche Gesundheit, das von PJ.2.1 ausgeht, auf globaler Ebene mit geringem Vertrauen als gering bewertet wird\"."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "topic": "klima",
+   "title": "Q&A: Wie das IPCC knapp einen finanziellen „Abgrund vermieden hat – und was als nächstes passiert",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T17:30:00+00:00",
+   "links": [
+    {
+     "source": "Carbon Brief",
+     "country": "Großbritannien",
+     "ownership": "gemeinnützig",
+     "url": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 22,
+   "topic": "klima",
+   "title": "PM fordert gemeinsamen Klimaschutz und wirtschaftliche Zusammenarbeit",
+   "summary": [
+    "\"Pakistan ist bereit, seinen Teil zum Aufbau eines klimaresistenten Südasiens beizutragen\", sagte er.",
+    "In einer Botschaft zum 41. Jahrestag des Chartatags der Südasiatischen Vereinigung für regionale Zusammenarbeit (Saarc) begrüßte der Premierminister im Namen der Regierung und des pakistanischen Volkes die Mitgliedstaaten, das Saarc-Sekretariat und die Völker Südasiens.",
+    "Der Tag wird jährlich am 8. Dezember begangen, um die Unterzeichnung der Charta zur Gründung von Saarc am 8. Dezember 1985 zu markieren."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T03:10:54+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049767/pm-calls-for-joint-climate-action-and-economic-cooperation"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049767/pm-calls-for-joint-climate-action-and-economic-cooperation",
+     "title": "",
+     "text": [
+      "ISLAMABAD: Premierminister Shehbaz Sharif hat gesagt, Pakistan sei bereit, mit allen Mitgliedstaaten zusammenzuarbeiten, um Saarc wiederzubeleben und seine institutionelle Dynamik wiederherzustellen.",
+      "Der Premierminister sagte, die Annahme der Charta in Dhaka im Jahr 1985 verkörpere die kollektive Vision der Gründungsführer eines Südasiens, das im Streben nach Frieden, Fortschritt und gemeinsamem Wohlstand vereint sei.",
+      "Er bezeichnete Pakistan als Gründungsmitglied des Vereins und bekräftigte sein Bekenntnis zu den Grundsätzen der Charta, insbesondere der souveränen Gleichheit, der territorialen Integrität, der politischen Unabhängigkeit, der Nichteinmischung in innere Angelegenheiten und des gegenseitigen Wohlergehens."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "topic": "technologie",
+   "title": "Instinct und DoorDash schließen sich für agentengeführte Lieferungen zusammen",
+   "summary": [
+    "Möchten Sie, dass AI einen Burrito für Sie bestellt?",
+    "Eine neue Partnerschaft zwischen Instinct und DoorDash droht ein neues Automatisierungsniveau für die Lebensmittellieferung zu bringen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T23:21:34+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 24,
+   "topic": "europa",
+   "title": "Belgischer Gefangener entkommt, nachdem er Kleidung mit seiner Tochter ausgetauscht hat",
+   "summary": [
+    "\"Haren ist ein High-Tech-Gefängnis, alles ist computerisiert, automatisiert.\"",
+    "\"Die Flucht wurde sorgfältig geplant\", sagte der Sprecher der Gefängnisverwaltung.",
+    "Ihre Mutter wurde in dem Fall ebenfalls verurteilt und erhielt laut belgischen Medien eine 14-jährige Gefängnisstrafe wegen Komplizenschaft."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T03:08:20+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049765/belgian-prisoner-escapes-after-swapping-clothes-with-daughter"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049765/belgian-prisoner-escapes-after-swapping-clothes-with-daughter",
+     "title": "",
+     "text": [
+      "BRÜSSEL: Eine belgische Gefangene, die 30 Jahre wegen Mordes diente, entkam aus dem Gefängnis, indem sie Kleidung mit ihrer 15-jährigen Tochter tauschte und an den Wachen vorbeirutschte, sagten die Behörden am Montag.",
+      "Jessica Lancini startete am Sonntag die spektakuläre Flucht aus dem Haren-Gefängnis in Brüssel, als ihr Partner und zwei Töchter sie besuchten, sagte die belgische Gefängnisverwaltung gegenüber AFP.",
+      "Wenn es ein bisschen mehr menschliche Kontrolle gäbe, wäre die Flucht am Sonntag nicht möglich gewesen, sagte Mohamed Bercha, Leiter der CSC-Gewerkschaft, im öffentlich-rechtlichen Sender RTBF.",
+      "Beamte behaupten, das hi-tech-gefängnis haren sei unterbesetzt die mutter und tochter sehen sich sehr ähnlich aus."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "topic": "sport",
+   "title": "Weltmeister Gukesh besticht Titelverteidigung nach entscheidendem Fehler",
+   "summary": [
+    "Schachweltmeister Gukesh Dommaraju hat die Verteidigung seines Titels neu entfacht und einen dringend benötigten Sieg erzielt, um den Herausforderer Javokhir Sindarov in einem Punkt zu beenden."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T03:41:34+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-08/gukesh-dommaraju-wins-game-11-of-world-chess-championship/107475096"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 26,
+   "topic": "technologie",
+   "title": "Audi will 12.500 Stellen abbauen und Gehälter massiv kürzen",
+   "summary": [
+    "Audi steht vor einem weiteren Stellenabbau: 12.500 Jobs sollen wegfallen.",
+    "Audi will eine neue Autofabrik in den USA bauen.",
+    "Eine neue Perspektive gibt es für den Standort Neckarsulm."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-07T19:42:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/operation-kahlschlag-audi-vorstand-will-bis-zu-12-500-stellen-streichen-2612-216102.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html",
+     "title": "",
+     "text": [
+      "Wer bleibt, soll zudem weniger verdienen."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "url": "https://www.golem.de/news/operation-kahlschlag-audi-vorstand-will-bis-zu-12-500-stellen-streichen-2612-216102.html",
+     "title": "\"Operation Kahlschlag\": Audi-Vorstand will bis zu 12.500 Stellen streichen",
+     "text": [
+      "Den Beschäftigten in Deutschland drohen aber harte Einschnitte."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "topic": "technologie",
+   "title": "Allstate CEO sagt, weit verbreiteter Tech-Ausfall sei \"notwendig\" und \"absichtlich\" erfolgt",
+   "summary": [
+    "In einem internen Video von TechCrunch diskutierte die Führung von Allstate Sicherheitsbedrohungen, bestätigte jedoch keinen Cyberangriff."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T21:52:18+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 28,
+   "topic": "kultur",
+   "title": "Diese Stars sind für einen Golden Globe nominiert",
+   "summary": [
+    "Sandra Hüller und Zendaya sind gleich zweimal nominiert und der Film “Die Odyssee“ von Christopher Nolan geht mit neun Nominierungen ins Rennen – weitere Nominierte in Bildern."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-07T20:43:56+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/panorama/golden-globe-hueller-zendaya-cruise-pattinson-nominierungen-100.html"
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-the-odyssey-leads-golden-globe-nominations-with-nine-nods/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-the-odyssey-leads-golden-globe-nominations-with-nine-nods/",
+     "title": "\"The Odyssey\" führt Golden Globe-Nominierungen mit neun Nickern an",
+     "text": [
+      "LOS ANGELES, 7. Dezember (Reuters) - Christopher Nolans Kassenblockbuster \"The Odyssey\" führte die Golden Globe-Filmnominierungen am Montag mit neun Nicken an und zementierte seinen Status als früher Spitzenreiter in Hollywoods Preisrennen vor den Oscars im März."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "topic": "technologie",
+   "title": "Der geheime Deal von Nvidia mit den Regulierungsbehörden in Peking half chinesischen KI-Labors, aufzuholen",
+   "summary": [
+    "DeepSeek sagte, es habe Technologie verwendet, die einem geheimen Abkommen zwischen Nvidia und der chinesischen Regierung unterliegt, um 2024 ein Grenz-LM zu trainieren."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T21:23:35+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 30,
+   "topic": "wirtschaft",
+   "title": "Pervers Lösungsmittel",
+   "summary": [
+    "Aber wie bezahlen wir unsere Auslandskredite?",
+    "Inflation entleert lokale Schulden, nicht Auslandsschulden.",
+    "Erstens ist die Auslandsverschuldung nur 30 Prozent der öffentlichen Schulden."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T04:34:21+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049819/perversely-solvent"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049819/perversely-solvent",
+     "title": "",
+     "text": [
+      "WIE zahlt unsere Wirtschaft, begraben unter einem Berg von Schulden, ihre Rechnungen?",
+      "Pervers, indem sie zukünftigen Wohlstand, Produktivität und Solvenz erodieren.",
+      "Unsere Schulden sind belastender, als unsere niedrige Schuldenquote von 69 Prozent vermuten lässt.",
+      "Der vom Krieg zerrissene Sudan ist mit 300 Prozent an der Spitze; sogar das reiche Japan nähert sich 200 Prozent.",
+      "Pakistans Verhältnis ist heute nahe an dem, was es vor 50 Jahren war, aber nach vielen Schwankungen.",
+      "Es ist sogar seit 2020 gefallen - aber leider nicht, weil wir unsere Schulden gesenkt haben, die sich mehr als verdoppelt haben.",
+      "Es fiel, als die hohe Inflation sein Basisnominal-BIP fast verdreifachte - obwohl das reale BIP jährlich um 3,5 Prozent wuchs.",
+      "Mit anderen Worten, sie fiel durch steigende Preise und zunehmendes Elend."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "topic": "sport",
+   "title": "Wie man zusieht und folgt Test Cricket in diesem Sommer mit allen Startzeiten",
+   "summary": [
+    "Hier ist, was Sie über die Vier-Test-Serie zwischen Australien und Neuseeland wissen müssen, die morgen in Perth beginnt."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T02:10:26+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-08/australia-new-zealand-cricket-test-start-time-how-to-watch/107473932"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 32,
+   "topic": "europa",
+   "title": "Großbritannien erzwingt Verbot von unter 16 sozialen Medien ab Mai 2027",
+   "summary": [
+    "Die Regierung sagt, dass nicht konforme Plattformen mit Geldbußen von bis zu 10 Prozent des qualifizierten globalen Umsatzes konfrontiert sind."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T03:26:32+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 33,
+   "topic": "gesundheit",
+   "title": "WHO-Experte über Ebola in der DR Kongo: „Ja, wir sind sehr besorgt“",
+   "summary": [
+    "Schon über 6.000 Ebola-Tote meldet Kongos Regierung.",
+    "Ebola wütet in der DR Kongo ungebremst, die Unsicherheit erschwert die Bekämpfung.",
+    "Unsicherheit ist „das größte Hindernis“ bei der Eindämmung, mahnt die Weltgesundheitsorganisation."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-07T18:44:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/WHO-Experte-ueber-Ebola-in-der-DR-Kongo/!6236695/"
+    },
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/sechs-wochen-ohne-neuen-fall-regierung-erklart-nigeria-fur-ebolafrei-1bd8bdda-468d-4354-95be-4a1d503ab04b"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Ebola-in-der-DR-Kongo/!6236696/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/WHO-Experte-ueber-Ebola-in-der-DR-Kongo/!6236695/",
+     "title": "",
+     "text": [
+      "Dr. Chikwe Ihekweazu von der WHO sieht trotzdem Hoffnungszeichen."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "url": "https://www.aerzteblatt.de/news/sechs-wochen-ohne-neuen-fall-regierung-erklart-nigeria-fur-ebolafrei-1bd8bdda-468d-4354-95be-4a1d503ab04b",
+     "title": "Sechs Wochen ohne neuen Fall: Regierung erklärt Nigeria für ebolafrei",
+     "text": [
+      "Abuja – Nach sechs Wochen ohne einen neuen Fall hat die nigerianische Regierung das Land für ebolafrei erklärt.",
+      "Die Krankheit sei erfolgreich an einer Ausbreitung gehindert worden, erklärte Gesundheitsminister Muhammad Ali Pate heute."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Ebola-in-der-DR-Kongo/!6236696/",
+     "title": "Ebola in der DR Kongo: Ebola-Todeszahlen auf Dreimonatshoch",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "topic": "europa",
+   "title": "Kuba erhält 36 Tonnen medizinische Hilfe von EU-UN inmitten von Medikamentenknappheit",
+   "summary": [
+    "Die Insel, die in einer schweren Krise der Sozial- und Gesundheitsversorgung steckt, die durch die US-Blockade verschärft wurde, wird 36 Tonnen Geburtshilfe, Erste Hilfe und Familien- und Sexualplanungsmaterial erhalten."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T09:56:11+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/07/cuba-gets-36-tonne-eu-un-medical-aid-shipment-amid-medicine-shortages"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 35,
+   "topic": "wirtschaft",
+   "title": "Hohe Energiekosten, teure Finanzierung traf Exportwachstum",
+   "summary": [
+    "ISLAMABAD: Das Handelsministerium hat den Ständigen Finanzausschuss der Nationalversammlung darüber informiert, dass hohe Energiekosten und teure Finanzierungen nach wie vor große Hindernisse für das Exportwachstum darstellen, was den Gesetzgeber dazu veranlasst, eine kohärente Strategie zur Bewältigung der zugrunde liegenden strukturellen Schwächen der Wirtschaft zu fordern.",
+    "Er wies an, ein umfassendes Briefing zu diesem Thema mit allen betroffenen Ministerien zu vereinbaren."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T03:22:56+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049789/high-energy-costs-expensive-financing-hit-export-growth"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049789/high-energy-costs-expensive-financing-hit-export-growth",
+     "title": "",
+     "text": [
+      "Während die Exportleistung traditionell in den Zuständigkeitsbereich des Ständigen Handelsausschusses der Nationalversammlung fällt, hat der Ständige Finanzausschuss der NA das Thema bei einer ungewöhnlichen Sitzung am Montag aufgegriffen, um die Herausforderungen des Exportsektors des Landes zu untersuchen.",
+      "Unter dem Vorsitz von MNA Naveed Qamar überprüfte der Ausschuss die strukturellen Herausforderungen, die das exportgeführte Wachstum behindern, und die von der Regierung ergriffenen Maßnahmen zur Verbesserung der pakistanischen Exportwettbewerbsfähigkeit."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "topic": "wirtschaft",
+   "title": "FCC Augen provinzielle Expansion bis Mitte 2027 als Caseload Mounts",
+   "summary": [
+    "In belutschistan wird das neue register in den räumlichkeiten des obersten gerichts der provinz untergebracht, sagten beamte.",
+    "Der Rückstand von rund 25.000 anhängigen Fällen habe die begrenzten gerichtlichen und administrativen Ressourcen des Gerichts erheblich unter Druck gesetzt, behaupteten Ministerialbeamte.",
+    "Das Gericht operierte zunächst vom Islamabad High Court Gebäude, um in die Räumlichkeiten des Federal Shariat Court umzuziehen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T02:31:04+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049772/fcc-eyes-provincial-expansion-by-mid-2027-as-caseload-mounts"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049772/fcc-eyes-provincial-expansion-by-mid-2027-as-caseload-mounts",
+     "title": "",
+     "text": [
+      "Permanente Registraturen, die den Prozessbeteiligten die Reise nach Islamabad ersparen sollen • Die Regierung sieht einen Plan für das FCC-eigene Gebäude ISLAMABAD vor: Das Bundesverfassungsgericht (FCC) wird seine Aktivitäten bis Juni nächsten Jahres auf alle vier Provinzen ausweiten, wobei die Regierung permanente Registraturen in den Provinzhauptstädten plant, um die Prozessbeteiligten zu unterstützen und den Rückstand bei Verfassungsfällen zu reduzieren.",
+      "Offizielle Quellen aus dem Ministerium für Recht und Gerechtigkeit sagten Dawn, dass der Entwurf für die Explosion abgeschlossen und bestimmte Standorte für die vier Regionalbüros ausgewählt wurden."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "topic": "sport",
+   "title": "In Sydney ansässiger Beamter wurde 860 Mal in der Untersuchung von Manchester City benannt",
+   "summary": [
+    "Der in Sydney ansässige stellvertretende Vorsitzende von Melbourne City, Simon Pearce, wurde 860 Mal in der Untersuchung der Vorwürfe benannt, dass Manchester City seine Einnahmen künstlich aufblähte."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T21:18:40+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-08/australian-official-simon-pearce-named-in-manchester-city-report/107472900"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 38,
+   "topic": "europa",
+   "title": "Niederlande versprechen zusätzliche 380 Millionen US-Dollar militärische Unterstützung für die Ukraine",
+   "summary": [
+    "AMSTERDAM, 7. Dezember (Reuters) – Die Niederlande haben am Montag weitere 350 Millionen Euro an militärischer Unterstützung für die Ukraine zugesagt, die für den Kauf von Waffen aus den Vereinigten Staaten durch das NATO-Programm \"Prioritised Ukraine Requirements List\" verwendet werden sollen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T21:09:56+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-netherlands-pledges-additional-380-million-in-military-support-to-ukraine/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 39,
+   "topic": "deutschland",
+   "title": "Deutsche Parteien unterstützen einen einheitlichen Kandidaten bei der Abstimmung, um die rechtsextreme AfD zu blockieren",
+   "summary": [
+    "Deutschlands Mainstream-Parteien haben lange Zeit eine politische \"Feuermauer\" aufrechterhalten, um die extreme Rechte von der Macht fernzuhalten."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T01:27:35+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 40,
+   "topic": "wirtschaft",
+   "title": "Regierung sucht bis zu $ 500m durch rupee-linked bond",
+   "summary": [
+    "Als Lead Manager und Bookrunners startete Pakistans internationales Bankenkonsortium die Emission von Anleihen im Rahmen des 144A-Reg S-Rahmens, der den Verkauf an qualifizierte institutionelle und Offshore-Investoren in den USA ermöglichte und gleichzeitig die zeitraubende Registrierung bei der US Securities and Exchange Commission (SEC) umging.",
+    "Die Quellen sagten, die Anleihe sei mit einer Rendite von 12,5 Prozent für eine Laufzeit von drei Jahren mit halbjährlichen Renditen angeboten worden."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T01:10:25+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049776/govt-seeks-up-to-500m-thru-rupee-linked-bond"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049776/govt-seeks-up-to-500m-thru-rupee-linked-bond",
+     "title": "",
+     "text": [
+      "• Dreijähriges in Dollar beglichenes Schuldinstrument, das zu 12,5 Prozent angeboten wird, um die Reserven zu stärken, die Zahlungsbilanz zu unterstützen • 144A-Reg S-Rahmenwerk umgeht den langwierigen Registrierungsprozess der US-SEC und ermöglicht einen schnelleren Zugang zu internationalen Investoren ISLAMABAD: Pakistan hat am Montag den Prozess der Emission einer auf Rupien lautenden, in Dollar beglichenen Anleihe für drei Jahre als Teil seiner Schuldendiversifizierungsstrategie gestartet.",
+      "Das Finanzministerium antwortete nicht auf Medienanfragen und verwies auf eine Vertraulichkeit, die dem Bankenkonsortium unter der Leitung von Stan­d­ard Chartered, der Citigroup und der Deutschen Bank widersprach."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "topic": "deutschland",
+   "title": "Schwarz-rote Koalition verschiebt Rentenreform",
+   "summary": [
+    "Die schwarz-rote Koalition vertagt den Beschluss zur Rentenreform aufs kommende Jahr.",
+    "Damit wird der angestrebte Zeitplan von Kanzler Merz nicht eingehalten."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T02:07:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 42,
+   "topic": "deutschland",
+   "title": "Bundespräsident Steinmeier besucht Holocaust-Gedenkstätte, warnt Juden vor wachsenden Bedrohungen",
+   "summary": [
+    "Bei einem Besuch in Israel verurteilt Bundespräsident Frank-Walter Steinmeier das Wiederaufleben des Antisemitismus in Deutschland als \"beschämend\" und sagt, jüdische Einrichtungen, Schulen und Kindergärten müssten stärker geschützt werden."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T09:20:03+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/07/german-president-steinmeier-visits-holocaust-memorial-warns-jews-face-growing-threats"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 43,
+   "topic": "deutschland",
+   "title": "Welche Demos zur Ministerpräsidentenwahl geplant sind",
+   "summary": [
+    "Mehrere Bündnisse haben Proteste gegen die mögliche Wahl eines AfD-Ministerpräsidenten in Magdeburg angekündigt.",
+    "Auch die Fraktionen von SPD, Grüne und Linke wollen vor Ort sein."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T01:01:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/protest-sachsen-anhalt-ministerpraesident-wahl-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 44,
+   "topic": "sport",
+   "title": "Keine Einschränkungen, da Australien Green von der Leine lässt",
+   "summary": [
+    "Obwohl kein Bowling in einem Wettkampfspiel seit Monaten stattfindet, wird Cameron Green während des bevorstehenden Testspiels Australiens gegen Neuseeland keine Grenzen gesetzt."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T08:54:41+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-07/cameron-green-australia-new-zealand-first-test/107472104"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 45,
+   "topic": "gesundheit",
+   "title": "Staaten suchen neue Dynamik für Unternehmen, um \"fairen Anteil\" von Medicaid zu zahlen",
+   "summary": [
+    "Fast jeder Staat, der versucht hat, Arbeitgeber dazu zu bringen, mehr Verantwortung für die Gesundheitsversorgung von Arbeitnehmern mit niedrigem Einkommen zu übernehmen, ist gescheitert.",
+    "Mit Haushaltsdefiziten und Bundes-Medicaid-Kürzungen drohen, einige Demokraten in Kalifornien denken, es ist immer noch einen Schuss wert."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T10:00:00+00:00",
+   "links": [
+    {
+     "source": "KFF Health News",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 46,
+   "topic": "europa",
+   "title": "Naqvi bekräftigt Indiens \"klare\" Beteiligung an Reko Diq Angriff, sagt, die Welt muss Pakistan im Kampf gegen den Terrorismus beitreten",
+   "summary": [
+    "Das war ein grenzüberschreitender Angriff, sagte er.",
+    "Sechs Terroristen betraten das Lager, sagte er.",
+    "Er sagte, dass am Abend des 4. Dezember das Reko Diq Projektgelände angegriffen wurde."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T17:15:33+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049663/naqvi-reiterates-indias-clear-involvement-in-reko-diq-attack-says-world-will-have-to-join-pakistan-in-fight-against-terrorism"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049669/govt-says-reko-diq-attack-planned-in-afghanistan-as-senate-adopts-resolution-condemning-incident"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049629/pm-shehbaz-vows-to-bring-reko-diq-attackers-to-justice-condoles-deaths-in-phone-call-with-south-african-president"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049663/naqvi-reiterates-indias-clear-involvement-in-reko-diq-attack-says-world-will-have-to-join-pakistan-in-fight-against-terrorism",
+     "title": "",
+     "text": [
+      "ISLAMABAD: Innenminister Mohsin Naqvi sagte am Montag, dass die Beteiligung des benachbarten Indiens an dem Terroranschlag auf das Bergbaulager Reko Diq \"klar\" sei und fügte hinzu, dass die Welt Pakistan im Kampf gegen den Terrorismus beitreten müsse.",
+      "Er machte die Bemerkungen, während er auf dem Boden der Nationalversammlung sprach.",
+      "Acht Menschen, darunter drei Ausländer, wurden am Samstag getötet, nachdem Terroristen das Kupfer-Gold-Projektlager im belutschischen Chagai angegriffen und etwa 23 Geiseln genommen hatten.",
+      "Die Regierung sagte, dass fast 1.000 in der folgenden eintägigen Räumungsoperation gerettet wurden, während alle sieben Terroristen eliminiert wurden und ein Soldat während der Aktion das Martyrium umarmte."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049669/govt-says-reko-diq-attack-planned-in-afghanistan-as-senate-adopts-resolution-condemning-incident",
+     "title": "Regierung sagt Reko Diq Angriff in Afghanistan geplant, wie Senat verabschiedet Resolution verurteilt Vorfall",
+     "text": [
+      "ISLAMABAD: Der Senat hat am Montag einstimmig eine Resolution verabschiedet, die den Terroranschlag auf das Reko-Diq-Projekt verurteilt, da die Regierung dem Haus mitteilte, dass der Angriff in Afghanistan geplant sei und auf ausländische Arbeiter abzielte, um den Eindruck zu erwecken, dass in Pakistan nichts sicher sei.",
+      "Acht Menschen, darunter drei Ausländer, wurden am Samstag getötet, nachdem Terroristen das Kupfer-Gold-Projektlager im belutschischen Chagai angegriffen und etwa 23 Geiseln genommen hatten.",
+      "Die Regierung sagte, dass fast 1.000 in der folgenden eintägigen Räumungsoperation gerettet wurden, während alle sieben Terroristen eliminiert wurden und ein Soldat während der Aktion das Martyrium umarmte."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049629/pm-shehbaz-vows-to-bring-reko-diq-attackers-to-justice-condoles-deaths-in-phone-call-with-south-african-president",
+     "title": "Premierminister Shehbaz schwört, Reko Diq-Angreifer vor Gericht zu bringen, beklagt Todesfälle im Telefonat mit dem südafrikanischen Präsidenten",
+     "text": [
+      "Premierminister Shehbaz Sharif sprach dem südafrikanischen Präsidenten sein Beileid über die Ermordung von zwei Menschen aus dessen Land bei dem jüngsten Angriff auf das Reko-Diq-Projektgelände in Belutschistan aus und versicherte ihm, dass Pakistan \"keinen Stein auf dem anderen\" lassen würde, um die Verantwortlichen vor Gericht zu bringen.",
+      "Acht Menschen, darunter drei Ausländer, wurden am Samstag getötet, nachdem Terroristen das Kupfer-Gold-Projektlager im belutschischen Chagai angegriffen und etwa 23 Geiseln genommen hatten.",
+      "Die Regierung sagte, dass fast 1.000 in der folgenden eintägigen Räumungsoperation gerettet wurden, während alle sieben Terroristen eliminiert wurden und ein Soldat während der Aktion das Martyrium umarmte."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 47,
+   "topic": "sport",
+   "title": "Mann wegen rassistischen Missbrauchs von Jase Burgoyne in sozialen Medien verurteilt",
+   "summary": [
+    "Ein viktorianischer Mann wurde wegen Online-Rassenmissbrauchs von Port Adelaides Burgoyne auf einem anonymen Instagram-Account nach einem Spiel im Jahr 2025 verurteilt."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T07:52:31+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-07/port-adelaide-jase-burgoyne-racism-abuse-/107471814"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 48,
+   "topic": "wissenschaft",
+   "title": "Brasilianische Wissenschaftler entdecken weltweit größten tropischen Meereswald",
+   "summary": [
+    "Wissenschaftler sagen, dass sie den größten tropischen Meereswald der Welt vor der brasilianischen Küste kartiert haben."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T04:00:16+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 49,
+   "topic": "gesundheit",
+   "title": "Aktuelle Pressemitteilungen des ZDF",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T04:42:16+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://presseportal.zdf.de/pressemitteilungen/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 50,
+   "topic": "sport",
+   "title": "Steve Georgallis wird Trainer von New South Wales",
+   "summary": [
+    "Steve Georgallis wird 2027 das New South Wales Women's Origin Team trainieren, nachdem er als Nachfolger von John Strange angekündigt wurde."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T06:29:38+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-07/nsw-sky-blues-announce-new-coach/107471336"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 51,
+   "topic": "deutschland",
+   "title": "SPD-Fraktionschef Miersch: \"In Magdeburg Flagge zeigen\"",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T15:31:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5253205"
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5253112"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5253112",
+     "title": "SPD zu aktuellen Themen",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 52,
+   "topic": "wirtschaft",
+   "title": "Nvidia-Investor verklagt Vorstand für Schäden, die durch die Wiedereinstellung von Huang verursacht wurden",
+   "summary": [
+    "Klage behauptet auch, dass Huang seine treuhänderischen Pflichten verletzt hat, indem er seine Beziehung zu Alice Huang verschleiert hat."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T21:56:22+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 53,
+   "topic": "gesundheit",
+   "title": "Poonch Sit-in endete mit „no strings attached: AJK PM",
+   "summary": [
+    "Er fügte hinzu, dass niemand Ungerechtigkeit unterworfen werden würde.",
+    "Im Gespräch mit Journalisten außerhalb des Sekretariats des Premierministers sagte Herr Gilani, die Regierung habe konsequent behauptet, dass alle Fragen innerhalb des verfassungsmäßigen und rechtlichen Rahmens durch Dialog gelöst werden sollten.",
+    "Der Premierminister sagte, seine Regierung habe einen Entwicklungsplan für alle Bereiche von AJK vorgelegt und mit der Umsetzung begonnen, mit dem Schwerpunkt auf der Verringerung der öffentlichen Not und der Verbesserung der Region."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-08T02:32:54+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049771/poonch-sit-in-ended-with-no-strings-attached-ajk-pm"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049771/poonch-sit-in-ended-with-no-strings-attached-ajk-pm",
+     "title": "",
+     "text": [
+      "MUZAFFARABAD: Azad Jammu und der Premierminister von Kaschmir (AJK), Iftikhar Gilani, sagten am Montag, es seien keine Bedingungen mit dem verbotenen Jammu Kaschmir Joint Awami Action Committee (JAAC) vereinbart worden, um das Sit-in in Rawalakot zu beenden, und fügten hinzu, dass alle Angelegenheiten, die sich aus den jüngsten Unruhen ergeben, streng in Übereinstimmung mit der Verfassung und dem Gesetz behandelt würden.",
+      "Er begrüßte das Ende des Protests und dankte religiösen Gelehrten, lokalen Persönlichkeiten und anderen Mitgliedern der Zivilgesellschaft in Poonch für ihre Rolle bei der Lösung der Situation, die das öffentliche Leben, die Bildung, das Gesundheitswesen und die kommerziellen Aktivitäten im Bezirk gestört hatte."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 54,
+   "topic": "wirtschaft",
+   "title": "Industrietarif soll in den nächsten 2-3 Monaten sinken: Machtminister",
+   "summary": [
+    "Der Premierminister hat uns also Anweisungen gegeben, sagte er.",
+    "Er sagte, die Stromkosten für industrielle Nutzer seien derzeit rund 11,7 Cent pro Kilowattstunde.",
+    "\"Dies wird eine Reduzierung als die 9 Cent sein\", fügte er hinzu."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T14:03:52+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049650/industrial-tariff-expected-to-reduce-in-next-2-3-months-power-minister"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049650/industrial-tariff-expected-to-reduce-in-next-2-3-months-power-minister",
+     "title": "",
+     "text": [
+      "Stromminister Sardar Awais Khan Leghari sagte am Montag, dass der Stromtarif für Industrieverbraucher in den nächsten zwei bis drei Monaten im Rahmen eines Tariffinanzierungsprogramms von 11,7 Cent auf neun Cent pro Einheit gesenkt werden soll.",
+      "Leghari sagte dies auf einer Konferenz in Islamabad.",
+      "Und „wir haben aus der Industrie gehört, dass der regional wettbewerbsfähige Preis bei etwa neun Cent liegt.",
+      "Der Minister fügte hinzu: „Wir haben bereits begonnen, mit den Banken zu sprechen, und hoffentlich werden wir innerhalb der nächsten ein oder zwei Monate, wenn unsere Vereinbarung tatsächlich zustande kommt, ein Zollfinanzierungsprogramm durchlaufen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 55,
+   "topic": "klima",
+   "title": "Super-El-Niño bedroht Tierwelt im Pazifikraum",
+   "summary": [
+    "Der aktuelle El Niño erstaunt die Forscher.",
+    "Das Klimaphänomen könnte eines der stärksten jemals sein.",
+    "Es gab bereits Tote - aber auch die Tierwelt ist bedroht."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T12:18:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/panorama/klimaphaenomen-el-nino-erwaermung-regenfaelle-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 56,
+   "topic": "wirtschaft",
+   "title": "Reporter-Notebook: Lohnproteste werden international mit höheren Kosten für alle im Auge",
+   "summary": [
+    "Arbeiter weltweit organisieren Lohnproteste als Reaktion auf die steigende Inflation.",
+    "Wie bestimmen wir in einem Kontext mit hoher Inflation, was akzeptabel ist, und was wird es brauchen, um die Prioritäten der Geringverdiener höher auf die Tagesordnung zu setzen?"
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T20:01:34+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-wage-protests-go-international-with-higher-costs-top-of-mind-for-all/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 57,
+   "topic": "wirtschaft",
+   "title": "China war der zweitgrößte Agrarmarkt von SA im dritten Quartal 2026",
+   "summary": [
+    "Die Agrarexporte aus Südafrika nach China stiegen im dritten Quartal 2026 gegenüber dem Vorjahr um 48% und sind damit der zweitgrößte Markt des Landes.",
+    "Die Null-Importzölle, denen südafrikanische Agrarexporteure in China ausgesetzt sind, beginnen sich auszuzahlen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T19:53:27+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-china-was-sas-second-largest-agricultural-market-in-q3-of-2026/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 58,
+   "topic": "gesundheit",
+   "title": "Neue Petition im IHC fordert Bushra Bibis Verlegung aus dem Gefängnis in das Al-Shifa-Krankenhaus zur Augenoperation",
+   "summary": [
+    "Die PTI lehnte jedoch das Konto der Gefängnisbehörden ab und behauptete, dass Bushra Bibi die medizinische Behandlung nicht ablehnte und verurteilte, was sie als \"irreführendes Narrativ\" bezeichnete.",
+    "Der Bericht besagte, dass ein medizinischer Ausschuss sie zwischen dem 18. April und dem 21. November 12 Mal untersucht hatte.",
+    "Laut der Petition trug Bushra Bibi bei einem Treffen mit ihren Anwälten am 11. November eine dunkle Brille."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T12:08:36+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2049651/fresh-petition-in-ihc-seeks-bushra-bibis-transfer-from-prison-to-al-shifa-hospital-for-eye-surgery"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2049651/fresh-petition-in-ihc-seeks-bushra-bibis-transfer-from-prison-to-al-shifa-hospital-for-eye-surgery",
+     "title": "",
+     "text": [
+      "ISLAMABAD: Beim Obersten Gerichtshof von Islamabad (IHC) wurde eine neue Petition eingereicht, in der die Verlegung der Frau des ehemaligen Premierministers Imran Khan, Bushra Bibi, vom Adiala-Gefängnis in das Al-Shifa Eye Trust Hospital für eine spezielle Augenbehandlung und eine empfohlene Operation gefordert wird.",
+      "Anfang November wandte sich Bushra Bibi an den IHC, um eine sofortige medizinische Untersuchung durch einen Augenarzt und die Erlaubnis zu beantragen, auf eigene Kosten von Ärzten ihrer Wahl behandelt zu werden, und berief sich auf Bedenken wegen ihrer sich verschlechternden Sehkraft.",
+      "Derzeit im Gefängnis von Adiala eingesperrt, verbüßt sie eine siebenjährige Haftstrafe in dem Korruptionsfall von 190 Millionen Pfund."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 59,
+   "topic": "europa",
+   "title": "Stasi-Mord am Tränenpalast: „Es war eine Liquidierung“",
+   "summary": [
+    "Vor 52 Jahren erschoss ein Stasi-Offizier einen Polen am Berliner Grenzübergang.",
+    "Nun ist das Mordurteil gegen den inzwischen 83-Jährigen rechtskräftig."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T17:09:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Stasi-Mord-am-Traenenpalast/!6236762/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 60,
+   "topic": "europa",
+   "title": "Abschiebung des Aktivisten Andreas Malm: Beschnittene Meinungsfreiheit",
+   "summary": [
+    "Der propalästinensische Aktivist Andreas Malm wurde in Paris verhaftet und abgeschoben.",
+    "Ihm war an der Uni eine Veranstaltung gewidmet."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-07T16:45:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Abschiebung-des-Aktivisten-Andreas-Malm/!6236785/"
+    }
+   ],
+   "details": []
+  }
+ ],
+ "sources": [
+  {
+   "name": "ZDFheute",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "taz",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Genossenschaft",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Golem",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Euronews",
+   "country": "Frankreich",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Carbon Brief",
+   "country": "Großbritannien",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 12,
+   "reason": ""
+  },
+  {
+   "name": "NPR",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "TechCrunch",
+   "country": "USA",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 20,
+   "reason": ""
+  },
+  {
+   "name": "Al Jazeera",
+   "country": "Katar",
+   "language": "en",
+   "ownership": "staatlich finanziert",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "MercoPress",
+   "country": "Uruguay",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Daily Maverick",
+   "country": "Südafrika",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Dawn",
+   "country": "Pakistan",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 29,
+   "reason": ""
+  },
+  {
+   "name": "ABC News Australia",
+   "country": "Australien",
+   "language": "en",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "Deutsches Ärzteblatt",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Verbandsverlag",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "KFF Health News",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Premium Times",
+   "country": "Nigeria",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 15,
+   "reason": ""
+  }
+ ],
+ "markets": {
+  "available": true,
+  "source": "Yahoo Finance, Kurse verzögert und ohne Gewähr",
+  "as_of": "2026-12-08",
+  "summary": "Gemischtes Bild: 2 von 7 Indizes im Plus. Stärkster Markt: Hang Seng (+1,0 %), schwächster: Nasdaq 100 (−1,6 %).",
+  "groups": [
+   {
+    "label": "Aktienindizes",
+    "items": [
+     {
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 25799.359375,
+      "date": "2026-12-07",
+      "change_1d": -0.45,
+      "change_1w": 1.68,
+      "change_1m": -0.08,
+      "change_ytd": 5.34,
+      "change_1y": 7.29,
+      "from_high": -3.6,
+      "from_low": 15.7,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": 0.4,
+      "spark": [
+       25402.0,
+       25538.0,
+       25717.0,
+       25304.0,
+       25575.0,
+       25579.0,
+       25411.0,
+       25267.0,
+       25409.0,
+       25374.0,
+       25399.0,
+       25199.0,
+       24939.0,
+       25231.0,
+       25254.0,
+       25449.0,
+       25104.0,
+       24807.0,
+       25087.0,
+       25278.0,
+       25260.0,
+       25299.0,
+       25383.0,
+       25623.0,
+       25320.0,
+       25304.0,
+       25645.0,
+       25372.0,
+       25182.0,
+       25411.0,
+       25591.0,
+       25704.0,
+       26040.0,
+       25818.0,
+       25981.0,
+       25865.0,
+       26438.0,
+       26325.0,
+       25820.0,
+       26267.0,
+       26347.0,
+       26663.0,
+       26772.0,
+       26750.0,
+       26599.0,
+       26045.0,
+       25736.0,
+       25464.0,
+       24803.0,
+       25337.0,
+       25018.0,
+       24702.0,
+       25216.0,
+       25441.0,
+       25374.0,
+       25559.0,
+       25801.0,
+       25813.0,
+       25917.0,
+       25799.0
+      ]
+     },
+     {
+      "symbol": "^MDAXI",
+      "name": "MDAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 30393.630859,
+      "date": "2026-12-07",
+      "change_1d": -0.5,
+      "change_1w": 2.41,
+      "change_1m": -0.81,
+      "change_ytd": -0.73,
+      "change_1y": 2.46,
+      "from_high": -8.9,
+      "from_low": 9.9,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.5,
+      "spark": [
+       31136.0,
+       31277.0,
+       31448.0,
+       31084.0,
+       31242.0,
+       31530.0,
+       31216.0,
+       30783.0,
+       31031.0,
+       30896.0,
+       30883.0,
+       30843.0,
+       30251.0,
+       30450.0,
+       30427.0,
+       30543.0,
+       30112.0,
+       29507.0,
+       29990.0,
+       30104.0,
+       30020.0,
+       30050.0,
+       30216.0,
+       30657.0,
+       30513.0,
+       30392.0,
+       30651.0,
+       30086.0,
+       29876.0,
+       30288.0,
+       30495.0,
+       30425.0,
+       30799.0,
+       30472.0,
+       30855.0,
+       30743.0,
+       31178.0,
+       30892.0,
+       30642.0,
+       31073.0,
+       31034.0,
+       31075.0,
+       30858.0,
+       30700.0,
+       30528.0,
+       30147.0,
+       29879.0,
+       29505.0,
+       28740.0,
+       29296.0,
+       28792.0,
+       28595.0,
+       29264.0,
+       29706.0,
+       29677.0,
+       29994.0,
+       30312.0,
+       30436.0,
+       30545.0,
+       30394.0
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Euro Stoxx 50",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 6188.390137,
+      "date": "2026-12-07",
+      "change_1d": -0.21,
+      "change_1w": 1.58,
+      "change_1m": 0.29,
+      "change_ytd": 6.77,
+      "change_1y": 8.08,
+      "from_high": -5.5,
+      "from_low": 12.5,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": 0.2,
+      "spark": [
+       6236.5,
+       6266.5,
+       6322.9,
+       6236.2,
+       6318.2,
+       6324.7,
+       6299.8,
+       6272.5,
+       6302.8,
+       6301.3,
+       6320.3,
+       6269.0,
+       6175.5,
+       6238.5,
+       6242.1,
+       6272.2,
+       6180.3,
+       6126.7,
+       6173.4,
+       6201.2,
+       6167.0,
+       6190.4,
+       6168.3,
+       6204.2,
+       6144.8,
+       6121.7,
+       6207.5,
+       6087.0,
+       6068.2,
+       6116.2,
+       6164.7,
+       6167.8,
+       6207.1,
+       6131.3,
+       6176.1,
+       6144.6,
+       6265.7,
+       6231.5,
+       6170.5,
+       6290.5,
+       6327.9,
+       6393.4,
+       6399.0,
+       6386.9,
+       6348.4,
+       6212.1,
+       6154.4,
+       6113.9,
+       5942.0,
+       6074.5,
+       6003.8,
+       5894.5,
+       6014.7,
+       6089.2,
+       6092.1,
+       6137.4,
+       6210.6,
+       6221.0,
+       6201.5,
+       6188.4
+      ]
+     },
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 7222.540039,
+      "date": "2026-12-07",
+      "change_1d": -1.02,
+      "change_1w": -1.66,
+      "change_1m": -1.78,
+      "change_ytd": 5.51,
+      "change_1y": 5.49,
+      "from_high": -7.6,
+      "from_low": 13.9,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.8,
+      "spark": [
+       7620.0,
+       7585.7,
+       7551.8,
+       7637.8,
+       7650.5,
+       7764.7,
+       7764.6,
+       7706.0,
+       7704.1,
+       7743.4,
+       7683.7,
+       7670.8,
+       7651.5,
+       7666.5,
+       7722.7,
+       7774.0,
+       7818.9,
+       7801.8,
+       7765.4,
+       7811.5,
+       7807.2,
+       7805.5,
+       7718.9,
+       7744.1,
+       7659.4,
+       7690.7,
+       7712.6,
+       7757.2,
+       7663.4,
+       7623.7,
+       7676.8,
+       7722.6,
+       7744.0,
+       7720.4,
+       7580.1,
+       7541.4,
+       7568.9,
+       7688.6,
+       7353.7,
+       7376.9,
+       7549.9,
+       7520.9,
+       7619.4,
+       7592.4,
+       7561.7,
+       7416.6,
+       7340.5,
+       7323.6,
+       7175.8,
+       6910.4,
+       7237.2,
+       7201.1,
+       7182.8,
+       7297.5,
+       7344.7,
+       7404.2,
+       7401.3,
+       7406.0,
+       7297.1,
+       7222.5
+      ]
+     },
+     {
+      "symbol": "^NDX",
+      "name": "Nasdaq 100",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 26454.183594,
+      "date": "2026-12-07",
+      "change_1d": -1.64,
+      "change_1w": -2.26,
+      "change_1m": -0.66,
+      "change_ytd": 4.77,
+      "change_1y": 3.22,
+      "from_high": -15.3,
+      "from_low": 15.3,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.8,
+      "spark": [
+       29127.0,
+       28938.0,
+       28945.0,
+       29447.0,
+       29644.0,
+       30482.0,
+       30732.0,
+       30470.0,
+       30479.0,
+       30608.0,
+       30277.0,
+       30339.0,
+       30408.0,
+       30502.0,
+       30808.0,
+       31076.0,
+       31224.0,
+       31160.0,
+       30726.0,
+       30883.0,
+       30665.0,
+       30569.0,
+       29951.0,
+       29936.0,
+       29188.0,
+       29529.0,
+       29490.0,
+       29823.0,
+       28959.0,
+       28958.0,
+       29273.0,
+       29651.0,
+       29813.0,
+       29403.0,
+       28385.0,
+       27990.0,
+       28180.0,
+       28437.0,
+       26630.0,
+       26990.0,
+       27908.0,
+       27741.0,
+       28374.0,
+       28289.0,
+       27944.0,
+       27197.0,
+       27002.0,
+       27116.0,
+       26517.0,
+       25029.0,
+       26746.0,
+       26214.0,
+       26047.0,
+       26726.0,
+       27065.0,
+       27524.0,
+       27368.0,
+       27611.0,
+       26895.0,
+       26454.0
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 59650.359375,
+      "date": "2026-12-08",
+      "change_1d": 0.05,
+      "change_1w": -1.17,
+      "change_1m": 3.86,
+      "change_ytd": 18.5,
+      "change_1y": 17.93,
+      "from_high": -17.6,
+      "from_low": 21.7,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.0,
+      "spark": [
+       65269.0,
+       65143.0,
+       65271.0,
+       64011.0,
+       63493.0,
+       63484.0,
+       63923.0,
+       64136.0,
+       65019.0,
+       65514.0,
+       66364.0,
+       65878.0,
+       65481.0,
+       66754.0,
+       68957.0,
+       68309.0,
+       69947.0,
+       70684.0,
+       70036.0,
+       69042.0,
+       69031.0,
+       67778.0,
+       67744.0,
+       64426.0,
+       65324.0,
+       64917.0,
+       64075.0,
+       64621.0,
+       62908.0,
+       62693.0,
+       62190.0,
+       63268.0,
+       63954.0,
+       64659.0,
+       63290.0,
+       63082.0,
+       62189.0,
+       61078.0,
+       57435.0,
+       58776.0,
+       60460.0,
+       61249.0,
+       60819.0,
+       61142.0,
+       59662.0,
+       58860.0,
+       59024.0,
+       59444.0,
+       56437.0,
+       58645.0,
+       57012.0,
+       57499.0,
+       58711.0,
+       60071.0,
+       60356.0,
+       60633.0,
+       61610.0,
+       59945.0,
+       59623.0,
+       59650.0
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 22584.449219,
+      "date": "2026-12-08",
+      "change_1d": 1.04,
+      "change_1w": -0.95,
+      "change_1m": -7.63,
+      "change_ytd": -11.88,
+      "change_1y": -12.35,
+      "from_high": -19.2,
+      "from_low": 2.8,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.9,
+      "spark": [
+       24918.0,
+       24667.0,
+       24714.0,
+       24604.0,
+       24751.0,
+       25043.0,
+       25088.0,
+       24834.0,
+       24761.0,
+       24510.0,
+       24643.0,
+       24524.0,
+       24613.0,
+       23972.0,
+       24040.0,
+       24281.0,
+       24130.0,
+       23786.0,
+       24211.0,
+       24271.0,
+       24345.0,
+       24314.0,
+       24063.0,
+       24187.0,
+       23868.0,
+       23652.0,
+       22935.0,
+       23093.0,
+       23212.0,
+       23041.0,
+       23095.0,
+       22959.0,
+       23294.0,
+       23393.0,
+       23526.0,
+       23920.0,
+       24797.0,
+       24482.0,
+       24449.0,
+       24557.0,
+       24316.0,
+       24009.0,
+       23638.0,
+       23754.0,
+       23508.0,
+       23295.0,
+       22842.0,
+       22411.0,
+       22384.0,
+       22220.0,
+       21966.0,
+       22227.0,
+       22695.0,
+       22902.0,
+       22801.0,
+       22663.0,
+       22537.0,
+       22273.0,
+       22352.0,
+       22584.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Devisen, Rohstoffe, Zinsen & Krypto",
+    "items": [
+     {
+      "symbol": "EURUSD=X",
+      "name": "Euro in US-Dollar",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 4,
+      "price": 1.086484,
+      "date": "2026-12-08",
+      "change_1d": 0.4,
+      "change_1w": -0.17,
+      "change_1m": -2.53,
+      "change_ytd": -7.51,
+      "change_1y": -6.66,
+      "from_high": -9.6,
+      "from_low": 0.5,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 1.3,
+      "spark": [
+       1.1538,
+       1.147,
+       1.1476,
+       1.148,
+       1.1465,
+       1.1448,
+       1.1382,
+       1.1375,
+       1.1378,
+       1.1373,
+       1.1341,
+       1.1327,
+       1.125,
+       1.1255,
+       1.1217,
+       1.1254,
+       1.1201,
+       1.1213,
+       1.1205,
+       1.116,
+       1.1204,
+       1.1195,
+       1.1213,
+       1.1225,
+       1.1216,
+       1.1227,
+       1.1235,
+       1.1221,
+       1.1218,
+       1.1174,
+       1.113,
+       1.1156,
+       1.1183,
+       1.1157,
+       1.1192,
+       1.1207,
+       1.1235,
+       1.1228,
+       1.1147,
+       1.1222,
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0822,
+       1.0865
+      ]
+     },
+     {
+      "symbol": "GC=F",
+      "name": "Gold (Feinunze)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 3803.5,
+      "date": "2026-12-08",
+      "change_1d": 0.49,
+      "change_1w": 4.85,
+      "change_1m": -6.66,
+      "change_ytd": -12.38,
+      "change_1y": -9.82,
+      "from_high": -28.5,
+      "from_low": 8.2,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.3,
+      "spark": [
+       4332.8,
+       4387.5,
+       4399.7,
+       4424.9,
+       4383.9,
+       4376.4,
+       4318.4,
+       4298.0,
+       4321.2,
+       4168.4,
+       4179.7,
+       4186.7,
+       4202.3,
+       4162.3,
+       4156.8,
+       4187.1,
+       4140.7,
+       4157.0,
+       4216.3,
+       4190.6,
+       4177.3,
+       4107.9,
+       4170.1,
+       4181.1,
+       4160.1,
+       4142.6,
+       4150.0,
+       4060.4,
+       4007.9,
+       4038.4,
+       4074.6,
+       4051.6,
+       4031.4,
+       3898.9,
+       3969.6,
+       3940.4,
+       4073.0,
+       4113.5,
+       4074.9,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.9,
+       3685.5,
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3784.8,
+       3803.5
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent-Öl (Barrel)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 89.610001,
+      "date": "2026-12-08",
+      "change_1d": -0.31,
+      "change_1w": -5.46,
+      "change_1m": -8.86,
+      "change_ytd": 47.26,
+      "change_1y": 43.4,
+      "from_high": -24.3,
+      "from_low": 52.1,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.1,
+      "spark": [
+       108.75,
+       105.83,
+       104.82,
+       103.87,
+       100.34,
+       99.25,
+       103.08,
+       106.6,
+       104.32,
+       105.28,
+       102.59,
+       103.53,
+       102.31,
+       102.25,
+       100.32,
+       100.58,
+       100.2,
+       104.28,
+       104.72,
+       106.65,
+       105.69,
+       106.06,
+       105.92,
+       109.86,
+       109.55,
+       108.79,
+       108.82,
+       113.17,
+       116.72,
+       115.81,
+       113.88,
+       115.32,
+       114.88,
+       117.64,
+       104.77,
+       103.6,
+       94.62,
+       98.29,
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       89.61
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "US-Anleihe 10 Jahre (Rendite)",
+      "kind": "yield",
+      "unit": "%",
+      "decimals": 2,
+      "price": 5.004,
+      "date": "2026-12-07",
+      "change_1d": -0.02,
+      "change_1w": 0.08,
+      "change_1m": 0.17,
+      "change_ytd": 0.84,
+      "change_1y": 0.83,
+      "from_high": -5.8,
+      "from_low": 26.3,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": null,
+      "spark": [
+       4.961,
+       4.996,
+       5.006,
+       4.947,
+       4.998,
+       4.963,
+       4.968,
+       5.114,
+       5.162,
+       5.184,
+       5.24,
+       5.255,
+       5.293,
+       5.237,
+       5.277,
+       5.311,
+       5.269,
+       5.277,
+       5.231,
+       5.244,
+       5.24,
+       5.217,
+       5.19,
+       5.089,
+       5.098,
+       5.136,
+       5.117,
+       5.146,
+       4.953,
+       4.988,
+       4.986,
+       4.993,
+       5.045,
+       4.989,
+       4.929,
+       4.894,
+       4.952,
+       4.894,
+       4.837,
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004
+      ]
+     },
+     {
+      "symbol": "BTC-EUR",
+      "name": "Bitcoin",
+      "kind": "price",
+      "unit": "€",
+      "decimals": 0,
+      "price": 43427.828125,
+      "date": "2026-12-08",
+      "change_1d": 1.26,
+      "change_1w": -20.01,
+      "change_1m": -26.35,
+      "change_ytd": -41.78,
+      "change_1y": -44.23,
+      "from_high": -43.5,
+      "from_low": 9.3,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.4,
+      "spark": [
+       73673.0,
+       74009.0,
+       74684.0,
+       73266.0,
+       74184.0,
+       72858.0,
+       73258.0,
+       72517.0,
+       72413.0,
+       73057.0,
+       72995.0,
+       73882.0,
+       74784.0,
+       72463.0,
+       72376.0,
+       72109.0,
+       71341.0,
+       71603.0,
+       72624.0,
+       72849.0,
+       69551.0,
+       68899.0,
+       69141.0,
+       70136.0,
+       68504.0,
+       69016.0,
+       71568.0,
+       67637.0,
+       67956.0,
+       67957.0,
+       66908.0,
+       67030.0,
+       66007.0,
+       66669.0,
+       64566.0,
+       61912.0,
+       58174.0,
+       59236.0,
+       58967.0,
+       59034.0,
+       57408.0,
+       56441.0,
+       53586.0,
+       54790.0,
+       55745.0,
+       56117.0,
+       54505.0,
+       55038.0,
+       55147.0,
+       54700.0,
+       54193.0,
+       54844.0,
+       54706.0,
+       54912.0,
+       54289.0,
+       48795.0,
+       41880.0,
+       39729.0,
+       42886.0,
+       43428.0
+      ]
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "symbol": "VWS.CO",
+    "name": "Vestas",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 151.800003,
+    "change_1d": -18.5,
+    "change_1w": -6.99,
+    "change_1m": -27.68,
+    "change_ytd": -12.46,
+    "trend": "uneinheitlich",
+    "date": "2026-12-07",
+    "sector": "Windkraft",
+    "score": 12.6,
+    "reasons": [
+     "Kursrutsch von −18,5 % an einem Handelstag, etwa 5-mal so stark wie üblich",
+     "−27,7 % in einem Monat",
+     "Neues Jahrestief"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "TSLA",
+    "name": "Tesla",
+    "unit": "$",
+    "decimals": 2,
+    "price": 368.119995,
+    "change_1d": -10.36,
+    "change_1w": -11.02,
+    "change_1m": 7.11,
+    "change_ytd": -18.14,
+    "trend": "uneinheitlich",
+    "date": "2026-12-07",
+    "sector": "Autos",
+    "score": 9.18,
+    "reasons": [
+     "Kursrutsch von −10,4 % an einem Handelstag, etwa 3-mal so stark wie üblich",
+     "In 5 Artikeln von heute erwähnt"
+    ],
+    "mentions": 5,
+    "stories": [
+     {
+      "title": "Autobauer und Raumfahrtunternehmen: Fusion von Tesla und SpaceX vorerst gescheitert",
+      "url": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     }
+    ]
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 130.869995,
+    "change_1d": -5.72,
+    "change_1w": -14.21,
+    "change_1m": -27.94,
+    "change_ytd": -29.83,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-07",
+    "sector": "Halbleiter",
+    "score": 8.12,
+    "reasons": [
+     "Kursrutsch von −5,7 % an einem Handelstag",
+     "−27,9 % in einem Monat",
+     "In 4 Artikeln von heute erwähnt"
+    ],
+    "mentions": 4,
+    "stories": [
+     {
+      "title": "Der geheime Deal von Nvidia mit den Regulierungsbehörden in Peking half chinesischen KI-Labors, aufzuholen",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+     },
+     {
+      "title": "Nvidia-Investor verklagt Vorstand für Schäden, die durch die Wiedereinstellung von Huang verursacht wurden",
+      "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "symbol": "TSM",
+    "name": "TSMC",
+    "unit": "$",
+    "decimals": 2,
+    "price": 340.799988,
+    "change_1d": -4.91,
+    "change_1w": -6.72,
+    "change_1m": -3.48,
+    "change_ytd": 12.15,
+    "trend": "uneinheitlich",
+    "date": "2026-12-07",
+    "sector": "Halbleiter",
+    "score": 2.46,
+    "reasons": [
+     "Kursrutsch von −4,9 % an einem Handelstag"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "unit": "€",
+    "decimals": 2,
+    "price": 800.200012,
+    "change_1d": 4.55,
+    "change_1w": 1.15,
+    "change_1m": -4.91,
+    "change_ytd": -48.74,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Rüstung",
+    "score": 2.27,
+    "reasons": [
+     "Kurssprung von +4,5 % an einem Handelstag"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "VOW3.DE",
+    "name": "Volkswagen",
+    "unit": "€",
+    "decimals": 2,
+    "price": 64.0,
+    "change_1d": -0.93,
+    "change_1w": -6.71,
+    "change_1m": -11.01,
+    "change_ytd": -38.19,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Autos",
+    "score": 2.2,
+    "reasons": [
+     "In 2 Artikeln von heute erwähnt"
+    ],
+    "mentions": 2,
+    "stories": []
+   }
+  ],
+  "companies": [
+   {
+    "symbol": "AIR.PA",
+    "name": "Airbus",
+    "unit": "€",
+    "decimals": 2,
+    "price": 200.850006,
+    "change_1d": -0.99,
+    "change_1w": 2.62,
+    "change_1m": 0.99,
+    "change_ytd": 1.23,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Luftfahrt"
+   },
+   {
+    "symbol": "BABA",
+    "name": "Alibaba",
+    "unit": "$",
+    "decimals": 2,
+    "price": 86.440002,
+    "change_1d": 1.24,
+    "change_1w": -1.81,
+    "change_1m": -20.01,
+    "change_ytd": -41.03,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-07",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "ALV.DE",
+    "name": "Allianz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 467.5,
+    "change_1d": 0.71,
+    "change_1w": 0.88,
+    "change_1m": 0.52,
+    "change_ytd": 19.72,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet (Google)",
+    "unit": "$",
+    "decimals": 2,
+    "price": 287.75,
+    "change_1d": 0.83,
+    "change_1w": -2.51,
+    "change_1m": 1.83,
+    "change_ytd": -8.07,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-07",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "AMZN",
+    "name": "Amazon",
+    "unit": "$",
+    "decimals": 2,
+    "price": 255.259995,
+    "change_1d": 0.29,
+    "change_1w": -1.34,
+    "change_1m": -1.9,
+    "change_ytd": 10.59,
+    "trend": "uneinheitlich",
+    "date": "2026-12-07",
+    "sector": "Handel & Cloud"
+   },
+   {
+    "symbol": "AAPL",
+    "name": "Apple",
+    "unit": "$",
+    "decimals": 2,
+    "price": 349.459991,
+    "change_1d": 1.04,
+    "change_1w": -1.28,
+    "change_1m": 1.54,
+    "change_ytd": 28.54,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-07",
+    "sector": "Technik"
+   },
+   {
+    "symbol": "ASML.AS",
+    "name": "ASML",
+    "unit": "€",
+    "decimals": 2,
+    "price": 1235.0,
+    "change_1d": -2.28,
+    "change_1w": 3.09,
+    "change_1m": -1.2,
+    "change_ytd": 34.04,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "BA.L",
+    "name": "BAE Systems",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 2079.0,
+    "change_1d": 0.87,
+    "change_1w": 7.78,
+    "change_1m": 10.56,
+    "change_ytd": 21.3,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "BAS.DE",
+    "name": "BASF",
+    "unit": "€",
+    "decimals": 2,
+    "price": 51.139999,
+    "change_1d": 0.18,
+    "change_1w": 1.19,
+    "change_1m": -8.83,
+    "change_ytd": 15.1,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Chemie"
+   },
+   {
+    "symbol": "BAYN.DE",
+    "name": "Bayer",
+    "unit": "€",
+    "decimals": 2,
+    "price": 55.240002,
+    "change_1d": 1.21,
+    "change_1w": 4.5,
+    "change_1m": -1.74,
+    "change_ytd": 49.26,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "BMW.DE",
+    "name": "BMW",
+    "unit": "€",
+    "decimals": 2,
+    "price": 57.400002,
+    "change_1d": 1.56,
+    "change_1w": -2.15,
+    "change_1m": -6.42,
+    "change_ytd": -38.37,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "unit": "$",
+    "decimals": 2,
+    "price": 310.220001,
+    "change_1d": -2.19,
+    "change_1w": -4.34,
+    "change_1m": 6.41,
+    "change_ytd": -10.37,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-07",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "1211.HK",
+    "name": "BYD",
+    "unit": "HK$",
+    "decimals": 2,
+    "price": 55.400002,
+    "change_1d": -1.86,
+    "change_1w": -7.51,
+    "change_1m": -23.53,
+    "change_ytd": -41.75,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-08",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "DBK.DE",
+    "name": "Deutsche Bank",
+    "unit": "€",
+    "decimals": 2,
+    "price": 30.125,
+    "change_1d": -1.73,
+    "change_1w": -0.84,
+    "change_1m": -7.55,
+    "change_ytd": -9.02,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "DTE.DE",
+    "name": "Deutsche Telekom",
+    "unit": "€",
+    "decimals": 2,
+    "price": 27.42,
+    "change_1d": 1.22,
+    "change_1w": 0.37,
+    "change_1m": 4.66,
+    "change_ytd": -0.87,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Telekommunikation"
+   },
+   {
+    "symbol": "DHL.DE",
+    "name": "DHL Group",
+    "unit": "€",
+    "decimals": 2,
+    "price": 59.799999,
+    "change_1d": 0.44,
+    "change_1w": 4.0,
+    "change_1m": -0.96,
+    "change_ytd": 27.97,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Logistik"
+   },
+   {
+    "symbol": "LLY",
+    "name": "Eli Lilly",
+    "unit": "$",
+    "decimals": 2,
+    "price": 1428.540039,
+    "change_1d": 0.31,
+    "change_1w": 2.45,
+    "change_1m": 4.68,
+    "change_ytd": 32.93,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-07",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "HAG.DE",
+    "name": "Hensoldt",
+    "unit": "€",
+    "decimals": 2,
+    "price": 91.940002,
+    "change_1d": 0.15,
+    "change_1w": 10.48,
+    "change_1m": 11.33,
+    "change_ytd": 25.26,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "IFX.DE",
+    "name": "Infineon",
+    "unit": "€",
+    "decimals": 2,
+    "price": 47.029999,
+    "change_1d": -1.73,
+    "change_1w": 8.14,
+    "change_1m": 2.35,
+    "change_ytd": 24.65,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase",
+    "unit": "$",
+    "decimals": 2,
+    "price": 314.779999,
+    "change_1d": -0.97,
+    "change_1w": -2.34,
+    "change_1m": -6.69,
+    "change_ytd": -2.31,
+    "trend": "uneinheitlich",
+    "date": "2026-12-07",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "LMT",
+    "name": "Lockheed Martin",
+    "unit": "$",
+    "decimals": 2,
+    "price": 618.23999,
+    "change_1d": -1.41,
+    "change_1w": 1.24,
+    "change_1m": 7.3,
+    "change_ytd": 27.82,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-07",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "MBG.DE",
+    "name": "Mercedes-Benz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 37.48,
+    "change_1d": 0.66,
+    "change_1w": -3.77,
+    "change_1m": -12.65,
+    "change_ytd": -37.61,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "META",
+    "name": "Meta",
+    "unit": "$",
+    "decimals": 2,
+    "price": 650.599976,
+    "change_1d": 3.98,
+    "change_1w": 2.7,
+    "change_1m": 7.52,
+    "change_ytd": -1.44,
+    "trend": "uneinheitlich",
+    "date": "2026-12-07",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft",
+    "unit": "$",
+    "decimals": 2,
+    "price": 458.570007,
+    "change_1d": 1.9,
+    "change_1w": -5.88,
+    "change_1m": -14.43,
+    "change_ytd": -5.18,
+    "trend": "uneinheitlich",
+    "date": "2026-12-07",
+    "sector": "Software"
+   },
+   {
+    "symbol": "MUV2.DE",
+    "name": "Munich Re",
+    "unit": "€",
+    "decimals": 2,
+    "price": 571.400024,
+    "change_1d": 0.25,
+    "change_1w": -2.39,
+    "change_1m": -3.9,
+    "change_ytd": 1.64,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "NOVO-B.CO",
+    "name": "Novo Nordisk",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 286.200012,
+    "change_1d": -0.66,
+    "change_1w": 2.0,
+    "change_1m": 5.51,
+    "change_ytd": -12.01,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 130.869995,
+    "change_1d": -5.72,
+    "change_1w": -14.21,
+    "change_1m": -27.94,
+    "change_ytd": -29.83,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-07",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "unit": "$",
+    "decimals": 2,
+    "price": 177.559998,
+    "change_1d": -0.2,
+    "change_1w": 5.45,
+    "change_1m": 14.56,
+    "change_ytd": -0.11,
+    "trend": "uneinheitlich",
+    "date": "2026-12-07",
+    "sector": "Software"
+   },
+   {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "unit": "€",
+    "decimals": 2,
+    "price": 800.200012,
+    "change_1d": 4.55,
+    "change_1w": 1.15,
+    "change_1m": -4.91,
+    "change_ytd": -48.74,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "SAP.DE",
+    "name": "SAP",
+    "unit": "€",
+    "decimals": 2,
+    "price": 191.059998,
+    "change_1d": 2.71,
+    "change_1w": -2.34,
+    "change_1m": -11.44,
+    "change_ytd": -8.3,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Software"
+   },
+   {
+    "symbol": "SHEL.L",
+    "name": "Shell",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 3757.5,
+    "change_1d": -0.21,
+    "change_1w": 3.14,
+    "change_1m": -0.7,
+    "change_ytd": 37.14,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Öl & Gas"
+   },
+   {
+    "symbol": "SIE.DE",
+    "name": "Siemens",
+    "unit": "€",
+    "decimals": 2,
+    "price": 267.799988,
+    "change_1d": -0.54,
+    "change_1w": 6.02,
+    "change_1m": -1.99,
+    "change_ytd": 11.98,
+    "trend": "uneinheitlich",
+    "date": "2026-12-04",
+    "sector": "Industrie"
+   },
+   {
+    "symbol": "ENR.DE",
+    "name": "Siemens Energy",
+    "unit": "€",
+    "decimals": 2,
+    "price": 130.039993,
+    "change_1d": -2.5,
+    "change_1w": 9.11,
+    "change_1m": 14.23,
+    "change_ytd": 8.01,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Energietechnik"
+   },
+   {
+    "symbol": "TSLA",
+    "name": "Tesla",
+    "unit": "$",
+    "decimals": 2,
+    "price": 368.119995,
+    "change_1d": -10.36,
+    "change_1w": -11.02,
+    "change_1m": 7.11,
+    "change_ytd": -18.14,
+    "trend": "uneinheitlich",
+    "date": "2026-12-07",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "TSM",
+    "name": "TSMC",
+    "unit": "$",
+    "decimals": 2,
+    "price": 340.799988,
+    "change_1d": -4.91,
+    "change_1w": -6.72,
+    "change_1m": -3.48,
+    "change_ytd": 12.15,
+    "trend": "uneinheitlich",
+    "date": "2026-12-07",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "VWS.CO",
+    "name": "Vestas",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 151.800003,
+    "change_1d": -18.5,
+    "change_1w": -6.99,
+    "change_1m": -27.68,
+    "change_ytd": -12.46,
+    "trend": "uneinheitlich",
+    "date": "2026-12-07",
+    "sector": "Windkraft"
+   },
+   {
+    "symbol": "VOW3.DE",
+    "name": "Volkswagen",
+    "unit": "€",
+    "decimals": 2,
+    "price": 64.0,
+    "change_1d": -0.93,
+    "change_1w": -6.71,
+    "change_1m": -11.01,
+    "change_ytd": -38.19,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-04",
+    "sector": "Autos"
+   }
+  ],
+  "trends": [
+   {
+    "id": "ki",
+    "label": "Künstliche Intelligenz",
+    "mentions": 14,
+    "average": 20.1,
+    "direction": "etwa wie üblich",
+    "basket_1w": -4.4,
+    "basket_1m": -4.9,
+    "members": [
+     {
+      "name": "Nvidia",
+      "change_1m": -27.94
+     },
+     {
+      "name": "Microsoft",
+      "change_1m": -14.43
+     },
+     {
+      "name": "Alphabet (Google)",
+      "change_1m": 1.83
+     },
+     {
+      "name": "Broadcom",
+      "change_1m": 6.41
+     },
+     {
+      "name": "TSMC",
+      "change_1m": -3.48
+     },
+     {
+      "name": "Palantir",
+      "change_1m": 14.56
+     },
+     {
+      "name": "SAP",
+      "change_1m": -11.44
+     }
+    ],
+    "stories": [
+     {
+      "title": "Instinct und DoorDash schließen sich für agentengeführte Lieferungen zusammen",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+     },
+     {
+      "title": "Der geheime Deal von Nvidia mit den Regulierungsbehörden in Peking half chinesischen KI-Labors, aufzuholen",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+     }
+    ]
+   },
+   {
+    "id": "ruestung",
+    "label": "Rüstung & Verteidigung",
+    "mentions": 8,
+    "average": 5.5,
+    "direction": "etwa wie üblich",
+    "basket_1w": 5.2,
+    "basket_1m": 6.1,
+    "members": [
+     {
+      "name": "Rheinmetall",
+      "change_1m": -4.91
+     },
+     {
+      "name": "Hensoldt",
+      "change_1m": 11.33
+     },
+     {
+      "name": "BAE Systems",
+      "change_1m": 10.56
+     },
+     {
+      "name": "Lockheed Martin",
+      "change_1m": 7.3
+     }
+    ],
+    "stories": [
+     {
+      "title": "Hisbollah-Unterstützer blockieren Straßen, verbrennen Reifen, während Proteste im Libanon andauern",
+      "url": "https://www.euronews.com/2026/12/07/hezbollah-supporters-block-beirut-roads-for-sixth-consecutive-day-amid-rising-tensions"
+     },
+     {
+      "title": "Britische Polizei Sondenpakete an Kasernen geschickt, Irland Links vermutet",
+      "url": "https://www.dawn.com/news/2049673/uk-counter-terrorism-police-investigate-package-found-at-army-barracks"
+     }
+    ]
+   },
+   {
+    "id": "krypto",
+    "label": "Krypto",
+    "mentions": 1,
+    "average": 1.3,
+    "direction": "etwa wie üblich",
+    "basket_1w": -20.0,
+    "basket_1m": -26.4,
+    "members": [
+     {
+      "name": "Bitcoin",
+      "change_1m": -26.35
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "emobil",
+    "label": "Elektroautos & Batterien",
+    "mentions": 4,
+    "average": 2.5,
+    "direction": "etwa wie üblich",
+    "basket_1w": -6.8,
+    "basket_1m": -8.5,
+    "members": [
+     {
+      "name": "Tesla",
+      "change_1m": 7.11
+     },
+     {
+      "name": "BYD",
+      "change_1m": -23.53
+     },
+     {
+      "name": "Volkswagen",
+      "change_1m": -11.01
+     },
+     {
+      "name": "BMW",
+      "change_1m": -6.42
+     }
+    ],
+    "stories": [
+     {
+      "title": "Autobauer und Raumfahrtunternehmen: Fusion von Tesla und SpaceX vorerst gescheitert",
+      "url": "https://taz.de/Tesla-Fusion-mit-SpaceX-vorerst-gescheitert/!6236833/"
+     },
+     {
+      "title": "Cloudsysteme attackiert: Cyberangriff legt gesamte Batterieproduktion von LG lahm",
+      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+     }
+    ]
+   },
+   {
+    "id": "handel",
+    "label": "Handel & Zölle",
+    "mentions": 4,
+    "average": 4.0,
+    "direction": "etwa wie üblich",
+    "basket_1w": -2.5,
+    "basket_1m": -7.5,
+    "members": [
+     {
+      "name": "Volkswagen",
+      "change_1m": -11.01
+     },
+     {
+      "name": "Mercedes-Benz",
+      "change_1m": -12.65
+     },
+     {
+      "name": "BMW",
+      "change_1m": -6.42
+     },
+     {
+      "name": "BASF",
+      "change_1m": -8.83
+     },
+     {
+      "name": "Apple",
+      "change_1m": 1.54
+     }
+    ],
+    "stories": [
+     {
+      "title": "Pervers Lösungsmittel",
+      "url": "https://www.dawn.com/news/2049819/perversely-solvent"
+     },
+     {
+      "title": "Hohe Energiekosten, teure Finanzierung traf Exportwachstum",
+      "url": "https://www.dawn.com/news/2049789/high-energy-costs-expensive-financing-hit-export-growth"
+     }
+    ]
+   },
+   {
+    "id": "energiewende",
+    "label": "Energiewende & Klima",
+    "mentions": 3,
+    "average": 4.2,
+    "direction": "etwa wie üblich",
+    "basket_1w": 1.1,
+    "basket_1m": -6.7,
+    "members": [
+     {
+      "name": "Siemens Energy",
+      "change_1m": 14.23
+     },
+     {
+      "name": "Vestas",
+      "change_1m": -27.68
+     }
+    ],
+    "stories": [
+     {
+      "title": "Die Luftqualität von Lahore verbessert sich deutlich",
+      "url": "https://www.dawn.com/news/2049703/lahores-air-quality-improves-significantly"
+     },
+     {
+      "title": "PM fordert gemeinsamen Klimaschutz und wirtschaftliche Zusammenarbeit",
+      "url": "https://www.dawn.com/news/2049767/pm-calls-for-joint-climate-action-and-economic-cooperation"
+     }
+    ]
+   }
+  ],
+  "failed": []
+ }
+}
