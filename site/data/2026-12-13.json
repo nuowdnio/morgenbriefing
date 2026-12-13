@@ -1,0 +1,3646 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T18:27:15.440162+00:00",
+ "window_hours": 24,
+ "top_count": 5,
+ "translator": "Argos Translate",
+ "embedder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "warnings": [],
+ "topics": [
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "europa",
+   "label": "Europa"
+  },
+  {
+   "id": "weltpolitik",
+   "label": "Weltpolitik"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft & Finanzen"
+  },
+  {
+   "id": "wissenschaft",
+   "label": "Wissenschaft"
+  },
+  {
+   "id": "technologie",
+   "label": "Technologie & KI"
+  },
+  {
+   "id": "klima",
+   "label": "Klima & Umwelt"
+  },
+  {
+   "id": "gesundheit",
+   "label": "Gesundheit"
+  },
+  {
+   "id": "kultur",
+   "label": "Kultur"
+  },
+  {
+   "id": "sport",
+   "label": "Sport"
+  }
+ ],
+ "stories": [
+  {
+   "rank": 1,
+   "topic": "weltpolitik",
+   "title": "Israel mit neuer Regierung: Seitenwechsel in Tel Aviv",
+   "summary": [
+    "Am Samstagabend feiern hoffnungsvolle Israelis die neue Regierung.",
+    "Unweit davon protestieren ihre religiösen und rechten Gegner."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 3,
+   "published": "2026-12-13T11:52:27+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Israel-mit-neuer-Regierung/!6238071/"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv"
+    }
+   ],
+   "details": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+     "title": "Protest gegen Israels neue Regierung führt zu Verhaftungen",
+     "text": [
+      "Die Polizei in Israel verhaftete Menschen, die Tel Avivs Hauptstraße blockierten, während sie gegen die neue Regierung von Gadi Eisenkot protestierten, während die regierungsfreundliche Kundgebung Erleichterung über den Abgang von Benjamin Netanjahu ausdrückte."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv",
+     "title": "Kundgebungen für und gegen Israels neue Regierung fegen Tel Aviv",
+     "text": [
+      "Die Polizei setzte Wasserwerfer und Betäubungsgranaten ein, um die Demonstranten zu zerstreuen.",
+      "Vier Polizisten wurden verletzt und 16 Menschen wurden verhaftet, als sich die Kundgebungen entfalteten, sagte die Polizei."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "topic": "weltpolitik",
+   "title": "Serbien: Drei Tage Staatstrauer nach verheerenden Explosionen",
+   "summary": [
+    "Nach Explosionen in einer Sprengstofffabrik hat in Serbien eine dreitägige Staatstrauer begonnen.",
+    "Nach Explosionen in einer Sprengstofffabrik nahe Belgrad steigt die Zahl der Toten auf 13, mehr als 1.700 Menschen wurden verletzt.",
+    "In Serbien gilt nun eine dreitägige Staatstrauer."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 2,
+   "published": "2026-12-13T16:59:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/serbien-explosion-ursache-untersuchung-staatstrauer-100.html"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2050960/death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Nach-Explosion-in-Serbien/!6238093/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Explosion-in-Serbien/!6238085/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2050960/death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause",
+     "title": "Zahl der Todesopfer durch serbische Explosionen steigt auf 13, Regierung sucht Ursache",
+     "text": [
+      "Die serbischen Behörden untersuchten am Sonntag die Ursache einer Reihe von Explosionen in einer Sprengstofffabrik in einem Belgrader Vorort, bei denen 13 Menschen getötet, mehr als 1.700 verletzt und die Bewohner ihre zerstörten Häuser durchsucht wurden.",
+      "Die Ursache der Katastrophe in einer Einrichtung, die von einem staatlichen Verteidigungs- und Chemieunternehmen betrieben wird, war unklar, und die Behörden haben Sabotage nicht ausgeschlossen.",
+      "Sicherheitsbehörden haben in den letzten Monaten vor Bedrohungen für europäische Rüstungsunternehmen gewarnt, die Waffen und Munition an die Ukraine für ihren Krieg mit Russland liefern, obwohl Serbien bestreitet, Waffen direkt nach Kiew zu schicken."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Nach-Explosion-in-Serbien/!6238093/",
+     "title": "Nach Explosion in Serbien: Tote, Hunderte Verletzte und jede Menge Spekulationen",
+     "text": [
+      "Nach der tödlichen Explosion in einer serbischen Rüstungsfabrik nahe Belgrad wird nach der Ursache geforscht.",
+      "Belege für Sabotage gibt es bislang nicht."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Explosion-in-Serbien/!6238085/",
+     "title": "Explosion in Serbien: Dreitägige Staatstrauer begonnen",
+     "text": [
+      "Sabotage wird von Sicherheitsbehörden nicht ausgeschlossen."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "topic": "weltpolitik",
+   "title": "Israelische Streitkräfte töten palästinensisches Mädchen, während tödliche Angriffe in Gaza weitergehen",
+   "summary": [
+    "Und am Samstag wurden mindestens sieben Menschen durch israelische Angriffe getötet, so die Behörden in Gaza.",
+    "Am Freitag wurden 10 Palästinenser, darunter ein sechsjähriges Mädchen, bei israelischen Streiks auf dem Territorium getötet, so die Zivilschutzbehörde.",
+    "Israelische Angriffe töteten am Sonntag vier Menschen, darunter ein siebenjähriges Mädchen, im Gazastreifen, sagten Notfallhelfer."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-13T18:08:10+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2050979/gaza-civil-defence-says-israeli-strikes-kill-4-including-young-girl"
+    }
+   ],
+   "details": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+     "title": "",
+     "text": [
+      "Drei Palästinenser, die bei einem Angriff auf ein Zelt getötet wurden, während die israelischen Angriffe trotz eines einjährigen \"Waffenstillstands\" weitergehen."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2050979/gaza-civil-defence-says-israeli-strikes-kill-4-including-young-girl",
+     "title": "Der Zivilschutz in Gaza sagt, dass israelische Angriffe 4 töten, darunter junge Mädchen",
+     "text": [
+      "Auf die Frage von AFP hin behauptete das israelische Militär, es sei \"nicht bewusst von irgendeinem Vorfall\", bei dem ein Kind getötet wurde, und dass es die Berichte über andere Todesfälle \"überprüfe\".",
+      "Gazas Zivilschutzbehörde, die unter der Autorität von Hamas operiert, sagte gegenüber AFP, dass „ein siebenjähriges Mädchen von [israelischen] Kräften östlich von Deir al-Balah getötet wurde, im Zentrum des palästinensischen Territoriums.",
+      "Drei weitere Palästinenser „wurden bei fünf Angriffen durch israelische Drohnen in der Nähe von Einrichtungen der UN-Agentur für palästinensische Flüchtlinge, UNRWA, im Süden derselben Stadt getötet, sagte die Zivilschutzbehörde."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "topic": "weltpolitik",
+   "title": "Afrika auf dem G20-Gipfel: Trumps Afrika-Diplomatie hinterlässt verbrannte Erde",
+   "summary": [
+    "Nigerias Präsident besucht als Gast den G20-Gipfel, trotz Wahlkampf und schwerer Massaker.",
+    "Das eigentliche G20-Mitglied Südafrika ist ausgeladen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-13T13:26:18+00:00",
+   "links": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/news/more-news/932140-g20-tinubus-us-visit-can-position-nigeria-for-foreign-investments-economist.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Afrika-auf-dem-G20-Gipfel/!6238088/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "url": "https://www.premiumtimesng.com/news/more-news/932140-g20-tinubus-us-visit-can-position-nigeria-for-foreign-investments-economist.html",
+     "title": "G20: Tinubus Besuch in den USA kann Nigeria für ausländische Investitionen positionieren – Ökonom",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "topic": "technologie",
+   "title": "Cyberangriffe auf Airlines: Mehr als eine halbe Million Kunden betroffen",
+   "summary": [
+    "Hacker erbeuten die Daten von mindestens 575.000 Kunden verschiedener Fluggesellschaften, darunter Ryanair und Wizz Air.",
+    "Beim Zahlungsdienstleister von Ryanair wurden Namen, Adressen und Buchungsnummern von rund 500.000 Menschen gestohlen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 2,
+   "published": "2026-12-13T11:55:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Cyberangriffe-auf-Airlines/!6238198/"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2050882/european-airlines-hit-by-major-data-breach"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/zahlungsdienstleister-gehackt-ryanair-datenpanne-betrifft-500-000-kunden-2612-216320.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Cyberangriffe-auf-Airlines/!6238198/",
+     "title": "",
+     "text": [
+      "Die Hintergründe sind noch unklar."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2050882/european-airlines-hit-by-major-data-breach",
+     "title": "Europäische Fluggesellschaften von schweren Datenschutzverletzungen betroffen",
+     "text": [
+      "• Über 575.000 betroffene Passagiere • Trump befiehlt Bundesbehörden, Cyber-Schwachstellen aufzuspüren • Die britische Atomenergiebehörde enthält Cyber-Vorfälle • Amazon sagt, dass die Rechenzentren der VAE trotz der Angriffe von LONDON auf Kurs sind: Die persönlichen Daten von mehr als 575.000 Passagieren wurden bei Cyberangriffen gestohlen, die am Freitag von den europäischen Billigfluggesellschaften Ryanair, Jet2 und Wizz Air gemeldet wurden, wobei sich der Hauptverstoß auf einen Drittanbieter konzentrierte Zahlungsprozessor.",
+      "Der in Irland ansässige Ryanair sagte, der Datendiebstahl beim in London ansässigen Zahlungsdienstleister APEXX beinhalte Passagiernamen, Kontaktdaten und Buchungsreferenzen, aber keine Zahlungsinformationen, was etwa 500.000 Passagieren entspricht."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "url": "https://www.golem.de/news/zahlungsdienstleister-gehackt-ryanair-datenpanne-betrifft-500-000-kunden-2612-216320.html",
+     "title": "Zahlungsdienstleister gehackt: Ryanair-Datenpanne betrifft 500.000 Kunden",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "topic": "weltpolitik",
+   "title": "Neues Gesetz verbietet es der japanischen Prinzessin, Kaiserin zu werden, was zu Protesten führt",
+   "summary": [
+    "Ein neues Gesetz hält Japans Thron nur für Männer und schließt das einzige Kind des Kaisers aus.",
+    "Bewunderer von Japans geliebter Prinzessin Aiko haben lange gehofft, dass die einzige Tochter von Kaiser Naruhito und Kaiserin Masako eines Tages Kaiserin wird."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-13T14:12:06+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss"
+    }
+   ],
+   "details": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+     "title": "",
+     "text": [
+      "Aber ein neues Gesetz verhindert das."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "url": "https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss",
+     "title": "Warum Japans rein männliche Nachfolgeregeln Proteste auslösen",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "topic": "weltpolitik",
+   "title": "Israels Eisenkot zur Untersuchung von fehlgeschlagenen Angriffen am 7. Oktober",
+   "summary": [
+    "Der neue Premierminister kämpfte für eine unabhängige Untersuchung, der sein Vorgänger Netanjahu widerstanden hatte.",
+    "Eisenkot, der geschworen hat, \"ein neues Kapitel für Israel zu schreiben\", sagte, die Öffentlichkeit \"verdient zu wissen, was vor, während und nach den Hamas-geführten Angriffen passiert ist\"."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-13T14:13:37+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks",
+     "title": "Israelischer Premierminister Eisenkot setzt Untersuchungskommission für Angriffe vom 7. Oktober ein",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "topic": "technologie",
+   "title": "Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab",
+   "summary": [
+    "Auch KI-Agenten können zu einer Runde Tetris oder Nethack schwer Nein sagen - wenn man ihnen dafür einen Admin-Key verspricht."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-13T15:00:00+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "title": "Forscher fanden heraus, dass Videospiele wie Tetris KI-Cyberangriffe behindern können",
+     "text": [
+      "Die Forscher identifizierten ein ungewöhnliches Werkzeug, das dazu beitragen könnte, die wachsende Bedrohung durch KI-gestützte Cyberangriffe zu bekämpfen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "topic": "weltpolitik",
+   "title": "\"Warum fehlt ihnen der Mut, neue Provinzen im Kabinett zu diskutieren?\": Bokhari von PPP tadelt Bundesminister",
+   "summary": [
+    "Er sagte auch, Asif hätte nicht \"seine Schwäche ausdrücken sollen\", indem er die PPP beschuldigte, die PML-N-geführte Regierung im Zentrum zu erpressen.",
+    "Er sagte, die Regierung sei bereit, die Angelegenheit durch Konsultation und Dialog zu lösen.",
+    "Zuvor hatte die PTI gesagt, dass die PPP sie für das Treffen angesprochen hatte."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T18:00:22+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2050978/why-do-they-lack-the-courage-to-discuss-new-provinces-in-cabinet-ppps-bokhari-rebukes-federal-ministers"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2050978/why-do-they-lack-the-courage-to-discuss-new-provinces-in-cabinet-ppps-bokhari-rebukes-federal-ministers",
+     "title": "",
+     "text": [
+      "PPP-Generalsekretär Nayyer Hussain Bokhari tadelte am Sonntag, ohne jemanden namentlich zu nennen, die Bundesminister wegen ihrer Erklärungen zur Schaffung neuer Provinzen und sagte, sie sollten die Angelegenheit lieber im Bundeskabinett diskutieren.",
+      "Bokhari sagte in einer Erklärung, dass, während seine Partei zu ihrer Vereinbarung mit der PML-N und Premierminister Shehbaz Sharif verpflichtet blieb, Bundesminister \"sollten verstehen, dass die derzeitige Regierung und ihre Ministerpositionen ihre Existenz der Unterstützung und Zusammenarbeit der PPP verdanken\"."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "topic": "weltpolitik",
+   "title": "Die USA rüsten sich für den G20-Gipfel in Miami, da sich globale Konflikte abzeichnen",
+   "summary": [
+    "Der ukrainische Präsident Wolodymyr Selenskyj ist ein bemerkenswerter Abwesender auf der Einladungsliste, wobei Trump den Reportern am Samstag sagte, dass der ukrainische Führer \"kein Mitglied der G20 ist\"."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T14:41:47+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 11,
+   "topic": "deutschland",
+   "title": "AfD-Regierung: Wie sich Vereine und Initiativen wappnen",
+   "summary": [
+    "Die AfD regiert nun in Sachsen-Anhalt.",
+    "Die AfD regiert und es gilt eine Haushaltssperre.",
+    "Für viele Vereine und Initiativen könnte das Folgen haben - sie bereiten sich auf mögliche Einschnitte vor und suchen nach neuen Wegen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-13T18:19:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-afd-landesregierung-vereine-initiativen-zivilgesellschaft-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/NGOs-in-Sachsen-Anhalt/!6234382/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/NGOs-in-Sachsen-Anhalt/!6234382/",
+     "title": "NGOs in Sachsen-Anhalt: Auf der Abschussliste",
+     "text": [
+      "Jugendhilfeträger in Magdeburg und Halle sind damit abhängig von denen, die sie angreifen."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "topic": "europa",
+   "title": "Großbritannien entwirft Vergeltungspläne gegen Argentinien wegen Falkland-Ölsanktionen",
+   "summary": [
+    "Die britische Regierung bereitet Vergeltungsmaßnahmen gegen Argentinien vor, als Reaktion auf die von Präsident Javier Milei angekündigten Sanktionen gegen Unternehmen, die an der Ölexploration auf dem Feld Sea Lion vor den Falklandinseln beteiligt sind, berichtete The Telegraph."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T02:10:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 13,
+   "topic": "deutschland",
+   "title": "Leipziger OB Jung als SPD-Co-Chef im Gespräch",
+   "summary": [
+    "Manuela Schwesig soll entscheiden, wer nach dem Abgang von Lars Klingbeil neben ihr Parteichef werden darf.",
+    "Bei der Suche nach einem zweiten SPD-Vorsitzenden an der Seite von Manuela Schwesig fällt der nächste Name: Für Leipzigs Oberbürgermeister Jung werben vor allem Kommunalpolitiker.",
+    "Gehandelt wird unter anderem Karl Lauterbach."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-13T14:59:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-burkhard-jung-leipzig-oberbuergermeister-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Wer-wird-SPD-Parteivorsitzender/!6238072/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Wer-wird-SPD-Parteivorsitzender/!6238072/",
+     "title": "Wer wird SPD-Parteivorsitzender?: Ihr linker, linker Platz ist frei",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "topic": "europa",
+   "title": "Frankreichs Grüne stimmen für Melenchon als Präsidenten",
+   "summary": [
+    "Der grüne Führer Marine Tondelier zieht sich aus dem Präsidentschaftsrennen zurück und wirft Unterstützung hinter Melenchon, um rechts zu besiegen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T16:47:06+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 15,
+   "topic": "europa",
+   "title": "Von Selenskyj zu Modi: Prinz William tritt als wichtiges diplomatisches Kapital für Großbritannien auf",
+   "summary": [
+    "William's erweiterte diplomatische Rolle ist Teil seiner Vorbereitung \"wenn wir also König William sehen, ist es kein großer Schock\", sagte Prescott.",
+    "Die Charm-Offensive William, 44, begann 2026 mit einem dreitägigen offiziellen Besuch in Saudi-Arabien, der von Beobachtern als Charm-Offensive bezeichnet wurde.",
+    "\"Das ist Teil der Rolle des Prinzen von Wales.\""
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T11:19:00+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2050961/from-zelensky-to-modi-prince-william-emerges-as-key-diplomatic-asset-for-britain"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2050961/from-zelensky-to-modi-prince-william-emerges-as-key-diplomatic-asset-for-britain",
+     "title": "",
+     "text": [
+      "Von der Begrüßung des ukrainischen Präsidenten Wolodymyr Selenskyj bis hin zu Beziehungen in Saudi-Arabien und dem Treffen mit dem indischen Führer Narendra Modi entwickelt sich Prinz William zu einer immer wichtigeren diplomatischen Figur für Großbritannien.",
+      "\"Es ist eine Freude, Präsident Selenskyj heute im Kensington Palace willkommen zu heißen\", schrieb der britische Thronfolger in den sozialen Medien neben einem Foto von sich selbst mit dem ukrainischen Führer am Montag.",
+      "Sehen Sie diesen Beitrag auf Instagram Es war das erste Mal, dass Selenskyj, ein regelmäßiger Gast von König Charles III, von William empfangen wurde, der unter seinem Titel als Prinz von Wales bekannt war.",
+      "Das Treffen wurde auf Antrag des ukrainischen Präsidenten und des britischen Außenministeriums organisiert."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "topic": "europa",
+   "title": "Auf der Mailänder Roadshow sucht die Privatisierungskommission Interesse am Outsourcing des internationalen Flughafens Islamabad",
+   "summary": [
+    "Im Juni 2024 hat die Regierung die Privatisierung zu ihrer wichtigsten Priorität gemacht und angeordnet, dass der internationale Flughafen Islamabad zuerst ausgelagert wird.",
+    "ISLAMABAD: Muhammad Ali, Berater des Premierministers und Vorsitzender der Privatisierungskommission, traf sich am Sonntag mit internationalen Flughafenbetreibern, um Interesse an der Auslagerung des internationalen Flughafens Islamabad zu wecken."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T10:58:53+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2050962/at-milan-roadshow-privatisation-commission-seeks-interest-in-outsourcing-of-islamabad-international-airport"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2050962/at-milan-roadshow-privatisation-commission-seeks-interest-in-outsourcing-of-islamabad-international-airport",
+     "title": "",
+     "text": [
+      "Laut einer Erklärung des Ministeriums für Privatisierung führte Ali eine hochrangige Delegation von Beamten der Privatisierungskommission, des Verteidigungsministeriums, der Pakistan Airports Authority (PAA) und der Asian Development Bank (ADB) auf einer Roadshow in Mailand, Italien, um die Auslagerung des Projekts zu fördern.",
+      "Die Erklärung fügte hinzu, dass die Delegation eine \"Serie von Einzelgesprächen\" mit internationalen Flughafenbetreibern abhielt und sie über das Projekt informierte und ihre Teilnahme an der \"anstehenden Wettbewerbsausschreibung\" ermutigte."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "topic": "sport",
+   "title": "Spinner Rocchiccioli Testsommer endet in Verletzung Herzschmerz",
+   "summary": [
+    "Ein fallen gelassener Fang beendet Corey Rocchicciolis Debüt-Testsommer, bei dem Australien zwei weitere Spinner anruft."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T09:11:48+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-13/cricket-rocchiccioli-injury-out-of-test-series/107494548"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 18,
+   "topic": "sport",
+   "title": "Quick Hits: Careys explodierende Fledermaus und Cummins 150",
+   "summary": [
+    "Alex Carey löscht seine Fledermaus, und ein entschlossener Pat Cummins beobachtet eine Marathon-Mahnwache, als Australien und Neuseeland in Perth ziehen.",
+    "Hier sind die Quick Hits vom fünften Tag."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T09:02:04+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-quick-hits/107494200"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 19,
+   "topic": "deutschland",
+   "title": "Handelsministerium, GIZ unterzeichnen Umsetzungsvereinbarung für technische Zusammenarbeit in der Textilindustrie",
+   "summary": [
+    "Das Projekt mit dem Titel „Circular Economy in the Textile Industry in Pakistan (C-Tex) wird in Partnerschaft zwischen den Regierungen Pakistans und Deutschlands durchgeführt.",
+    "Die GIZ ist seit 1961 in Pakistan tätig und seit über einem Jahrzehnt in der pakistanischen Textilindustrie tätig.",
+    "Die Vereinbarung wurde von Bundeshandelsminister Jawad Paul und der GIZ-Pakistan-Landesdirektorin Maria-Jose Poddey unterzeichnet."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T09:29:05+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2050954/commerce-ministry-giz-sign-implementation-agreement-for-technical-cooperation-in-textile-industry"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2050954/commerce-ministry-giz-sign-implementation-agreement-for-technical-cooperation-in-textile-industry",
+     "title": "",
+     "text": [
+      "ISLAMABAD: Das Handelsministerium und die Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH haben eine Umsetzungsvereinbarung für ein Projekt der technischen Zusammenarbeit in der pakistanischen Textilindustrie unterzeichnet.",
+      "Der Sondersekretär (Handel) Syed Hamid Ali, der Generaldirektor (Textil) Mudassar Raza Siddiqi und C-Tex Projektleiter Muhammad Ubaid waren ebenfalls anwesend."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "topic": "wirtschaft",
+   "title": "Bauernmarkt: Der Korb der Agrarexporte von SA ist immer noch reichhaltig, aber es gibt Raum für Wachstum",
+   "summary": [
+    "Südafrika hat bisher eine solide Performance im Jahr 2026 in Bezug auf die Agrarexporte."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T19:55:58+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-13-sas-basket-of-agricultural-exports-is-still-bountiful-but-theres-room-for-growth/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 21,
+   "topic": "technologie",
+   "title": "TechCrunch Mobility: Rivians große Autonomiewette beginnt sich auszuzahlen",
+   "summary": [
+    "Willkommen zurück bei TechCrunch Mobility, Ihrem Hub für die Zukunft des Transports und jetzt mehr denn je die Rolle, die KI dabei spielt."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T17:05:00+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 22,
+   "topic": "sport",
+   "title": "Australien und Neuseeland entstehen aus Perth gequetscht, aber ungeschlagen",
+   "summary": [
+    "Sowohl Australien als auch Neuseeland werden die Kosten für ein zermürbendes Unentschieden in Perth nach einem Spiel, das so viel versprochen hat, aber letztendlich verpufft ist, zählen müssen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T08:55:15+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-analysis/107494302"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 23,
+   "topic": "wirtschaft",
+   "title": "Irans Behörden trotzen, wie die Augen der USA die chinesischen Ölexporte drückten",
+   "summary": [
+    "China hat den Verbrauch gesenkt und von anderen Lieferanten gekauft, wird jedoch voraussichtlich die iranischen Einfuhren wieder aufnehmen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T15:41:55+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 24,
+   "topic": "technologie",
+   "title": "Es gibt mehr zu dem KI-Viking-Slop, der das Internet zirkuliert",
+   "summary": [
+    "Diese Videos spiegeln die von Viking inspirierten Bilder wider, die sich in rechtsextremen politischen Bewegungen aufhalten."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T16:00:00+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 25,
+   "topic": "wirtschaft",
+   "title": "Karatschis Nationalstadion wird nach dem Upgrade \"schöner\" als Lahores Gaddafi: PCB-Chef",
+   "summary": [
+    "Der PCB-Chef fügte hinzu, dass das Stadion für die PSL \"sehr wichtig\" sei.",
+    "Ich hoffe, dass Karachi ein Stadion bekommt, das besser und schöner ist als das in Lahore.",
+    "\"Bete, dass es passiert, so Gott will.\""
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T13:00:32+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2050953/karachis-national-stadium-to-be-more-beautiful-than-lahores-gaddafi-after-upgrade-pcb-chief"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2050953/karachis-national-stadium-to-be-more-beautiful-than-lahores-gaddafi-after-upgrade-pcb-chief",
+     "title": "",
+     "text": [
+      "Der Vorsitzende des Pakistan Cricket Board (PCB) Mohsin Naqvi hat behauptet, dass Karatschis Nationalstadion „schöner und mit moderneren Einrichtungen ausgestattet wäre als das Gaddafi-Stadion von Lahore, sobald es modernisiert wurde.",
+      "Laut einer PCB-Erklärung vom Sonntag machte er die Bemerkungen während eines Besuchs im Karachi-Stadion, um die Fortschritte beim Wiederaufbau des Veranstaltungsortes zu überprüfen.",
+      "Ein nächtliches Video zeigte, wie er mit Beamten sprach, während mehrere Bagger im Hintergrund operierten.",
+      "Naqvi inspizierte die laufenden Arbeiten im Stadion, offiziell als Nationalbank Cricket Arena bekannt, einschließlich des Abrisses seiner Gehege und Stände als Teil der Renovierung."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "topic": "sport",
+   "title": "Wie Kai von plötzlicher Lähmung zum Weltmeister-Schredder wurde",
+   "summary": [
+    "Notfall-scans zeigten eine Wirbelsäule Zustand so selten die ärzte, die Behandlung teen Kai Colless nicht erkennen.",
+    "Aber er ging von einem Krankenhausbett, das nicht in der Lage war, sich nur vier Monate später zu einem Weltmeister-Surfer zu bewegen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T03:08:16+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-13/kai-colless-para-surf-champion/107483446"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 27,
+   "topic": "wirtschaft",
+   "title": "Vor allem kleine Händler klagen über schwachen Advent",
+   "summary": [
+    "72 Prozent der befragten Händler sind mit dem Weihnachtsgeschäft unzufrieden.",
+    "Zwar bleiben die Ausgaben wohl stabil, doch vor allem kleineren Läden fehlen die Kunden."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T15:13:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/handel-weihnachten-weihnachtsgeschaeft-haendler-umsatz-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 28,
+   "topic": "technologie",
+   "title": "Brooklyns Pioneer Works sagt, es sei \"zutiefst leid\", Palantir Party zu veranstalten",
+   "summary": [
+    "Pioneer Works beschäftigt sich weiterhin mit den Folgen einer Urlaubsparty für Palantir."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-12T22:10:44+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 29,
+   "topic": "sport",
+   "title": "Cummins und Carey helfen Australiens Rettung gegen Neuseeland",
+   "summary": [
+    "Pat Cummins bricht seinen persönlichen Rekord für die längsten Test-Innings, als er sich mit Alex Carey für eine entscheidende Partnerschaft verbindet, um die Niederlage am fünften Tag in Perth abzuwenden."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T01:52:25+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 30,
+   "topic": "deutschland",
+   "title": "Krise der deutschen Skispringer: Am Material liegt's, am Sprungstil und die Talente fehlen",
+   "summary": [
+    "Das Skisprung-Team des neuen Männer-Bundestrainers Andreas Mitter ist mit großen Erwartungen in die Saison gestartet."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T15:59:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Krise-der-deutschen-Skispringer/!6238075/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Krise-der-deutschen-Skispringer/!6238075/",
+     "title": "",
+     "text": [
+      "Doch Erfolge fehlen völlig."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "topic": "technologie",
+   "title": "Google hat möglicherweise seine Arbeit mit dem Datenlabeling-Startup Mercor unterbrochen",
+   "summary": [
+    "Die Nachrichten haben angeblich nichts mit Vorwürfen über Mercors Geschäft in China zu tun."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-12T20:50:56+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 32,
+   "topic": "europa",
+   "title": "Vertagter EU-Gipfel: Nichts mit Warten aufs Christkind",
+   "summary": [
+    "Trotz Sondertreffen und Verhandlungen im Hintergrund einigt sich die EU nicht auf ein mehrjähriges Budget.",
+    "Der Termin für den Showdown ist geplatzt."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T15:04:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Vertagter-EU-Gipfel/!6238107/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 33,
+   "topic": "sport",
+   "title": "Matildas-Ass glänzt für Chelsea in der Women's Super League",
+   "summary": [
+    "Ellie Carpenter zeigt weiterhin, warum sie mit einer brillanten Leistung beim 5:1-Sieg von Chelsea gegen die London City Lionessen zu den führenden Fußballern Australiens gehört."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T01:50:46+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-13/football-womens-super-league-chelsea-ellie-carpenter-london-city/107494004"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 34,
+   "topic": "deutschland",
+   "title": "Neuer Fahrplan der Deutschen Bahn: Mehr Sprinter-Linien zwischen Nord und Süd",
+   "summary": [
+    "Die Bahn baut ihren Fernverkehr aus, leidet aber weiter unter ihrem maroden Schienennetz.",
+    "Die Fernzüge sind derzeit so unpünktlich wie noch nie."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T14:51:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Neuer-Fahrplan-der-Deutschen-Bahn/!6238274/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 35,
+   "topic": "technologie",
+   "title": "Besessen von Spotify Wrapped? Treffen Sie die Copycats",
+   "summary": [
+    "Sobald Sie fertig sind, über Spotify Wrapped 2026 und diesen mysteriösen Audio-Zwilling von Ihnen, hier sind andere Nachahmer zu überprüfen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-12T20:00:00+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 36,
+   "topic": "deutschland",
+   "title": "Borussia Mönchengladbach: Einer, an dem es nicht liegt",
+   "summary": [
+    "Beim 2:2 gegen Frankfurt gelang dem 17-Jährigen ein Traumtor.",
+    "Wael Mohya ist beinah der Einzige, der bei Borussia Mönchengladbach für Hoffnung sorgt."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T14:51:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Borussia-Moenchengladbach/!6238214/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 37,
+   "topic": "gesundheit",
+   "title": "2 Karachi-Polizisten verhaftet, 3 wegen des Mordes an Junk-Dealern befragt, angeblich weil sie sich weigerten, Erpressung zu bezahlen",
+   "summary": [
+    "Er sagte, die fünf polizisten, von aziz bhatti polizei, sollen den ort des vorfalls auf motorrädern erreicht haben.",
+    "Nach dem Vorfall wurden zwei Polizisten verhaftet und drei verhört, sagte der stellvertretende Generalinspekteur Irfan Ali Baloch.",
+    "Er wies die West DIG an, eine transparente und umfassende Untersuchung durchzuführen, hieß es in einer Erklärung der Polizei."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T15:39:33+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2050974/2-karachi-cops-arrested-3-questioned-over-junk-dealers-killing-allegedly-for-refusing-to-pay-extortion"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2050974/2-karachi-cops-arrested-3-questioned-over-junk-dealers-killing-allegedly-for-refusing-to-pay-extortion",
+     "title": "",
+     "text": [
+      "KARACHI: Ein Junk-Dealer wurde erschossen und ein anderer wurde verletzt, nachdem sie beschossen wurden, angeblich von Polizisten, die Erpressung forderten, in der Nähe von Karachis Federal B Area in der Nähe des Yasinabad-Flussbettes am Sonntag, sagte ein Beamter zu Dawn.",
+      "\"Die beiden Schrotthändler haben angeblich Kupferdrähte im Flussbett abgefackelt, und die Polizisten haben angeblich Erpressung von ihnen verlangt\", sagte die DIG.",
+      "\"Die Weigerung der Müllhändler, Erpressung zu bezahlen, soll zu einem Streit geführt haben, und die Bullen werden beschuldigt, auf das Schießen zurückgegriffen zu haben.\"",
+      "Einer der Müllhändler wurde erschossen und die anderen erlitten Verletzungen, fügte er hinzu.",
+      "Die Polizisten seien inzwischen geflohen, fügte er hinzu.",
+      "Die Leiche und die Verletzten wurden in das Abbasi Shaheed Hospital verlegt."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "topic": "sport",
+   "title": "Tszyus Boxzukunft wurde nach einem weiteren brutalen Knockout im Titelkampf erneut in Frage gestellt",
+   "summary": [
+    "Tim Tszyu Cops ein weiteres verheerendes Knockout, auf die Leinwand geschickt dreimal in seinem Mittelgewicht Weltmeisterkampf gegen amerikanische Veteran Erislandy Lara."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T00:46:41+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 39,
+   "topic": "deutschland",
+   "title": "Siegmund, Merz, Söder: Ein Kotzstrahl ins offene Grab",
+   "summary": [
+    "Diese Woche: Ein pensionsnaher Lehrer, die zukünftige Verkäuferin der AfD-Landesregierung und ein Raumbeduftungsexperte."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T14:42:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Siegmund-Merz-Soeder/!6238252/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 40,
+   "topic": "wirtschaft",
+   "title": "NNPC sichert sich NERC-Lizenz für 500 MW Abuja-Kraftwerk",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T14:21:10+00:00",
+   "links": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/business/business-news/932150-nnpc-secures-nerc-licence-for-500mw-abuja-power-plant.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 41,
+   "topic": "gesundheit",
+   "title": "Indonesien Militärhubschrauberabsturz tötet sechs, verletzt einen anderen",
+   "summary": [
+    "Ein indonesischer Militärhubschrauber stürzte am Sonntag während einer Übung auf Java ab, tötete sechs Menschen und verletzte einen anderen, sagte die Armee.",
+    "Im April stürzte ein gecharterter Hubschrauber im dichten Wald auf Borneo ab und tötete alle acht Menschen an Bord.",
+    "Der Hubschrauber trug sieben Militärangehörige, als er am Sonntagnachmittag in einem hügeligen Gebiet von Bandung, West Java, abstürzte."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T13:41:49+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2050968/indonesia-military-helicopter-crash-kills-six-injures-another"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2050968/indonesia-military-helicopter-crash-kills-six-injures-another",
+     "title": "",
+     "text": [
+      "\"Von sieben Mitarbeitern im Hubschrauber wurden sechs für tot erklärt ... und eine Person wurde verletzt und ins Krankenhaus gebracht\", sagte Armeesprecherin Donny Pramono in einer Erklärung.",
+      "\"Die Ursache des Unfalls wird durch eine Untersuchung gemäß den Vorschriften weiter untersucht.\"",
+      "Fernsehaufnahmen zeigten, wie das Flugzeug in Flammen stand und dicker schwarzer Rauch aus dem Wrack schwebte.",
+      "Indonesien, ein riesiges südostasiatisches Archipel, ist stark auf den Luftverkehr angewiesen, um seine Tausenden von Inseln zu verbinden.",
+      "Das Land hat eine schlechte Flugsicherheitsbilanz, mit mehreren tödlichen Unfällen in den letzten Jahren."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "topic": "wirtschaft",
+   "title": "Kanada und Indien stimmen zu, die meisten Zölle zu senken oder zu beseitigen: Carney",
+   "summary": [
+    "\"Ich bin sprachlos, wie glücklich ich bin, ihn zu sehen\", sagte der 30-Jährige.",
+    "Die beiden Seiten haben \"erfolgreich die Entschlossenheit übersetzt, die wir letztes Jahr gemacht haben\", um ihre Beziehung wieder aufzubauen, sagte Modi.",
+    "\"Es war beunruhigend und schockierend\" für Carney, Modi in Kanada willkommen zu heißen, sagte Inderjeet Singh Gosal von Sikhs for Justice, einer separatistischen Gruppe."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T05:32:31+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2050935/canada-india-agree-to-slash-or-eliminate-most-tariffs-carney"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2050935/canada-india-agree-to-slash-or-eliminate-most-tariffs-carney",
+     "title": "",
+     "text": [
+      "Kanada und Indien haben eine Vereinbarung getroffen, die die Zölle auf mehr als 95 Prozent des Handels senken oder beseitigen würde, sagte Premierminister Mark Carney am Samstag, als er seinen Amtskollegen Narendra Modi als Teil von Ottawas Vorstoß zur Verringerung seiner wirtschaftlichen Abhängigkeit von den Vereinigten Staaten empfing.",
+      "Die Staats- und Regierungschefs haben nicht sofort Einzelheiten des Abkommens veröffentlicht, von dem Modi sagte, dass es \"einen historischen Meilenstein in unseren Wirtschaftsbeziehungen\" darstellt, der Bereiche wie Energie, Verteidigung und Investitionen umfasst.",
+      "Das Abkommen würde die Zölle auf mehr als 95 Prozent des Handels \"reduziert oder eliminiert\" sehen, sagte Carney und nannte es für sein Land entscheidend."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 43,
+   "topic": "sport",
+   "title": "Big Bash Saison startet in Indien als Scorchers Down Renegades",
+   "summary": [
+    "Die BBL-Saison beginnt in Indien, als die Scorchers einen wackeligen Start in die Renegaden überwinden."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-12T20:32:03+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-13/bbl-season-starts-in-india-with-scorchers-beating-renegades/107493784"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 44,
+   "topic": "deutschland",
+   "title": "\"Sehr unangenehme Zeiten\", die auf CDU zukommen",
+   "summary": [
+    "Politikwissenschaftler Oliver Lembcke sieht nach der Ministerpräsidentenwahl in Sachsen-Anhalt eine Zäsur der demokratischen Kultur.",
+    "Vor allem die CDU gerate in die Defensive."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T06:09:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/koalition-sachsen-anhalt-merz-schwesig-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 45,
+   "topic": "technologie",
+   "title": "CM Bugti sagt, dass die Regierung darauf abzielt, Bildung und Gesundheit zu stärken, um das Vertrauen unter der belutschischen Jugend wiederherzustellen",
+   "summary": [
+    "Das kann also in keinem politischen Gespräch angesprochen werden.",
+    "\"Es ist ein sehr schwieriger Krieg, aber wir müssen das als Nation verstehen.\"",
+    "Belutschistans Regierungschef Sarfraz Bugti betonte, die Provinzregierung wolle Bildung, Gesundheit und Verdienste in Belutschistan stärken, um das Vertrauen der Jugend der Provinz wiederherzustellen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T11:05:20+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2050956/cm-bugti-says-govt-aiming-to-strengthen-education-health-to-restore-trust-among-balochistans-youth"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2050956/cm-bugti-says-govt-aiming-to-strengthen-education-health-to-restore-trust-among-balochistans-youth",
+     "title": "",
+     "text": [
+      "Er machte die Bemerkungen in einem Interview mit dem staatlichen Sender Pakistan TV, das am Samstag veröffentlicht wurde.",
+      "Auf die Frage nach den Schritten, die die Provinzregierung für die Erhebung der Provinz unternehme, vertrat der Premierminister die Auffassung, dass sich das „Sicherheitsparadigma und das Entwicklungsparadigma in Belutschistan parallel bewegen müssten.",
+      "CM Bugti behauptete, dass die Jugend der Provinz an den Universitäten durch Inhalte in den sozialen Medien \"radikalisiert\" werde, wo die Menschen \"versuchten, sie vom Staat zu trennen\".",
+      "Er stellte fest, dass die Lösung darin bestehe, das Vertrauen der Jugend wiederherzustellen, zu dem sich die Provinzregierung weiterhin verpflichtet habe - sei es in Bildung, Gesundheit oder Antikorruptionsmaßnahmen."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 46,
+   "topic": "gesundheit",
+   "title": "Aktuelle Pressemitteilungen des ZDF",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T18:27:10+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://presseportal.zdf.de/pressemitteilungen/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 47,
+   "topic": "wirtschaft",
+   "title": "Dollarknappheit bleibt trotz höherer Zuflüsse bestehen",
+   "summary": [
+    "Importeure sagen, dass Banken mehr als die angegebenen Preise verlangen.",
+    "Der Mangel kostet Importeure Re1-Rs3 pro Dollar, während die Banken sagten, sie kauften auch Dollar von den Sendern zu höheren Preisen.",
+    "Experten sagten, dass Banken immer noch aggressiv um Dollar konkurrieren."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T02:41:50+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2050878/dollar-shortage-persists-despite-higher-inflows"
+    }
+   ],
+   "details": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "url": "https://www.dawn.com/news/2050878/dollar-shortage-persists-despite-higher-inflows",
+     "title": "",
+     "text": [
+      "KARACHI: Obwohl die Überweisungszuflüsse im 5MFY27 über 14 Prozent höher sind, ist der Interbanken-Währungsmarkt seit über einem Monat mit einer ernsthaften Dollarknappheit konfrontiert, und Importeure kaufen laut Marktquellen Dollar zu Preisen, die höher sind als die angekündigten Preise.",
+      "\"Importeure sind gezwungen, aufgrund eines Mangels an Greenbacks auf dem Markt bis zu Rs3 pro Dollar mehr als den angekündigten Kurs zu zahlen\", sagte Atif Ahmed, ein Devisenhändler auf dem Interbankenmarkt.",
+      "Er sagte, die Banken zahlten auch höhere Preise, um Dollar von den Sendern anzuziehen, was bedeutet, dass der tatsächliche Wechselkurs sich von dem unterscheidet, was offiziell gezeigt wurde."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 48,
+   "topic": "wirtschaft",
+   "title": "Wie die Abnehmspritze den Lebensmittelmarkt verändern könnte",
+   "summary": [
+    "Weniger Snacks, kleinere Portionen und mehr Protein: Wie der ausbleibende Appetit die Auswahl der Lebensmittel beeinflusst und wie Hersteller auf neue Ansprüche reagieren."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T12:09:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/abnehmspritze-abnehmen-einfluss-lebensmittel-industrie-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 49,
+   "topic": "kultur",
+   "title": "\"Unser Jollof ist der Beste, aber Nigerianer schlagen uns beim Filmemachen\" - Ghanas Präsident Mahama",
+   "summary": [
+    "John Mahama lobte Nollywoods Kreativität und sagte, Ghana habe viel von Nigeria zu lernen, da es seine Filmindustrie stärken wolle."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T14:06:21+00:00",
+   "links": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/932146-our-jollof-is-best-but-nigerians-beat-us-in-filmmaking-ghanaian-president-mahama.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 50,
+   "topic": "europa",
+   "title": "Klimapolitik der EU: Keine Einigung bei Reform des Emissionshandels",
+   "summary": [
+    "Die EU-Staaten vertagen eine Entscheidung auf 2027.",
+    "Im Streit um die Rechte für den Ausstoß von Treibhausgasen macht die Industrie zunehmend Druck."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T09:55:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Klimapolitik-der-EU/!6238086/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 51,
+   "topic": "wissenschaft",
+   "title": "Weniger Formulare, mehr Vertrauen in den Staat?",
+   "summary": [
+    "Wie der Bürokratieabbau gelingt - und was die 2027 kommende App d-you damit zu tun hat.",
+    "Formulare, Logins, Postfächer: Beim Amt sind wir oft Projektmanager."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T08:00:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wissen/buerokratie-digitalisierung-terrax-nano-lena-sophie-mueller-kolumne-100.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/wissen/buerokratie-digitalisierung-terrax-nano-lena-sophie-mueller-kolumne-100.html",
+     "title": "",
+     "text": [
+      "Das kostet Vertrauen."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 52,
+   "topic": "kultur",
+   "title": "Brasiliens Freizügigkeit hat Grenzen",
+   "summary": [
+    "Der Po als Nationalheiligtum, Flirten als Alltagskunst: In Brasilien ist Schönheit ein Muss.",
+    "Doch hinter dem Glanz steht eine Gesellschaft, in der Frauen oft wenig zu sagen haben."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-13T11:47:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/panorama/brasilien-liebe-sex-patriarchat-schoenheit-freiheit-kontrolle-femizide-100.html"
+    }
+   ],
+   "details": []
+  }
+ ],
+ "sources": [
+  {
+   "name": "ZDFheute",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "taz",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Genossenschaft",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Golem",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "privat",
+   "ok": true,
+   "items": 39,
+   "reason": ""
+  },
+  {
+   "name": "Euronews",
+   "country": "Frankreich",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Carbon Brief",
+   "country": "Großbritannien",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 12,
+   "reason": ""
+  },
+  {
+   "name": "NPR",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "TechCrunch",
+   "country": "USA",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 20,
+   "reason": ""
+  },
+  {
+   "name": "Al Jazeera",
+   "country": "Katar",
+   "language": "en",
+   "ownership": "staatlich finanziert",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "MercoPress",
+   "country": "Uruguay",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Daily Maverick",
+   "country": "Südafrika",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Dawn",
+   "country": "Pakistan",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 29,
+   "reason": ""
+  },
+  {
+   "name": "ABC News Australia",
+   "country": "Australien",
+   "language": "en",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "Deutsches Ärzteblatt",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Verbandsverlag",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "KFF Health News",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Premium Times",
+   "country": "Nigeria",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 15,
+   "reason": ""
+  }
+ ],
+ "markets": {
+  "available": true,
+  "source": "Yahoo Finance, Kurse verzögert und ohne Gewähr",
+  "as_of": "2026-12-13",
+  "summary": "Gemischtes Bild: 3 von 7 Indizes im Plus. Stärkster Markt: Nasdaq 100 (+1,3 %), schwächster: Nikkei 225 (−3,8 %).",
+  "groups": [
+   {
+    "label": "Aktienindizes",
+    "items": [
+     {
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 25315.599609,
+      "date": "2026-12-11",
+      "change_1d": -1.13,
+      "change_1w": -2.32,
+      "change_1m": -5.44,
+      "change_ytd": 3.37,
+      "change_1y": 4.2,
+      "from_high": -5.4,
+      "from_low": 13.5,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 1.1,
+      "spark": [
+       25575.0,
+       25579.0,
+       25411.0,
+       25267.0,
+       25409.0,
+       25374.0,
+       25399.0,
+       25199.0,
+       24939.0,
+       25231.0,
+       25254.0,
+       25449.0,
+       25104.0,
+       24807.0,
+       25087.0,
+       25278.0,
+       25260.0,
+       25299.0,
+       25383.0,
+       25623.0,
+       25320.0,
+       25304.0,
+       25645.0,
+       25372.0,
+       25182.0,
+       25411.0,
+       25591.0,
+       25704.0,
+       26040.0,
+       25818.0,
+       25981.0,
+       25865.0,
+       26438.0,
+       26325.0,
+       25820.0,
+       26267.0,
+       26347.0,
+       26663.0,
+       26772.0,
+       26750.0,
+       26599.0,
+       26045.0,
+       25736.0,
+       25464.0,
+       24803.0,
+       25337.0,
+       25018.0,
+       24702.0,
+       25216.0,
+       25441.0,
+       25374.0,
+       25559.0,
+       25801.0,
+       25813.0,
+       25917.0,
+       25799.0,
+       25759.0,
+       25975.0,
+       25605.0,
+       25316.0
+      ]
+     },
+     {
+      "symbol": "^MDAXI",
+      "name": "MDAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 30329.560547,
+      "date": "2026-12-11",
+      "change_1d": 0.03,
+      "change_1w": -0.71,
+      "change_1m": -1.71,
+      "change_ytd": -0.94,
+      "change_1y": 1.37,
+      "from_high": -9.1,
+      "from_low": 9.7,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.0,
+      "spark": [
+       31242.0,
+       31530.0,
+       31216.0,
+       30783.0,
+       31031.0,
+       30896.0,
+       30883.0,
+       30843.0,
+       30251.0,
+       30450.0,
+       30427.0,
+       30543.0,
+       30112.0,
+       29507.0,
+       29990.0,
+       30104.0,
+       30020.0,
+       30050.0,
+       30216.0,
+       30657.0,
+       30513.0,
+       30392.0,
+       30651.0,
+       30086.0,
+       29876.0,
+       30288.0,
+       30495.0,
+       30425.0,
+       30799.0,
+       30472.0,
+       30855.0,
+       30743.0,
+       31178.0,
+       30892.0,
+       30642.0,
+       31073.0,
+       31034.0,
+       31075.0,
+       30858.0,
+       30700.0,
+       30528.0,
+       30147.0,
+       29879.0,
+       29505.0,
+       28740.0,
+       29296.0,
+       28792.0,
+       28595.0,
+       29264.0,
+       29706.0,
+       29677.0,
+       29994.0,
+       30312.0,
+       30436.0,
+       30545.0,
+       30394.0,
+       30132.0,
+       30622.0,
+       30320.0,
+       30330.0
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Euro Stoxx 50",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 6075.430176,
+      "date": "2026-12-11",
+      "change_1d": -0.74,
+      "change_1w": -2.03,
+      "change_1m": -5.06,
+      "change_ytd": 4.82,
+      "change_1y": 5.59,
+      "from_high": -7.3,
+      "from_low": 10.4,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.7,
+      "spark": [
+       6318.2,
+       6324.7,
+       6299.8,
+       6272.5,
+       6302.8,
+       6301.3,
+       6320.3,
+       6269.0,
+       6175.5,
+       6238.5,
+       6242.1,
+       6272.2,
+       6180.3,
+       6126.7,
+       6173.4,
+       6201.2,
+       6167.0,
+       6190.4,
+       6168.3,
+       6204.2,
+       6144.8,
+       6121.7,
+       6207.5,
+       6087.0,
+       6068.2,
+       6116.2,
+       6164.7,
+       6167.8,
+       6207.1,
+       6131.3,
+       6176.1,
+       6144.6,
+       6265.7,
+       6231.5,
+       6170.5,
+       6290.5,
+       6327.9,
+       6393.4,
+       6399.0,
+       6386.9,
+       6348.4,
+       6212.1,
+       6154.4,
+       6113.9,
+       5942.0,
+       6074.5,
+       6003.8,
+       5894.5,
+       6014.7,
+       6089.2,
+       6092.1,
+       6137.4,
+       6210.6,
+       6221.0,
+       6201.5,
+       6188.4,
+       6173.9,
+       6210.3,
+       6121.0,
+       6075.4
+      ]
+     },
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 7066.169922,
+      "date": "2026-12-11",
+      "change_1d": 0.28,
+      "change_1w": -3.16,
+      "change_1m": -7.26,
+      "change_ytd": 3.22,
+      "change_1y": 3.5,
+      "from_high": -9.6,
+      "from_low": 11.4,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.2,
+      "spark": [
+       7650.5,
+       7764.7,
+       7764.6,
+       7706.0,
+       7704.1,
+       7743.4,
+       7683.7,
+       7670.8,
+       7651.5,
+       7666.5,
+       7722.7,
+       7774.0,
+       7818.9,
+       7801.8,
+       7765.4,
+       7811.5,
+       7807.2,
+       7805.5,
+       7718.9,
+       7744.1,
+       7659.4,
+       7690.7,
+       7712.6,
+       7757.2,
+       7663.4,
+       7623.7,
+       7676.8,
+       7722.6,
+       7744.0,
+       7720.4,
+       7580.1,
+       7541.4,
+       7568.9,
+       7688.6,
+       7353.7,
+       7376.9,
+       7549.9,
+       7520.9,
+       7619.4,
+       7592.4,
+       7561.7,
+       7416.6,
+       7340.5,
+       7323.6,
+       7175.8,
+       6910.4,
+       7237.2,
+       7201.1,
+       7182.8,
+       7297.5,
+       7344.7,
+       7404.2,
+       7401.3,
+       7406.0,
+       7297.1,
+       7222.5,
+       7257.1,
+       7258.1,
+       7046.6,
+       7066.2
+      ]
+     },
+     {
+      "symbol": "^NDX",
+      "name": "Nasdaq 100",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 26312.849609,
+      "date": "2026-12-11",
+      "change_1d": 1.28,
+      "change_1w": -2.17,
+      "change_1m": -7.27,
+      "change_ytd": 4.21,
+      "change_1y": 4.43,
+      "from_high": -15.7,
+      "from_low": 14.6,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.6,
+      "spark": [
+       29644.0,
+       30482.0,
+       30732.0,
+       30470.0,
+       30479.0,
+       30608.0,
+       30277.0,
+       30339.0,
+       30408.0,
+       30502.0,
+       30808.0,
+       31076.0,
+       31224.0,
+       31160.0,
+       30726.0,
+       30883.0,
+       30665.0,
+       30569.0,
+       29951.0,
+       29936.0,
+       29188.0,
+       29529.0,
+       29490.0,
+       29823.0,
+       28959.0,
+       28958.0,
+       29273.0,
+       29651.0,
+       29813.0,
+       29403.0,
+       28385.0,
+       27990.0,
+       28180.0,
+       28437.0,
+       26630.0,
+       26990.0,
+       27908.0,
+       27741.0,
+       28374.0,
+       28289.0,
+       27944.0,
+       27197.0,
+       27002.0,
+       27116.0,
+       26517.0,
+       25029.0,
+       26746.0,
+       26214.0,
+       26047.0,
+       26726.0,
+       27065.0,
+       27524.0,
+       27368.0,
+       27611.0,
+       26895.0,
+       26454.0,
+       26691.0,
+       26852.0,
+       25980.0,
+       26313.0
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 57564.609375,
+      "date": "2026-12-11",
+      "change_1d": -3.76,
+      "change_1w": -3.97,
+      "change_1m": -6.01,
+      "change_ytd": 14.35,
+      "change_1y": 14.79,
+      "from_high": -20.5,
+      "from_low": 17.5,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 1.9,
+      "spark": [
+       64011.0,
+       63493.0,
+       63484.0,
+       63923.0,
+       64136.0,
+       65019.0,
+       65514.0,
+       66364.0,
+       65878.0,
+       65481.0,
+       66754.0,
+       68957.0,
+       68309.0,
+       69947.0,
+       70684.0,
+       70036.0,
+       69042.0,
+       69031.0,
+       67778.0,
+       67744.0,
+       64426.0,
+       65324.0,
+       64917.0,
+       64075.0,
+       64621.0,
+       62908.0,
+       62693.0,
+       62190.0,
+       63268.0,
+       63954.0,
+       64659.0,
+       63290.0,
+       63082.0,
+       62189.0,
+       61078.0,
+       57435.0,
+       58776.0,
+       60460.0,
+       61249.0,
+       60819.0,
+       61142.0,
+       59662.0,
+       58860.0,
+       59024.0,
+       59444.0,
+       56437.0,
+       58645.0,
+       57012.0,
+       57499.0,
+       58711.0,
+       60071.0,
+       60356.0,
+       60633.0,
+       61610.0,
+       59945.0,
+       59623.0,
+       60012.0,
+       59355.0,
+       59814.0,
+       57565.0
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 22227.410156,
+      "date": "2026-12-11",
+      "change_1d": -0.88,
+      "change_1w": -0.2,
+      "change_1m": -7.42,
+      "change_ytd": -13.28,
+      "change_1y": -12.94,
+      "from_high": -20.5,
+      "from_low": 1.2,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.8,
+      "spark": [
+       24604.0,
+       24751.0,
+       25043.0,
+       25088.0,
+       24834.0,
+       24761.0,
+       24510.0,
+       24643.0,
+       24524.0,
+       24613.0,
+       23972.0,
+       24040.0,
+       24281.0,
+       24130.0,
+       23786.0,
+       24211.0,
+       24271.0,
+       24345.0,
+       24314.0,
+       24063.0,
+       24187.0,
+       23868.0,
+       23652.0,
+       22935.0,
+       23093.0,
+       23212.0,
+       23041.0,
+       23095.0,
+       22959.0,
+       23294.0,
+       23393.0,
+       23526.0,
+       23920.0,
+       24797.0,
+       24482.0,
+       24449.0,
+       24557.0,
+       24316.0,
+       24009.0,
+       23638.0,
+       23754.0,
+       23508.0,
+       23295.0,
+       22842.0,
+       22411.0,
+       22384.0,
+       22220.0,
+       21966.0,
+       22227.0,
+       22695.0,
+       22902.0,
+       22801.0,
+       22663.0,
+       22537.0,
+       22273.0,
+       22352.0,
+       22553.0,
+       22443.0,
+       22424.0,
+       22227.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Devisen, Rohstoffe, Zinsen & Krypto",
+    "items": [
+     {
+      "symbol": "EURUSD=X",
+      "name": "Euro in US-Dollar",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 4,
+      "price": 1.076195,
+      "date": "2026-12-11",
+      "change_1d": -1.19,
+      "change_1w": -0.47,
+      "change_1m": -3.0,
+      "change_ytd": -8.39,
+      "change_1y": -8.03,
+      "from_high": -10.4,
+      "from_low": 0.0,
+      "new_high": false,
+      "new_low": true,
+      "trend": "Abwärtstrend",
+      "unusual": 3.6,
+      "spark": [
+       1.148,
+       1.1465,
+       1.1448,
+       1.1382,
+       1.1375,
+       1.1378,
+       1.1373,
+       1.1341,
+       1.1327,
+       1.125,
+       1.1255,
+       1.1217,
+       1.1254,
+       1.1201,
+       1.1213,
+       1.1205,
+       1.116,
+       1.1204,
+       1.1195,
+       1.1213,
+       1.1225,
+       1.1216,
+       1.1227,
+       1.1235,
+       1.1221,
+       1.1218,
+       1.1174,
+       1.113,
+       1.1156,
+       1.1183,
+       1.1157,
+       1.1192,
+       1.1207,
+       1.1235,
+       1.1228,
+       1.1147,
+       1.1222,
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0822,
+       1.0871,
+       1.0866,
+       1.0892,
+       1.0762
+      ]
+     },
+     {
+      "symbol": "GC=F",
+      "name": "Gold (Feinunze)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 3743.699951,
+      "date": "2026-12-11",
+      "change_1d": -0.06,
+      "change_1w": -1.05,
+      "change_1m": -6.42,
+      "change_ytd": -13.76,
+      "change_1y": -13.64,
+      "from_high": -29.6,
+      "from_low": 6.5,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.0,
+      "spark": [
+       4424.9,
+       4383.9,
+       4376.4,
+       4318.4,
+       4298.0,
+       4321.2,
+       4168.4,
+       4179.7,
+       4186.7,
+       4202.3,
+       4162.3,
+       4156.8,
+       4187.1,
+       4140.7,
+       4157.0,
+       4216.3,
+       4190.6,
+       4177.3,
+       4107.9,
+       4170.1,
+       4181.1,
+       4160.1,
+       4142.6,
+       4150.0,
+       4060.4,
+       4007.9,
+       4038.4,
+       4074.6,
+       4051.6,
+       4031.4,
+       3898.9,
+       3969.6,
+       3940.4,
+       4073.0,
+       4113.5,
+       4074.9,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.9,
+       3685.5,
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3784.8,
+       3797.1,
+       3801.8,
+       3745.8,
+       3743.7
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent-Öl (Barrel)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 83.040001,
+      "date": "2026-12-11",
+      "change_1d": -7.92,
+      "change_1w": -9.37,
+      "change_1m": -10.48,
+      "change_ytd": 36.47,
+      "change_1y": 37.12,
+      "from_high": -29.8,
+      "from_low": 40.9,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 2.7,
+      "spark": [
+       103.87,
+       100.34,
+       99.25,
+       103.08,
+       106.6,
+       104.32,
+       105.28,
+       102.59,
+       103.53,
+       102.31,
+       102.25,
+       100.32,
+       100.58,
+       100.2,
+       104.28,
+       104.72,
+       106.65,
+       105.69,
+       106.06,
+       105.92,
+       109.86,
+       109.55,
+       108.79,
+       108.82,
+       113.17,
+       116.72,
+       115.81,
+       113.88,
+       115.32,
+       114.88,
+       117.64,
+       104.77,
+       103.6,
+       94.62,
+       98.29,
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       83.04
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "US-Anleihe 10 Jahre (Rendite)",
+      "kind": "yield",
+      "unit": "%",
+      "decimals": 2,
+      "price": 4.883,
+      "date": "2026-12-11",
+      "change_1d": -0.05,
+      "change_1w": -0.14,
+      "change_1m": -0.12,
+      "change_ytd": 0.72,
+      "change_1y": 0.74,
+      "from_high": -8.1,
+      "from_low": 23.2,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": null,
+      "spark": [
+       4.998,
+       4.963,
+       4.968,
+       5.114,
+       5.162,
+       5.184,
+       5.24,
+       5.255,
+       5.293,
+       5.237,
+       5.277,
+       5.311,
+       5.269,
+       5.277,
+       5.231,
+       5.244,
+       5.24,
+       5.217,
+       5.19,
+       5.089,
+       5.098,
+       5.136,
+       5.117,
+       5.146,
+       4.953,
+       4.988,
+       4.986,
+       4.993,
+       5.045,
+       4.989,
+       4.929,
+       4.894,
+       4.952,
+       4.894,
+       4.837,
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883
+      ]
+     },
+     {
+      "symbol": "BTC-EUR",
+      "name": "Bitcoin",
+      "kind": "price",
+      "unit": "€",
+      "decimals": 0,
+      "price": 44521.921875,
+      "date": "2026-12-13",
+      "change_1d": 0.84,
+      "change_1w": 2.28,
+      "change_1m": -20.13,
+      "change_ytd": -40.31,
+      "change_1y": -42.13,
+      "from_high": -42.1,
+      "from_low": 12.1,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.3,
+      "spark": [
+       73258.0,
+       72517.0,
+       72413.0,
+       73057.0,
+       72995.0,
+       73882.0,
+       74784.0,
+       72463.0,
+       72376.0,
+       72109.0,
+       71341.0,
+       71603.0,
+       72624.0,
+       72849.0,
+       69551.0,
+       68899.0,
+       69141.0,
+       70136.0,
+       68504.0,
+       69016.0,
+       71568.0,
+       67637.0,
+       67956.0,
+       67957.0,
+       66908.0,
+       67030.0,
+       66007.0,
+       66669.0,
+       64566.0,
+       61912.0,
+       58174.0,
+       59236.0,
+       58967.0,
+       59034.0,
+       57408.0,
+       56441.0,
+       53586.0,
+       54790.0,
+       55745.0,
+       56117.0,
+       54505.0,
+       55038.0,
+       55147.0,
+       54700.0,
+       54193.0,
+       54844.0,
+       54706.0,
+       54912.0,
+       54289.0,
+       48795.0,
+       41880.0,
+       39729.0,
+       42886.0,
+       43602.0,
+       43531.0,
+       46299.0,
+       43559.0,
+       43504.0,
+       44150.0,
+       44522.0
+      ]
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "symbol": "META",
+    "name": "Meta",
+    "unit": "$",
+    "decimals": 2,
+    "price": 687.340027,
+    "change_1d": 5.85,
+    "change_1w": 9.85,
+    "change_1m": 9.32,
+    "change_ytd": 4.13,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Internet",
+    "score": 4.53,
+    "reasons": [
+     "Kurssprung von +5,8 % an einem Handelstag",
+     "In 1 Artikel von heute erwähnt"
+    ],
+    "mentions": 1,
+    "stories": [
+     {
+      "title": "Von Selenskyj zu Modi: Prinz William tritt als wichtiges diplomatisches Kapital für Großbritannien auf",
+      "url": "https://www.dawn.com/news/2050961/from-zelensky-to-modi-prince-william-emerges-as-key-diplomatic-asset-for-britain"
+     }
+    ]
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "unit": "$",
+    "decimals": 2,
+    "price": 350.799988,
+    "change_1d": 8.72,
+    "change_1w": 10.6,
+    "change_1m": 1.62,
+    "change_ytd": 1.36,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Halbleiter",
+    "score": 4.36,
+    "reasons": [
+     "Kurssprung von +8,7 % an einem Handelstag, etwa 2-mal so stark wie üblich"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 127.529999,
+    "change_1d": 1.56,
+    "change_1w": -8.13,
+    "change_1m": -26.59,
+    "change_ytd": -31.62,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Halbleiter",
+    "score": 3.97,
+    "reasons": [
+     "−26,6 % in einem Monat",
+     "In 2 Artikeln von heute erwähnt"
+    ],
+    "mentions": 2,
+    "stories": []
+   },
+   {
+    "symbol": "VWS.CO",
+    "name": "Vestas",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 154.800003,
+    "change_1d": -4.53,
+    "change_1w": -16.89,
+    "change_1m": -21.92,
+    "change_ytd": -10.73,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Windkraft",
+    "score": 3.73,
+    "reasons": [
+     "Kursrutsch von −4,5 % an einem Handelstag",
+     "−21,9 % in einem Monat"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "SHEL.L",
+    "name": "Shell",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 3591.5,
+    "change_1d": -4.94,
+    "change_1w": -4.42,
+    "change_1m": -2.01,
+    "change_ytd": 31.08,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Öl & Gas",
+    "score": 3.3,
+    "reasons": [
+     "Kursrutsch von −4,9 % an einem Handelstag, etwa 3-mal so stark wie üblich"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft",
+    "unit": "$",
+    "decimals": 2,
+    "price": 439.910004,
+    "change_1d": -0.38,
+    "change_1w": -2.24,
+    "change_1m": -15.59,
+    "change_ytd": -9.04,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Software",
+    "score": 2.64,
+    "reasons": [
+     "−15,6 % in einem Monat",
+     "In 1 Artikel von heute erwähnt"
+    ],
+    "mentions": 1,
+    "stories": [
+     {
+      "title": "Cyberangriffe auf Airlines: Mehr als eine halbe Million Kunden betroffen",
+      "url": "https://www.dawn.com/news/2050882/european-airlines-hit-by-major-data-breach"
+     }
+    ]
+   }
+  ],
+  "companies": [
+   {
+    "symbol": "AIR.PA",
+    "name": "Airbus",
+    "unit": "€",
+    "decimals": 2,
+    "price": 202.600006,
+    "change_1d": 0.72,
+    "change_1w": 0.87,
+    "change_1m": -2.71,
+    "change_ytd": 2.12,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Luftfahrt"
+   },
+   {
+    "symbol": "BABA",
+    "name": "Alibaba",
+    "unit": "$",
+    "decimals": 2,
+    "price": 87.220001,
+    "change_1d": 2.26,
+    "change_1w": 2.16,
+    "change_1m": -14.09,
+    "change_ytd": -40.5,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "ALV.DE",
+    "name": "Allianz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 451.899994,
+    "change_1d": -2.27,
+    "change_1w": -3.34,
+    "change_1m": -4.34,
+    "change_ytd": 15.72,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet (Google)",
+    "unit": "$",
+    "decimals": 2,
+    "price": 268.850006,
+    "change_1d": -1.15,
+    "change_1w": -5.8,
+    "change_1m": -8.38,
+    "change_ytd": -14.11,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "AMZN",
+    "name": "Amazon",
+    "unit": "$",
+    "decimals": 2,
+    "price": 252.389999,
+    "change_1d": 1.0,
+    "change_1w": -0.84,
+    "change_1m": -5.18,
+    "change_ytd": 9.34,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Handel & Cloud"
+   },
+   {
+    "symbol": "AAPL",
+    "name": "Apple",
+    "unit": "$",
+    "decimals": 2,
+    "price": 338.649994,
+    "change_1d": -0.81,
+    "change_1w": -2.09,
+    "change_1m": -4.77,
+    "change_ytd": 24.57,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Technik"
+   },
+   {
+    "symbol": "ASML.AS",
+    "name": "ASML",
+    "unit": "€",
+    "decimals": 2,
+    "price": 1214.800049,
+    "change_1d": 2.51,
+    "change_1w": -1.64,
+    "change_1m": -11.77,
+    "change_ytd": 31.84,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "BA.L",
+    "name": "BAE Systems",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 2130.0,
+    "change_1d": -1.02,
+    "change_1w": 2.45,
+    "change_1m": 12.34,
+    "change_ytd": 24.27,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "BAS.DE",
+    "name": "BASF",
+    "unit": "€",
+    "decimals": 2,
+    "price": 49.275002,
+    "change_1d": -2.64,
+    "change_1w": -3.65,
+    "change_1m": -9.5,
+    "change_ytd": 10.9,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Chemie"
+   },
+   {
+    "symbol": "BAYN.DE",
+    "name": "Bayer",
+    "unit": "€",
+    "decimals": 2,
+    "price": 53.360001,
+    "change_1d": -0.93,
+    "change_1w": -3.4,
+    "change_1m": -5.66,
+    "change_ytd": 44.18,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "BMW.DE",
+    "name": "BMW",
+    "unit": "€",
+    "decimals": 2,
+    "price": 57.400002,
+    "change_1d": 2.83,
+    "change_1w": 0.0,
+    "change_1m": 0.38,
+    "change_ytd": -38.37,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "unit": "$",
+    "decimals": 2,
+    "price": 350.799988,
+    "change_1d": 8.72,
+    "change_1w": 10.6,
+    "change_1m": 1.62,
+    "change_ytd": 1.36,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "1211.HK",
+    "name": "BYD",
+    "unit": "HK$",
+    "decimals": 2,
+    "price": 56.150002,
+    "change_1d": 1.63,
+    "change_1w": 2.56,
+    "change_1m": -16.88,
+    "change_ytd": -40.96,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "DBK.DE",
+    "name": "Deutsche Bank",
+    "unit": "€",
+    "decimals": 2,
+    "price": 29.540001,
+    "change_1d": -2.46,
+    "change_1w": -1.94,
+    "change_1m": -11.49,
+    "change_ytd": -10.78,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "DTE.DE",
+    "name": "Deutsche Telekom",
+    "unit": "€",
+    "decimals": 2,
+    "price": 26.959999,
+    "change_1d": 0.48,
+    "change_1w": -1.68,
+    "change_1m": 1.66,
+    "change_ytd": -2.53,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Telekommunikation"
+   },
+   {
+    "symbol": "DHL.DE",
+    "name": "DHL Group",
+    "unit": "€",
+    "decimals": 2,
+    "price": 58.060001,
+    "change_1d": -2.65,
+    "change_1w": -2.91,
+    "change_1m": -4.1,
+    "change_ytd": 24.25,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Logistik"
+   },
+   {
+    "symbol": "LLY",
+    "name": "Eli Lilly",
+    "unit": "$",
+    "decimals": 2,
+    "price": 1374.859985,
+    "change_1d": 0.36,
+    "change_1w": -3.46,
+    "change_1m": -4.34,
+    "change_ytd": 27.93,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "HAG.DE",
+    "name": "Hensoldt",
+    "unit": "€",
+    "decimals": 2,
+    "price": 94.18,
+    "change_1d": -0.36,
+    "change_1w": 2.44,
+    "change_1m": 18.53,
+    "change_ytd": 28.31,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "IFX.DE",
+    "name": "Infineon",
+    "unit": "€",
+    "decimals": 2,
+    "price": 45.415001,
+    "change_1d": -0.39,
+    "change_1w": -3.43,
+    "change_1m": -12.85,
+    "change_ytd": 20.37,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase",
+    "unit": "$",
+    "decimals": 2,
+    "price": 302.899994,
+    "change_1d": -0.09,
+    "change_1w": -4.7,
+    "change_1m": -11.79,
+    "change_ytd": -6.0,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "LMT",
+    "name": "Lockheed Martin",
+    "unit": "$",
+    "decimals": 2,
+    "price": 610.340027,
+    "change_1d": -1.3,
+    "change_1w": -2.67,
+    "change_1m": 0.05,
+    "change_ytd": 26.19,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "MBG.DE",
+    "name": "Mercedes-Benz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 36.720001,
+    "change_1d": 1.68,
+    "change_1w": -2.03,
+    "change_1m": -9.77,
+    "change_ytd": -38.87,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "META",
+    "name": "Meta",
+    "unit": "$",
+    "decimals": 2,
+    "price": 687.340027,
+    "change_1d": 5.85,
+    "change_1w": 9.85,
+    "change_1m": 9.32,
+    "change_ytd": 4.13,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft",
+    "unit": "$",
+    "decimals": 2,
+    "price": 439.910004,
+    "change_1d": -0.38,
+    "change_1w": -2.24,
+    "change_1m": -15.59,
+    "change_ytd": -9.04,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Software"
+   },
+   {
+    "symbol": "MUV2.DE",
+    "name": "Munich Re",
+    "unit": "€",
+    "decimals": 2,
+    "price": 577.799988,
+    "change_1d": -1.6,
+    "change_1w": 1.12,
+    "change_1m": -1.37,
+    "change_ytd": 2.77,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "NOVO-B.CO",
+    "name": "Novo Nordisk",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 286.549988,
+    "change_1d": 0.12,
+    "change_1w": 0.12,
+    "change_1m": 3.92,
+    "change_ytd": -11.9,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 127.529999,
+    "change_1d": 1.56,
+    "change_1w": -8.13,
+    "change_1m": -26.59,
+    "change_ytd": -31.62,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "unit": "$",
+    "decimals": 2,
+    "price": 179.830002,
+    "change_1d": -0.57,
+    "change_1w": 1.07,
+    "change_1m": 4.31,
+    "change_ytd": 1.17,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Software"
+   },
+   {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "unit": "€",
+    "decimals": 2,
+    "price": 811.0,
+    "change_1d": -0.37,
+    "change_1w": 1.35,
+    "change_1m": 4.97,
+    "change_ytd": -48.05,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "SAP.DE",
+    "name": "SAP",
+    "unit": "€",
+    "decimals": 2,
+    "price": 183.119995,
+    "change_1d": -1.86,
+    "change_1w": -4.16,
+    "change_1m": -13.85,
+    "change_ytd": -12.11,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Software"
+   },
+   {
+    "symbol": "SHEL.L",
+    "name": "Shell",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 3591.5,
+    "change_1d": -4.94,
+    "change_1w": -4.42,
+    "change_1m": -2.01,
+    "change_ytd": 31.08,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Öl & Gas"
+   },
+   {
+    "symbol": "SIE.DE",
+    "name": "Siemens",
+    "unit": "€",
+    "decimals": 2,
+    "price": 260.100006,
+    "change_1d": -2.14,
+    "change_1w": -2.88,
+    "change_1m": -7.67,
+    "change_ytd": 8.76,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Industrie"
+   },
+   {
+    "symbol": "ENR.DE",
+    "name": "Siemens Energy",
+    "unit": "€",
+    "decimals": 2,
+    "price": 123.019997,
+    "change_1d": -1.85,
+    "change_1w": -5.4,
+    "change_1m": -7.17,
+    "change_ytd": 2.18,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Energietechnik"
+   },
+   {
+    "symbol": "TSLA",
+    "name": "Tesla",
+    "unit": "$",
+    "decimals": 2,
+    "price": 349.170013,
+    "change_1d": 0.37,
+    "change_1w": -14.97,
+    "change_1m": -10.66,
+    "change_ytd": -22.36,
+    "trend": "uneinheitlich",
+    "date": "2026-12-11",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "TSM",
+    "name": "TSMC",
+    "unit": "$",
+    "decimals": 2,
+    "price": 330.970001,
+    "change_1d": 2.07,
+    "change_1w": -7.66,
+    "change_1m": -19.93,
+    "change_ytd": 8.91,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "VWS.CO",
+    "name": "Vestas",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 154.800003,
+    "change_1d": -4.53,
+    "change_1w": -16.89,
+    "change_1m": -21.92,
+    "change_ytd": -10.73,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Windkraft"
+   },
+   {
+    "symbol": "VOW3.DE",
+    "name": "Volkswagen",
+    "unit": "€",
+    "decimals": 2,
+    "price": 64.419998,
+    "change_1d": 1.83,
+    "change_1w": 0.66,
+    "change_1m": -4.87,
+    "change_ytd": -37.79,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-11",
+    "sector": "Autos"
+   }
+  ],
+  "trends": [
+   {
+    "id": "ki",
+    "label": "Künstliche Intelligenz",
+    "mentions": 10,
+    "average": 14.0,
+    "direction": "etwa wie üblich",
+    "basket_1w": -2.3,
+    "basket_1m": -11.2,
+    "members": [
+     {
+      "name": "Nvidia",
+      "change_1m": -26.59
+     },
+     {
+      "name": "Microsoft",
+      "change_1m": -15.59
+     },
+     {
+      "name": "Alphabet (Google)",
+      "change_1m": -8.38
+     },
+     {
+      "name": "Broadcom",
+      "change_1m": 1.62
+     },
+     {
+      "name": "TSMC",
+      "change_1m": -19.93
+     },
+     {
+      "name": "Palantir",
+      "change_1m": 4.31
+     },
+     {
+      "name": "SAP",
+      "change_1m": -13.85
+     }
+    ],
+    "stories": [
+     {
+      "title": "Cyberangriffe auf Airlines: Mehr als eine halbe Million Kunden betroffen",
+      "url": "https://www.dawn.com/news/2050882/european-airlines-hit-by-major-data-breach"
+     },
+     {
+      "title": "Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+     }
+    ]
+   },
+   {
+    "id": "handel",
+    "label": "Handel & Zölle",
+    "mentions": 6,
+    "average": 2.7,
+    "direction": "mehr als üblich",
+    "basket_1w": -1.4,
+    "basket_1m": -5.7,
+    "members": [
+     {
+      "name": "Volkswagen",
+      "change_1m": -4.87
+     },
+     {
+      "name": "Mercedes-Benz",
+      "change_1m": -9.77
+     },
+     {
+      "name": "BMW",
+      "change_1m": 0.38
+     },
+     {
+      "name": "BASF",
+      "change_1m": -9.5
+     },
+     {
+      "name": "Apple",
+      "change_1m": -4.77
+     }
+    ],
+    "stories": [
+     {
+      "title": "Von Selenskyj zu Modi: Prinz William tritt als wichtiges diplomatisches Kapital für Großbritannien auf",
+      "url": "https://www.dawn.com/news/2050961/from-zelensky-to-modi-prince-william-emerges-as-key-diplomatic-asset-for-britain"
+     },
+     {
+      "title": "Bauernmarkt: Der Korb der Agrarexporte von SA ist immer noch reichhaltig, aber es gibt Raum für Wachstum",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-13-sas-basket-of-agricultural-exports-is-still-bountiful-but-theres-room-for-growth/"
+     }
+    ]
+   },
+   {
+    "id": "ruestung",
+    "label": "Rüstung & Verteidigung",
+    "mentions": 7,
+    "average": 4.4,
+    "direction": "etwa wie üblich",
+    "basket_1w": 0.9,
+    "basket_1m": 9.0,
+    "members": [
+     {
+      "name": "Rheinmetall",
+      "change_1m": 4.97
+     },
+     {
+      "name": "Hensoldt",
+      "change_1m": 18.53
+     },
+     {
+      "name": "BAE Systems",
+      "change_1m": 12.34
+     },
+     {
+      "name": "Lockheed Martin",
+      "change_1m": 0.05
+     }
+    ],
+    "stories": [
+     {
+      "title": "Serbien: Drei Tage Staatstrauer nach verheerenden Explosionen",
+      "url": "https://www.dawn.com/news/2050960/death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause"
+     },
+     {
+      "title": "Israelische Streitkräfte töten palästinensisches Mädchen, während tödliche Angriffe in Gaza weitergehen",
+      "url": "https://www.dawn.com/news/2050979/gaza-civil-defence-says-israeli-strikes-kill-4-including-young-girl"
+     }
+    ]
+   },
+   {
+    "id": "krypto",
+    "label": "Krypto",
+    "mentions": 0,
+    "average": 1.1,
+    "direction": "etwa wie üblich",
+    "basket_1w": 2.3,
+    "basket_1m": -20.1,
+    "members": [
+     {
+      "name": "Bitcoin",
+      "change_1m": -20.13
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "chips",
+    "label": "Chips & Halbleiter",
+    "mentions": 1,
+    "average": 1.5,
+    "direction": "etwa wie üblich",
+    "basket_1w": -2.1,
+    "basket_1m": -13.9,
+    "members": [
+     {
+      "name": "Nvidia",
+      "change_1m": -26.59
+     },
+     {
+      "name": "Broadcom",
+      "change_1m": 1.62
+     },
+     {
+      "name": "TSMC",
+      "change_1m": -19.93
+     },
+     {
+      "name": "ASML",
+      "change_1m": -11.77
+     },
+     {
+      "name": "Infineon",
+      "change_1m": -12.85
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "energiewende",
+    "label": "Energiewende & Klima",
+    "mentions": 0,
+    "average": 1.5,
+    "direction": "etwa wie üblich",
+    "basket_1w": -11.1,
+    "basket_1m": -14.5,
+    "members": [
+     {
+      "name": "Siemens Energy",
+      "change_1m": -7.17
+     },
+     {
+      "name": "Vestas",
+      "change_1m": -21.92
+     }
+    ],
+    "stories": []
+   }
+  ],
+  "failed": []
+ }
+}
