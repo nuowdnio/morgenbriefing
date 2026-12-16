@@ -1,0 +1,1804 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T14:51:52.014087+00:00",
+ "window_hours": 24,
+ "top_count": 5,
+ "translator": "Argos Translate",
+ "embedder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "warnings": [],
+ "topics": [
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "europa",
+   "label": "Europa"
+  },
+  {
+   "id": "weltpolitik",
+   "label": "Weltpolitik"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft & Finanzen"
+  },
+  {
+   "id": "wissenschaft",
+   "label": "Wissenschaft"
+  },
+  {
+   "id": "technologie",
+   "label": "Technologie & KI"
+  },
+  {
+   "id": "klima",
+   "label": "Klima & Umwelt"
+  },
+  {
+   "id": "gesundheit",
+   "label": "Gesundheit"
+  },
+  {
+   "id": "kultur",
+   "label": "Kultur"
+  },
+  {
+   "id": "sport",
+   "label": "Sport"
+  }
+ ],
+ "stories": [
+  {
+   "rank": 1,
+   "topic": "technologie",
+   "title": "Nvidia-Chef Huang soll weitere Affären eingeräumt haben",
+   "summary": [
+    "Der Chef des Chip-Konzerns Nvidia, Jensen Huang, hat laut mehreren US-Medien weitere Affären eingestanden.",
+    "Der Nvidia-Chef hat weitere Seitensprünge zugegeben - und könnte sich mit seinen Aussagen in Widersprüche verstrickt haben.",
+    "Die Aussagen sollen bei einer vertraulichen Anhörung gefallen sein."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 2,
+   "published": "2026-12-16T10:50:06+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/jensen-huang-nvidia-affaere-anhoerung-us-kongress-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/nvidia-jensen-huang-hat-weitere-affaeren-ins-ausland-eingeraeumt-2612-216438.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss",
+     "title": "Jensen Huang gibt noch mehr Angelegenheiten zu: Steigen die Probleme von Nvidia?",
+     "text": [
+      "Der ceo von nvidia hat zugegeben, eine sexuelle beziehung mit einer frau in taiwan und mindestens einer anderen ausländischen frau zu haben."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "url": "https://www.golem.de/news/nvidia-jensen-huang-hat-weitere-affaeren-ins-ausland-eingeraeumt-2612-216438.html",
+     "title": "Nvidia: Jensen Huang hat weitere Affären ins Ausland eingeräumt",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "topic": "weltpolitik",
+   "title": "Opposition in der Türkei: Die „Yeni Parti“ wird kaltgestellt",
+   "summary": [
+    "Rückzüge, Austritte, Wechsel zur AKP von Staatschef Erdoğan: Die von Ex-CHP-Politikern gegründete neue Partei steht vor dem Aus."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-16T14:16:44+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Opposition-in-der-Tuerkei/!6239016/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+     "title": "Erdogan sagt, dass der politische Wille für Turkiye wächst, sich dem F-35-Programm anzuschließen",
+     "text": [
+      "Das ist eine Breaking News Story."
+     ],
+     "machine_translated": true
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Opposition-in-der-Tuerkei/!6239016/",
+     "title": "",
+     "text": [
+      "Der Druck ist zu stark."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "topic": "weltpolitik",
+   "title": "Pressefreiheit: Israel hält die meisten Journalisten ohne Anklage fest",
+   "summary": [
+    "In Israel erlaubt die „Administrativhaft“ eine Inhaftierung ohne Anklage.",
+    "Weltweit hält nur China insgesamt mehr Pressevertreter gefangen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-16T14:55:04+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-16-341-journalists-jailed-globally-as-some-pass-quarter-century-in-detention/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Pressefreiheit/!6239141/"
+    }
+   ],
+   "details": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-16-341-journalists-jailed-globally-as-some-pass-quarter-century-in-detention/",
+     "title": "341 Journalisten weltweit inhaftiert, während einige ein Vierteljahrhundert in Haft sind",
+     "text": [
+      "Während keine südafrikanischen Journalisten wegen ihrer Arbeit hinter Gittern sitzen, zahlen 341 weltweit mit ihrer Freiheit den Preis für ihre Arbeit.",
+      "In Eritrea haben einige mehr als 25 Jahre im Gefängnis verbracht, während China der weltweit führende Gefängniswärter von Journalisten bleibt."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "topic": "weltpolitik",
+   "title": "Russland und die Ukraine sagen, sie haben 500 Gefangene von jeder Seite ausgetauscht",
+   "summary": [
+    "Die Friedensgespräche sind ins Stocken geraten, aber mehr als 3.000 Gefangene sollen innerhalb von zwei Tagen ausgetauscht werden.",
+    "Die Ukraine und Russland tauschten am Dienstag von jeder Seite 500 Kriegsgefangene aus, in der ersten Phase des voraussichtlich größten Austauschs von Gefangenen im fast 5-jährigen Krieg."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-16T09:11:53+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss"
+    }
+   ],
+   "details": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+     "title": "Russland trifft die Ukraine mit tödlichen Angriffen als größter Gefangenenaustausch im Gange",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "topic": "weltpolitik",
+   "title": "Todesschüsse in Minnesota: US-Beamter wegen Mordes angeklagt",
+   "summary": [
+    "Die tödlichen Schüsse auf den Krankenpfleger Pretti bei Protesten in Minnesota hatten für Entrüstung gesorgt.",
+    "Nun wurde einer der beteiligten US-Grenzbeamten angeklagt."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-16T10:49:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/schuesse-pretti-tod-usa-anklage-beamter-minnesota-100.html"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
+     "title": "US-Einwanderungsbeamter wegen tödlicher Erschießung der Krankenschwester Alex Pretti angeklagt",
+     "text": [
+      "In einer Erklärung sagte der Bürgermeister von Minneapolis, Jacob Frey, Pretti habe \"sein Leben der Fürsorge für andere gewidmet und starb beim Versuch, seine Nachbarn in Minneapolis zu schützen\"."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "topic": "weltpolitik",
+   "title": "Selenskyj bietet an, zurückzutreten: Was wird es brauchen, um den russisch-ukrainischen Krieg zu beenden?",
+   "summary": [
+    "Sowohl Russland als auch die Ukraine stimmen drei 48-stündigen Waffenruhen zu, die in diesem Monat und Januar stattfinden sollen.",
+    "Die Kommentare von Trump kamen einen Tag, nachdem Putin eine Fernrede auf dem G20-Gipfel gehalten hatte, in der er \"endlose\" westliche Sanktionen angriff und bestritt, dass Russland eine \"Invasion\" der Ukraine durchgeführt hatte."
+   ],
+   "machine_translated": true,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-16T14:04:07+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
+     "title": "Trump sagt Selenskyj und Putin sollten sich zu Gesprächen treffen, um den Ukraine-Krieg zu beenden",
+     "text": [],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "topic": "weltpolitik",
+   "title": "Eisenkot: Gewalt gegen Araber \"überschreitet rote Linie\"",
+   "summary": [
+    "Bei Protesten in Jerusalem haben Gegner der neuen israelischen Regierung arabische Bürger attackiert.",
+    "Ministerpräsident Eisenkot kündigte ein hartes Vorgehen an."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-16T10:35:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-gewalt-araber-100.html"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens"
+    }
+   ],
+   "details": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "url": "https://www.euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens",
+     "title": "Israels Premierminister Gadi Eisenkot verspricht hartes Durchgreifen gegen \"rassistische\" Gewalt gegen arabische Bürger",
+     "text": [
+      "Netanjahu und seine Verbündeten haben die Legitimität der Eisenkot-Regierung in Frage gestellt, da er die Stimmen der arabischen Minderheit brauchte, Nachkommen von Palästinensern, die nach ihrer Gründung 1948 in Israel blieben."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "topic": "weltpolitik",
+   "title": "Proteste an iranischen Universitäten wegen Zwangsräumungsbefehlen",
+   "summary": [
+    "Einige Studenten haben Bedrohungen und strengere Sicherheit gemeldet.",
+    "Studenten der Alzahra-Universität in Teheran protestierten am Dienstag gegen einen Befehl, ihre Hallen zu verlassen, zuletzt in einer Welle von Campus-Demonstrationen.",
+    "Beamte zitierten eine Energieknappheit und Grippe."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T11:31:01+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/16/protests-spread-across-iranian-universities-over-dormitory-eviction-orders"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 9,
+   "topic": "weltpolitik",
+   "title": "Argentinien gab nach Chile zu, dass es sich bei der \"gemeinsamen Kontrolle\" der Magellanstraße geirrt hat",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T09:31:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/16/argentina-admitted-to-chile-it-erred-on-joint-control-of-the-strait-of-magellan?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "url": "https://en.mercopress.com/2026/12/16/argentina-admitted-to-chile-it-erred-on-joint-control-of-the-strait-of-magellan?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "title": "",
+     "text": [
+      "Argentinien räumte Chile im März 2025 ein, dass es \"ein Fehler\" gewesen sei, sich in einem Verteidigungsdekret 2021 auf die \"gemeinsame Kontrolle\" der Magellanstraße zu beziehen, so eine diplomatische Note, die jetzt inmitten der Spannungen zwischen den beiden Ländern über die geplante Reise des Frachtschiffes Danstar von Punta Arenas zu den Falklandinseln ans Licht gekommen ist."
+     ],
+     "machine_translated": true
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "topic": "deutschland",
+   "title": "AfD-Sparkurs: Frauenhäusern droht das Aus",
+   "summary": [
+    "Die Haushaltssperre in Sachsen-Anhalt bedroht auch Frauenhäuser in dem Land.",
+    "Auch Gewaltschutzorganisationen für Frauen sind von der Haushaltssperre der neuen AfD-Landesregierung betroffen.",
+    "AfD-Ministerpräsident Siegmund bekräftigt die Sparpläne."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-16T10:26:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/frauenhaeuser-sachsen-anhalt-schliessung-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Haushaltssperre-in-Sachsen-Anhalt/!6238919/"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/deutschland/frauenhaeuser-sachsen-anhalt-schliessung-100.html",
+     "title": "",
+     "text": [
+      "Bundesministerin Prien warnt davor."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Haushaltssperre-in-Sachsen-Anhalt/!6238919/",
+     "title": "Haushaltssperre in Sachsen-Anhalt: Frauenhäusern und Beratungsstellen droht das Aus",
+     "text": [
+      "Schon im Januar drohen Schließungen."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "topic": "europa",
+   "title": "EU-Handelsabkommen mit Indien: Das steht drin",
+   "summary": [
+    "Die EU und Indien setzen große Hoffnungen in ihr neues Handelsabkommen.",
+    "Erst setzte Trump Indien mit Zöllen unter Druck, nun einigen sich beide auf einen Handelsdeal.",
+    "Besonders die angeschlagenen europäischen Autobauer könnten profitieren."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-16T08:31:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/handelsabkommen-indien-eu-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Indien/!6238722/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Indien/!6238722/",
+     "title": "Am Rand des G20-Gipfels: Sie schütteln sich wieder die Hände",
+     "text": [
+      "Indiens Abkommen mit der EU reicht aber deutlich weiter."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "topic": "sport",
+   "title": "Athleten sagen, Ausschluss von 2032 Olympics könnte Kinderträume zerstören",
+   "summary": [
+    "Über Nacht kündigte das Internationale Olympische Komitee (IOC) die ersten 38 von 47 Disziplinen an, die für die Aufnahme bei den Olympischen Spielen in Brisbane empfohlen werden und 18 Sportarten für die nächsten vier Monate in der Schwebe lassen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T06:55:30+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-16/sports-react-to-potential-cuts-from-brisbane-olympics/107507484"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 13,
+   "topic": "europa",
+   "title": "Wie Großbritanniens Steuerreformen die digitale Wirtschaft neu gestalten",
+   "summary": [
+    "Die britische digitale Glücksspielindustrie steht vor einer großen wirtschaftlichen Umwälzung nach der Einführung neuer Glücksspielzölle im Jahr 2026.",
+    "Die Reformen verändern die Beziehung zwischen Betreibern und der Regierung und haben weitreichende Auswirkungen auf Technologieanbieter, Arbeitsplätze, Investitionen und die Wettbewerbsfähigkeit der digitalen Wirtschaft Großbritanniens."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T00:03:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/16/how-britain-s-gambling-tax-reforms-are-reshaping-the-digital-economy?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 14,
+   "topic": "deutschland",
+   "title": "Vergesellschaftungen: Regierung will Vorgehen erschweren",
+   "summary": [
+    "Die Bundesregierung hat sich auf ein Eckpunktepapier geeinigt, das die Vergesellschaftung von Mietwohnungen erschweren soll.",
+    "Das Kabinett will damit auf Pläne in Berlin reagieren."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T13:28:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/vergesellschaftung-wohnungen-gesetz-kabinett-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 15,
+   "topic": "gesundheit",
+   "title": "Wie Indiana-Unternehmen Republikaner und Demokraten bekamen, um Krankenhauspreise zu bekämpfen",
+   "summary": [
+    "Gedrängt von Wirtschaftsführern, die mit Gesundheitskosten kämpfen, verabschiedeten die Gesetzgeber von Indiana ein Gesetz, das den steuerbefreiten Status großer Krankenhaussysteme bedroht, die die vom Staat festgelegten Preislimits nicht einhalten."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T10:00:00+00:00",
+   "links": [
+    {
+     "source": "KFF Health News",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 16,
+   "topic": "deutschland",
+   "title": "Regierungserklärung Manuela Schwesig",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T11:55:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5255338"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 17,
+   "topic": "klima",
+   "title": "Brasilien weigert sich, die Doral-Erklärung der G20 zu unterzeichnen, da Lula sagt, dass der Gipfel das Klima ignoriert hat",
+   "summary": [
+    "Der G20-Gipfel endete am Dienstag in Doral, Florida, ohne die einstimmige Abschlusserklärung, die die Gruppe traditionell annimmt, nachdem Brasilien sich weigerte, den Text zu unterstützen.",
+    "Das Weiße Haus gab stattdessen die sogenannte \"Dorale Erklärung\" heraus, die von allen Teilnehmern außer dem südamerikanischen Land unterzeichnet wurde."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-15T22:06:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/15/brazil-refuses-to-sign-g20-doral-declaration-as-lula-says-summit-ignored-climate?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 18,
+   "topic": "sport",
+   "title": "Melbournes Eli Katoa für die Rückkehr zum Kontakttraining freigegeben",
+   "summary": [
+    "Eli Katoas Bestreben, in die Rugby-Liga zurückzukehren, hat einen großen Schub erhalten, wobei der Sturm nach vorne geräumt wurde, um zum Kontakttraining zurückzukehren, nachdem Gehirnerschütterungen Anfälle und eine Blutung des Gehirns verursacht hatten."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T03:00:14+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-16/eli-katoa-returns-to-melbourne-storm-training-after-concussions/107507066"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 19,
+   "topic": "gesundheit",
+   "title": "New Maternity Billing System Rollout ist kein Bündel von Freude",
+   "summary": [
+    "Für Patienten, die erwarten, kann der geplante Wechsel zum 1. Januar zu einer à la carte-Mutterschaftsabrechnung zu mehr Zuzahlungen und höheren Kosten führen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T10:00:00+00:00",
+   "links": [
+    {
+     "source": "KFF Health News",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 20,
+   "topic": "technologie",
+   "title": "Leere Regale in Australiens Woolworths nach Cyberangriff",
+   "summary": [
+    "Der australische Supermarktriese Woolworths steht vor Versorgungsstörungen, nachdem ein Cyberangriff ihn gezwungen hat, seinen Online-Shopping-Service zu schließen.",
+    "Eine Woche später kämpft das Unternehmen mit der Verarbeitung von Frischwarenlieferungen, da es auf manuelle Systeme umstellt und einige Regale leer lässt."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T13:11:56+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 21,
+   "topic": "technologie",
+   "title": "Adobe lässt Photoshop- und Lightroom-Benutzer generative KI ausschalten",
+   "summary": [
+    "Die neue Einstellung von Adobe deaktiviert Funktionen wie Generative Fill.",
+    "Der Umzug folgt Beschwerden von Fotografen über KI-Bearbeitungswerkzeuge und Bedenken hinsichtlich der Authentizität ihrer Bilder."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T14:00:00+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 22,
+   "topic": "sport",
+   "title": "So sehen und folgen Sie dem zweiten Australien-Neuseeland-Test",
+   "summary": [
+    "Australien und Neuseeland gehen zum zweiten Test einer Vier-Spiele-Serie nach Adelaide.",
+    "Hier ist alles, was Sie vor dem ersten Ball wissen müssen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T02:41:30+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-16/australia-new-zealand-second-test-adelaide-when-how-to-watch/107506092"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 23,
+   "topic": "deutschland",
+   "title": "Zweiter Bericht zur GKV-Strukturreform",
+   "summary": [
+    "Die Kommission für die Stabilisierung der gesetzlichen Krankenversicherung stellt gemeinsam mit Gesundheitsminister Carsten Linnemann (CDU) den zweiten Bericht zu Strukturreformen für langfristig stabile Beitragssätze in der GKV vor."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T10:34:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.phoenix.de/bundespressekonferenz-a-5254898.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 24,
+   "topic": "klima",
+   "title": "Q&A: Warum China „Korsien beitritt – und was das für die Luftverkehrsemissionen bedeutet",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-15T17:10:28+00:00",
+   "links": [
+    {
+     "source": "Carbon Brief",
+     "country": "Großbritannien",
+     "ownership": "gemeinnützig",
+     "url": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 25,
+   "topic": "technologie",
+   "title": "Cyberangriff lässt Brasiliens Haupthafen an mehreren Tagen im November \"hinken\"",
+   "summary": [
+    "Ein Cyberangriff auf Brasiliens verkehrsreichsten Hafen, Santos, Anfang November soll zu Betriebsverlusten von über 100 Millionen Reais geführt haben.",
+    "Die Informationen wurden von Folha de Sao Paulo auf der Grundlage von Informationen von Unternehmensvertretern veröffentlicht.",
+    "Offenbar muss ein System am Hauptexportgateway für brasilianische Waren noch vollständig wiederhergestellt werden."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T06:10:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/16/cyberattack-leaves-brazil-s-main-port-limping-during-several-days-in-november?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 26,
+   "topic": "deutschland",
+   "title": "Es läuft auf Hubertus Heil hinaus",
+   "summary": [
+    "Manuela Schwesig ist als Kandidatin für den SPD-Vorsitz gesetzt.",
+    "Jetzt deutet sich an, dass Hubertus Heil für die Doppelspitze zum Zug kommen könnte."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T10:05:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-heil-kandidatur-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 27,
+   "topic": "technologie",
+   "title": "Vanta entlässt 16% der Mitarbeiter, sagt CEO, dass das Unternehmen träger wurde, als es wuchs",
+   "summary": [
+    "Vanta sagte, dass, da das Unternehmen die Mitarbeiterzahl verdoppelte, es nicht das erwartete Umsatzwachstum sah."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T06:45:18+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 28,
+   "topic": "europa",
+   "title": "Debatte im Europaparlament zum EU-Gipfel im Januar",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T09:56:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5255319"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 29,
+   "topic": "sport",
+   "title": "Cummins vermissen Adelaide Prüfung mit Schulterverletzung",
+   "summary": [
+    "Australiens Testkapitän Pat Cummins wird den zweiten Test gegen Neuseeland in Adelaide mit einer Schulterverletzung verpassen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-15T23:45:21+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-16/pat-cummins-injured-second-test-adelaide/107505522"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 30,
+   "topic": "gesundheit",
+   "title": "Uruguay tadelt palästinensischen Botschafter über Post nennen Zionismus ein \"Virus\"",
+   "summary": [
+    "Uruguays Außenministerium berief am Dienstag den palästinensischen Botschafter in Montevideo, Ahmad Alsweis, zu einer Rüge wegen eines Social-Media-Posts, der tiefes Unbehagen in der jüdischen Gemeinde des Landes verursachte."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T04:21:00+00:00",
+   "links": [
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/16/uruguay-reprimands-palestinian-ambassador-over-post-calling-zionism-a-virus?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 31,
+   "topic": "europa",
+   "title": "EU-Arbeitsrecht: Pläne für KI im Job erzürnen Arbeitgeber und Gewerkschaften",
+   "summary": [
+    "Brüssel will Kündigungen per KI verbieten und das Recht auf Offline-Zeit stärken.",
+    "Doch Gewerkschaften fürchten auch zusätzliche KI-Überwachung."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T14:44:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/EU-Arbeitsrecht/!6238976/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 32,
+   "topic": "technologie",
+   "title": "Meta bringt Muse nach Indien, um Instinct von WhatsApp zu zwingen",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T03:42:00+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 33,
+   "topic": "europa",
+   "title": "Profidebüt von Boxerin Imane Khelif: Sie schlägt zurück",
+   "summary": [
+    "Imane Khelif, angefeindete Boxolympiasiegerin von 2024, gibt in Paris ihr Debüt bei den Profis.",
+    "In zwei Jahren will die Algerierin Weltmeisterin sein."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T14:32:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Profidebuet-von-Boxerin-Imane-Khelif/!6238986/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 34,
+   "topic": "sport",
+   "title": "Fowler Ziel Dürre offiziell vorbei nach 48 Stunden Wartezeit",
+   "summary": [
+    "Es dauerte zwei Tage, aber die WSL bestätigt, dass Mary Fowlers Ziel-Dürre offiziell vorbei ist."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-15T20:19:09+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-16/mary-fowler-goal-manchester-city-crystal-palace-wsl/107504690"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 35,
+   "topic": "wirtschaft",
+   "title": "Investoren bieten ₦1,28 Billionen für FGN-Anleihen; DMO zugeteilt ₦1,18 Billionen",
+   "summary": [],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T11:46:38+00:00",
+   "links": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/business/business-news/932904-investors-bid-%e2%82%a61-28-trillion-for-fgn-bonds-dmo-allots-%e2%82%a61-18-trillion.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 36,
+   "topic": "technologie",
+   "title": "Drei ehemalige Sequoia-Investoren sammeln $ 335 Millionen, um 20 Wetten auf indische Gründer zu machen",
+   "summary": [
+    "Die Venture-Firma zielt darauf ab, indische Gründer mit anfänglichen Schecks von 5 Millionen bis 30 Millionen US-Dollar zu unterstützen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T00:30:00+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 37,
+   "topic": "wirtschaft",
+   "title": "Modi beschuldigt \"klaren Interessenkonflikt\" wegen Rallye-Finanzierung für Diaspora",
+   "summary": [
+    "Der Sponsor von Toronto Rallye leitet auch ein Konglomerat, das für den Erwerb einer Mehrheitsbeteiligung an der indischen Großbank freigegeben wurde."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T12:49:57+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 38,
+   "topic": "deutschland",
+   "title": "Wie mit falschen Banksys Geld gemacht wird",
+   "summary": [
+    "Eine internationale Recherche zeigt: Auktionshäuser und Galerien weltweit verkaufen massenhaft mutmaßliche Banksy-Fälschungen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T07:04:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/panorama/kriminalitaet/banksy-faelschungen-autionshaeuser-galerien-street-art-kuenstler-100.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/panorama/kriminalitaet/banksy-faelschungen-autionshaeuser-galerien-street-art-kuenstler-100.html",
+     "title": "",
+     "text": [
+      "Auch in Deutschland."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "topic": "europa",
+   "title": "Ein Milliardär geschlagen, Spanien gekrönt: 2026 in Bildern, Teil zwei",
+   "summary": [
+    "Von Klima- und Lebenshaltungskostenprotesten bis hin zum Triumph der spanischen FIFA-Weltmeisterschaft im Juli brachte die zweite Hälfte des Jahres 2026 Aufruhr und Spektakel auf mehreren Kontinenten.",
+    "Dies ist der zweite von zwei Teilen, die durch die Arbeit von Fotografen, die dort waren, auf das Jahr zurückblicken.",
+    "Daneben kamen Katastrophen, politische Verschiebungen und Momente des gewöhnlichen Lebens, die unabhängig davon weitergeführt wurden."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T05:30:00+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-16-world-cup-glory-protests-and-more-2026-in-pictures-part-two/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 40,
+   "topic": "technologie",
+   "title": "Cash Cow? Halters intelligente Halsbänder haben es jetzt mit 5,3 Milliarden Dollar bewertet",
+   "summary": [
+    "Investoren sind seit Jahren von agtech geflohen, aber sie sind anscheinend immer noch glücklich, auf die Kuh zu setzen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T00:28:40+00:00",
+   "links": [
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 41,
+   "topic": "deutschland",
+   "title": "CDU-Staatssekretär in der AfD-Regierung: Mohrings Wohnhaus stand kurz vor Zwangsversteigerung",
+   "summary": [
+    "CDU-Politiker Mike Mohring ist in Sachsen-Anhalt nun Staatssekretär im Finanzministerium.",
+    "Privat drohte ihm eine Zwangsversteigerung."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T13:43:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/CDU-Staatssekretaer-in-der-AfD-Regierung/!6239122/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/CDU-Staatssekretaer-in-der-AfD-Regierung/!6239122/",
+     "title": "",
+     "text": [
+      "Er bestreitet einen Zusammenhang."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "topic": "sport",
+   "title": "McGrath-Stars in Aussie ODI gewinnen über Sri Lanka",
+   "summary": [
+    "Tahlia McGrath beansprucht ihren ersten internationalen Fünf-Wicket-Hol, der Australiens dominanten ODI-Sieg über Sri Lanka anführt."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-15T19:33:58+00:00",
+   "links": [
+    {
+     "source": "ABC News Australia",
+     "country": "Australien",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.abc.net.au/news/2026-12-16/cricket-australia-defeats-sri-lanka-odi-tahlia-mcgrath/107504634"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 43,
+   "topic": "wirtschaft",
+   "title": "Japans Yen rutscht weiter und nähert sich einem Tiefpunkt, der eine Intervention auslöste",
+   "summary": [
+    "Die Währung sinkt unter 162 pro Dollar, ein Tief von fast 40 Jahren, das zu einer gemeinsamen Reaktion zwischen den USA und Japan führte."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T09:44:09+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 44,
+   "topic": "deutschland",
+   "title": "Diese Gesetze will der Bundestag 2026 noch beschließen",
+   "summary": [
+    "In der letzten Sitzungswoche vor der Winterpause ist die Tagesordnung im Bundestag prall gefüllt.",
+    "Vorhaben zur Autobahn-GmbH und zum Mietrecht dürften noch für Diskussionen sorgen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T06:48:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/bundestag-vor-winterpause-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 45,
+   "topic": "gesundheit",
+   "title": "Africa CDC fordert Westafrika auf, eine Scorecard für die Transformation von PHCs zu erstellen",
+   "summary": [
+    "Er sagte, die westafrikanischen Länder sollten sich auf drei oder vier Schlüsselindikatoren einigen, die jährlich überwacht werden könnten, wenn sich die Gesundheitsminister treffen, um die Fortschritte zu überprüfen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T13:38:19+00:00",
+   "links": [
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/health/health-news/932920-africa-cdc-urges-west-africa-to-establish-scorecard-for-phcs-transformation.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 46,
+   "topic": "klima",
+   "title": "„Motorsäge zur Entwaldung“: El Niño hilft bei illegaler Brandstiftung",
+   "summary": [
+    "Das Klimaphänomen sorgt in Brasilien für unübersichtlich viele Waldbrände.",
+    "Farmer nutzen das, um gezielt Feuer zu legen und sich Land anzueignen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T13:11:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Motorsaege-zur-Entwaldung/!6238972/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 47,
+   "topic": "gesundheit",
+   "title": "Anthrax-infiziertes Nilpferdfleisch tötet fünf Menschen und schickt 23 ins Krankenhaus in Kenia",
+   "summary": [
+    "Anthrax, das sich durch Bakterien im Boden ausbreitet, infiziert häufig Weidevieh und Wildtiere, kann aber Menschen mit Symptomen wie Hautläsionen, Blasen und geschwollenen Lymphknoten töten."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T09:26:46+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 48,
+   "topic": "wirtschaft",
+   "title": "Frauen verdienen nach wie vor deutlich weniger als Männer",
+   "summary": [
+    "Etwas ist die Lohnungleichheit gesunken - dennoch verdienen Frauen 15 Prozent weniger als ihre männlichen Kollegen.",
+    "Besonders trifft es westdeutsche Frauen in höheren Positionen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T12:16:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/gender-pay-gap-leicht-verkleinert-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 49,
+   "topic": "europa",
+   "title": "\"Zeit zu handeln ist jetzt\": ICC fordert die EU auf, Maßnahmen zu ergreifen, um sie vor US-Sanktionen zu schützen",
+   "summary": [
+    "Das Europäische Parlament verlieh dem IStGH 2026 den Sacharow-Preis für geistige Freiheit und lobte ihn als \"entscheidenden Akteur im globalen Kampf gegen die Straflosigkeit\"."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-15T15:00:23+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 50,
+   "topic": "wirtschaft",
+   "title": "VW-Aufsichtsrat stimmt Audi‑Werk in Georgia zu",
+   "summary": [
+    "Der Aufsichtsrat von VW hat den Weg für den Bau eines Audi-Werks in Georgia freigemacht.",
+    "Im Oktober hatte Audi-Chef Döllner die Pläne bei einer Veranstaltung mit Trump angekündigt."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T11:07:06+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/audi-werk-usa-volkswagen-aufsichtsrat-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 51,
+   "topic": "wirtschaft",
+   "title": "Ifo-Prognose sieht vor allem für Sachsen schwierige Zeiten",
+   "summary": [
+    "Die strukturellen Unterschiede zwischen der Wirtschaft in Ost und West bleiben.",
+    "Rüstungsausgaben, KI-Boom und gestiegener Export entfalten im Osten nur eine geringe Wirkung."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T10:04:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/ostdeutschland-wirtschaft-wachstum-prognose-ifo-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 52,
+   "topic": "gesundheit",
+   "title": "Aktuelle Pressemitteilungen des ZDF",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T14:51:24+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://presseportal.zdf.de/pressemitteilungen/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 53,
+   "topic": "sport",
+   "title": "\"Door closed forever\" für Spieler, die IPL verlassen und sich dem Rivalen PSL angeschlossen haben",
+   "summary": [
+    "Mitchell Marsh, Marco Jansen und Liam Livingstone sehen sich möglichen Verboten von indischem Cricket gegenüber, auch von zukünftigen IPL-Editionen."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T12:40:50+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 54,
+   "topic": "kultur",
+   "title": "Mehr als 50 Verletzte bei Explosion während des Dorffestes in Kolumbien",
+   "summary": [
+    "Der kolumbianische Präsident Abelardo De La Espriella hat gelobt, seit seinem Amtsantritt im August Krieg gegen Drogenhändler zu führen und hat die Unterstützung von US-Präsident Donald Trump erhalten."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-15T15:38:02+00:00",
+   "links": [
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 55,
+   "topic": "klima",
+   "title": "G20-Gipfel: Trump will Fossile wieder groß machen",
+   "summary": [
+    "Beim G20-Gipfel trommelt der US-Präsident für Öl, Gas und Kohle.",
+    "Von der Klimakrise ist im Abschlussdokument keine Rede."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T09:18:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/G20-Gipfel/!6238943/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 56,
+   "topic": "klima",
+   "title": "Klimakrise und El Niño: El Niño sorgt für Starkregen, Dürre, Krankheit – und Schnee?",
+   "summary": [
+    "Das Wetterphänomen El Niño erreicht bald seinen Höhepunkt, sagen Forscher:innen.",
+    "Richtig vorbei ist es demnach erst im Frühling."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T06:06:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Klimakrise-und-El-Nino/!6238725/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 57,
+   "topic": "europa",
+   "title": "Präsidentschaftswahl in Frankreich: Der rechtsliberale Überraschungskandidat",
+   "summary": [
+    "Frankreichs Wahlkampf ist möglicherweise wieder offen: Der Bürgermeister von Cannes, David Lisnard, macht Le Pen und Mélenchon jetzt Konkurrenz."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T05:53:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Praesidentschaftswahl-in-Frankreich/!6238684/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 58,
+   "topic": "gesundheit",
+   "title": "Schon wenige Minuten intensiver Alltagsaktivität mit geringerem Demenzrisiko assoziiert",
+   "summary": [
+    "Das zeigt eine Auswertung von Daten der UK Biobank im British Journal of Sports Medicine (2026; DOI: 10.1136/bjsports-2026-111776).",
+    "Peking – Bereits wenige Minuten intensiver körperlicher Alltagsaktivität pro Tag sind bei Erwachsenen, die keinen Sport treiben, mit einem deutlich niedrigeren Demenzrisiko assoziiert."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T14:51:33+00:00",
+   "links": [
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/schon-wenige-minuten-intensiver-alltagsaktivitat-mit-geringerem-demenzrisiko-assoziiert-7d92bd54-6079-48ba-b18d-a0a03892c211"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 59,
+   "topic": "gesundheit",
+   "title": "Chronische Nierenkrankheit: Albuminwerte im Normbereich mit erhöhtem Sterberisiko assoziiert",
+   "summary": [
+    "Stockholm – Bei Menschen mit chronischer Nierenkrankheit gehen bereits höhere Albuminkonzentrationen im Urin innerhalb des bislang als normal geltenden Bereichs mit einem erhöhten Sterberisiko, häufigeren kardiovaskulären Ereignissen und einem schnelleren Verlust der Nierenfunktion einher."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T14:51:01+00:00",
+   "links": [
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/chronische-nierenkrankheit-albuminwerte-im-normbereich-mit-erhohtem-sterberisiko-assoziiert-0c525fdc-9120-4f5e-b7da-208ec55ba814"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 60,
+   "topic": "sport",
+   "title": "Sundowns marschieren nach Palmeiras Triumph mit Europameister PSG im Visier",
+   "summary": [
+    "Der afrikanische Meister Mamelodi Sundowns schlug Palmeiras 5-4 in einer nagelbeißenden Begegnung, um ihren Platz im Fifa Intercontinental Cup Finale zu buchen.",
+    "Sie stehen vor einem strengen Test gegen den Europameister PSG."
+   ],
+   "machine_translated": true,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-16T12:52:16+00:00",
+   "links": [
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-16-sundowns-march-on-after-palmeiras-triumph-with-european-champions-psg-in-their-sights/"
+    }
+   ],
+   "details": []
+  }
+ ],
+ "sources": [
+  {
+   "name": "ZDFheute",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "taz",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Genossenschaft",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Golem",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "privat",
+   "ok": true,
+   "items": 39,
+   "reason": ""
+  },
+  {
+   "name": "Euronews",
+   "country": "Frankreich",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Carbon Brief",
+   "country": "Großbritannien",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 12,
+   "reason": ""
+  },
+  {
+   "name": "NPR",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "TechCrunch",
+   "country": "USA",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 20,
+   "reason": ""
+  },
+  {
+   "name": "Al Jazeera",
+   "country": "Katar",
+   "language": "en",
+   "ownership": "staatlich finanziert",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "MercoPress",
+   "country": "Uruguay",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Daily Maverick",
+   "country": "Südafrika",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Dawn",
+   "country": "Pakistan",
+   "language": "en",
+   "ownership": "privat",
+   "ok": false,
+   "items": 0,
+   "reason": "HTTP 403"
+  },
+  {
+   "name": "ABC News Australia",
+   "country": "Australien",
+   "language": "en",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "Deutsches Ärzteblatt",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Verbandsverlag",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "KFF Health News",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Premium Times",
+   "country": "Nigeria",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 15,
+   "reason": ""
+  }
+ ],
+ "markets": {
+  "available": false,
+  "source": "Yahoo Finance, Kurse verzögert und ohne Gewähr",
+  "failed": [
+   "DAX",
+   "MDAX",
+   "Euro Stoxx 50",
+   "S&P 500",
+   "Nasdaq 100",
+   "Nikkei 225",
+   "Hang Seng",
+   "Euro in US-Dollar",
+   "Gold (Feinunze)",
+   "Brent-Öl (Barrel)",
+   "US-Anleihe 10 Jahre (Rendite)",
+   "Bitcoin",
+   "SAP",
+   "Siemens",
+   "Siemens Energy",
+   "Allianz",
+   "Munich Re",
+   "Deutsche Telekom",
+   "Deutsche Bank",
+   "Rheinmetall",
+   "Hensoldt",
+   "Infineon",
+   "Mercedes-Benz",
+   "BMW",
+   "Volkswagen",
+   "BASF",
+   "Bayer",
+   "DHL Group",
+   "Airbus",
+   "ASML",
+   "Novo Nordisk",
+   "Vestas",
+   "Shell",
+   "BAE Systems",
+   "Nvidia",
+   "Microsoft",
+   "Apple",
+   "Alphabet (Google)",
+   "Amazon",
+   "Meta",
+   "Tesla",
+   "Broadcom",
+   "Palantir",
+   "JPMorgan Chase",
+   "Eli Lilly",
+   "Lockheed Martin",
+   "TSMC",
+   "Alibaba",
+   "BYD"
+  ]
+ }
+}
