@@ -1,0 +1,1082 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T10:02:41.487466+00:00",
+ "window_hours": 24,
+ "top_count": 5,
+ "translator": "Argos Translate",
+ "embedder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "warnings": [],
+ "topics": [
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "europa",
+   "label": "Europa"
+  },
+  {
+   "id": "weltpolitik",
+   "label": "Weltpolitik"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft & Finanzen"
+  },
+  {
+   "id": "wissenschaft",
+   "label": "Wissenschaft"
+  },
+  {
+   "id": "technologie",
+   "label": "Technologie & KI"
+  },
+  {
+   "id": "klima",
+   "label": "Klima & Umwelt"
+  },
+  {
+   "id": "gesundheit",
+   "label": "Gesundheit"
+  },
+  {
+   "id": "kultur",
+   "label": "Kultur"
+  },
+  {
+   "id": "sport",
+   "label": "Sport"
+  }
+ ],
+ "stories": [
+  {
+   "rank": 1,
+   "topic": "weltpolitik",
+   "title": "US-Kongress kippt Trumps Veto gegen Epstein-Gesetz",
+   "summary": [
+    "Ganze 405 Abgeordnete haben das Veto des Präsidenten überstimmt.",
+    "Schlappe für den US-Präsidenten: Nach dem Repräsentantenhaus hat auch der Senat das Veto von Trump gegen ein Gesetz zur weiteren Aufarbeitung des Epstein-Skandals überstimmt.",
+    "Das Repräsentantenhaus will die Freigabe bisher geschwärzter Infos in den Epstein Files."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 5,
+   "region_count": 4,
+   "published": "2026-12-18T07:45:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/epstein-akten-trump-veto-100.html"
+    },
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Kongress-ueberstimmt-Trump-Veto/!6239644/"
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-18-defying-trump-republican-congress-quickly-overrides-his-epstein-veto/"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/US-Parlament-zu-Epstein-Files/!6239400/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Kongress-ueberstimmt-Trump-Veto/!6239644/",
+     "title": "Kongress überstimmt Trump-Veto: Epstein-Gesetz kann in Kraft treten",
+     "text": [
+      "Mit klarer Mehrheit kippt der Kongress Trumps Veto gegen das Epstein-Gesetz.",
+      "Auch aus den eigenen Reihen erfährt der US-Präsident Widerstand."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/US-Parlament-zu-Epstein-Files/!6239400/",
+     "title": "US-Parlament zu Epstein Files: Dicke Schlappe für Trump",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "topic": "europa",
+   "title": "Strafe für Tiktok: Änderungen nur scheibchenweise",
+   "summary": [
+    "Tiktok bekommt in der EU eine Milliardenstrafe und wehrt sich.",
+    "Meta kündigt Zeitlimits für US-Nutzer:innen an.",
+    "Die beiden Fälle sind symptomatisch."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-17T22:09:22+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Strafe-fuer-Tiktok/!6239360/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 3,
+   "topic": "klima",
+   "title": "Labour-Partei in London: Labours Weihnachtslektüre für zehn Jahre",
+   "summary": [
+    "In Großbritannien stellt die sozialdemokratische Regierung von Premier Andy Burnham ihren Zehn-Jahres-Plan vor.",
+    "Kernpunkte liegen in der Sozialpolitik."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-17T17:56:27+00:00",
+   "links": [
+    {
+     "source": "Carbon Brief",
+     "country": "Großbritannien",
+     "ownership": "gemeinnützig",
+     "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Labour-Partei-in-London/!6239558/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 4,
+   "topic": "weltpolitik",
+   "title": "Feuert Burnham jetzt die Lords?",
+   "summary": [
+    "Der britische Premier will dicke Bretter bohren: Ein Zehnjahresplan für eine Grundsanierung des Vereinigten Königreichs - denn das Land braucht Reformen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-18T09:06:24+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/burnham-grossbritannien-oberhaus-abschaffung-reform-100.html"
+    },
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-to-abolish-the-house-of-lords"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/ausland/burnham-grossbritannien-oberhaus-abschaffung-reform-100.html",
+     "title": "",
+     "text": [
+      "Kann er sie durchsetzen?"
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "topic": "weltpolitik",
+   "title": "Proteste in Israel: Zusammenstöße zwischen Regierungsgegnern und Polizei",
+   "summary": [
+    "Wieder gab es Ausschreitungen – und dutzende Festnahmen.",
+    "Wieder gingen Gegner der neuen Regierung auf die Straße."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-18T09:12:12+00:00",
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Proteste-in-Israel/!6239654/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 6,
+   "topic": "weltpolitik",
+   "title": "Philippinische Ex-Vizepräsidentin: Senat stellt Sara Duterte still",
+   "summary": [
+    "Im „Drogenkrieg“ ihres Vaters starben rund 30.000 Menschen, sie selbst konnte finanzielle Unklarheiten nicht erklären.",
+    "Wer nun zur Präsidentin kandidieren könnte."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-17T17:28:00+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Philippinische-Ex-Vizepraesidentin/!6239389/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 7,
+   "topic": "deutschland",
+   "title": "Umgang mit AfD: Warum der Ländervorstoß umstritten ist",
+   "summary": [
+    "Der Bundesrat entscheidet über die Einrichtung einer Arbeitsgruppe, die unter anderem prüfen soll, ob Voraussetzungen für ein Verbotsverfahren vorliegen.",
+    "Die CSU lehnt die Einrichtung einer Bund-Länder-Gruppe zum Umgang mit der AfD ab und macht einen alternativen Vorschlag."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-18T08:23:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-bundesrat-bundeslaender-initiative-verbotsverfahren-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Pruefung-von-AfD-Verbotsverfahren/!6239646/"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-bundesrat-bundeslaender-initiative-verbotsverfahren-100.html",
+     "title": "",
+     "text": [
+      "Wie umgehen mit der AfD?"
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Pruefung-von-AfD-Verbotsverfahren/!6239646/",
+     "title": "Prüfung von AfD-Verbotsverfahren: CSU will keine Bund-Länder-Arbeitsgruppe",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "topic": "wirtschaft",
+   "title": "Gasheizung: Was Wirtschaftsweise und Ministerin empfehlen",
+   "summary": [
+    "Die Gaspreise sind hoch, die Füllstände niedrig.",
+    "Ministerin Reiche beobachtet eine Umstellung auf Wärmepumpen.",
+    "Die deutschen Gasspeicher sind ungewöhnlich leer."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-18T08:24:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/gas-heizung-preise-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Reiche-zu-Gasspeichern/!6239652/"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/wirtschaft/gas-heizung-preise-100.html",
+     "title": "",
+     "text": [
+      "Daher rät die Wirtschaftsweise Schnitzer zur Abkehr von Fossilen."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Reiche-zu-Gasspeichern/!6239652/",
+     "title": "Reiche zu Gasspeichern: „Werden über den Winter kommen“",
+     "text": [
+      "Wirtschaftsministerin Reiche sieht aber kein Problem: Die hohen Preise würden zum Sparen anregen."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "topic": "deutschland",
+   "title": "Israel und Deutschland besiegeln Milliarden-Rüstungsdeal",
+   "summary": [
+    "Israel und Deutschland haben einen Rüstungsdeal in Milliardenhöhe geschlossen.",
+    "Der Vertrag sieht vor, die Bundeswehr mit Boden-Boden-Raketen und Übungsraketen zu beliefern.",
+    "Die Bundeswehr will Präzisionsraketen von Elbit Systems, eine gemeinsame Produktion in Deutschland ist geplant."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-17T21:04:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/israel-deutschland-ruestungsdeal-milliarden-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Deutsch-israelische-Waffengeschaefte/!6239619/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Deutsch-israelische-Waffengeschaefte/!6239619/",
+     "title": "Deutsch-israelische Waffengeschäfte: Historischer Milliarden-Rüstungsdeal mit Israel",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "topic": "deutschland",
+   "title": "Welches Signal vom Scheuer-Urteil ausgeht",
+   "summary": [
+    "Sechs Monate Haftstrafe auf Bewährung: So lautet das Urteil des Berliner Landgerichts gegen Ex-Minister Scheuer - wegen einer Falschaussage im Maut-Komplex.",
+    "Ex-Verkehrsminister Andreas Scheuer (CSU) wird vom Landgericht Berlin zu sechs Monaten Haft auf Bewährung verurteilt.",
+    "Eine Haftstrafe gegen einen Ex-Bundesminister wegen eines Vergehens in seiner Amtszeit ist einmalig – wie es auch die Unfähigkeit von Andreas Scheuer als Ressortchef war."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-17T18:53:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/scheuer-urteil-maut-signal-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Gericht-verurteilt-Maut-Minister-Scheuer/!6239387/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Haftstrafe-gegen-Ex-Verkehrsminister/!6239356/"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/deutschland/scheuer-urteil-maut-signal-100.html",
+     "title": "",
+     "text": [
+      "Welches Signal hat das?"
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Gericht-verurteilt-Maut-Minister-Scheuer/!6239387/",
+     "title": "Gericht verurteilt Maut-Minister Scheuer: „Vermeintlich kleine Lüge“",
+     "text": [
+      "Die Verteidigung will in Revision gehen."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Haftstrafe-gegen-Ex-Verkehrsminister/!6239356/",
+     "title": "Haftstrafe gegen Ex-Verkehrsminister: Andreas Scheuers Schmierenkomödie hat Konsequenzen",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "topic": "deutschland",
+   "title": "Diplomatische Lösung im Ukraine-Krieg",
+   "summary": [
+    "Debatte im Deutschen Bundestag zum Thema \"Diplomatische Lösung im Ukraine-Krieg\"",
+    "Am Berliner LCB sprachen der slowakische Autor Michal Hvorecký und die serbische Regisseurin Tanja Šljivar bei einer Debatte über die Macht der Zivilgesellschaft."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-17T18:25:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.phoenix.de/sendungen/ereignisse/phoenix-vor-ort/ua-live---118-sitzung-des-a-5254428.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Suedosteuropaeisches-Panel-am-LCB-Berlin/!6239391/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Suedosteuropaeisches-Panel-am-LCB-Berlin/!6239391/",
+     "title": "Südosteuropäisches Panel am LCB Berlin: Langweilig wird sie nie, die Basisdemokratie",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "topic": "technologie",
+   "title": "Urheberrecht und KI: KI-Training und die Frage nach dem Forschungsprivileg",
+   "summary": [
+    "Der BGH gibt die Grundsatzfragen an den EuGH ab.",
+    "Der Bundesgerichtshof (BGH) hat dazu Fragen an den EuGH.",
+    "Ein Fotograf will verhindern, dass mit seinen Fotos ohne Bezahlung KI trainiert wird."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2026-12-18T07:20:01+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Urheberrecht-und-KI/!6239318/"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/ki-training-bgh-laesst-eugh-ueber-fotos-in-ki-datensaetzen-entscheiden-2612-216531.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "url": "https://www.golem.de/news/ki-training-bgh-laesst-eugh-ueber-fotos-in-ki-datensaetzen-entscheiden-2612-216531.html",
+     "title": "KI-Training: BGH lässt EuGH über Fotos in KI-Datensätzen entscheiden",
+     "text": [
+      "Ein Fotograf wehrt sich gegen die Nutzung seines Bildes für KI-Trainingsdaten."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "topic": "deutschland",
+   "title": "Schwesig: \"Union muss überhaupt gar nicht besorgt sein\"",
+   "summary": [
+    "Die designierte SPD-Chefin Manuela Schwesig weicht der Frage, ob sie ein linkes Bündnis auf Bundesebene anstrebt, aus.",
+    "Und sendet in Sachen Rentenreform Signale."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-18T06:35:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/illner-schwesig-spd-schwarz-rot-rentenreform-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 14,
+   "topic": "deutschland",
+   "title": "Eingriff ins Grundrecht oder Zugriff auf Täter?",
+   "summary": [
+    "Die Bundesregierung will digitale Spuren für Ermittlungen länger verfügbar machen.",
+    "Warum die geplante Speicherpflicht umstritten ist."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-18T05:51:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/briefing/ip-adressen-datenschutz-srowig-zdfheute-update-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 15,
+   "topic": "deutschland",
+   "title": "Entscheidung im Bundesrat: Grünes Licht für Spritpreisdeckel ab Januar",
+   "summary": [
+    "Die Bundesregierung macht den Ländern beim Spritpreisdeckel noch Zugeständnisse.",
+    "Dadurch wird ein Vermittlungsausschuss verhindert."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-18T09:56:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Entscheidung-im-Bundesrat/!6239688/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 16,
+   "topic": "deutschland",
+   "title": "Wehrübungen für Reservisten werden verpflichtend",
+   "summary": [
+    "Reservisten der Bundeswehr können künftig bis zu zwölf Wochen pro Jahr zu Übungen herangezogen werden.",
+    "Ihre Zustimmung und die der Arbeitgeber ist dafür nicht mehr nötig."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-18T03:30:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/reserve-bundeswehr-gesetz-uebungen-verstaerkung-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 17,
+   "topic": "gesundheit",
+   "title": "Aktuelle Pressemitteilungen des ZDF",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-18T10:02:01+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://presseportal.zdf.de/pressemitteilungen/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 18,
+   "topic": "klima",
+   "title": "Klimaklage: Druckwelle gegen RWE",
+   "summary": [
+    "Ein peruanischer Bergführer klagte bereits gegen den Konzern.",
+    "Jetzt wollen neue Klä­ge­r:in­nen RWE für seinen Anteil am Klimawandel zur Verantwortung ziehen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-18T03:13:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Klimaklage-gegen-Energieriesen/!6239393/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 19,
+   "topic": "europa",
+   "title": "Aktuelle Stunde zum EU-Indien-Freihandeslabkommen",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-17T14:11:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5255657"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 20,
+   "topic": "klima",
+   "title": "Krieg auch gegens Klima: Nie wurde mehr Kohle verfeuert als 2026",
+   "summary": [
+    "Mit 8,9 Milliarden Tonnen Kohle hat der Verbrauch ein neues Rekrodhoch erreicht.",
+    "Interessant sind die Gründe und trotz allem gibt es einen Lichtblick."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-17T16:32:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Krieg-auch-gegens-Klima/!6239392/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 21,
+   "topic": "gesundheit",
+   "title": "Neues Gesetz soll Beschäftigte im Gesundheitswesen besser schützen",
+   "summary": [
+    "Berlin – Der Gesetzgeber hat mit dem GKV-Beitragssatzstabilisierungsgesetz eine Teilarbeitsunfähigkeit eingeführt.",
+    "Berlin – Angriffe unter anderem auf Beschäftigte im Gesundheitswesen wie zum Beispiel Rettungskräfte und Mediziner sollen schärfer geahndet werden.",
+    "Versicherten, die infolge einer nicht nur geringfügigen Erkrankung absehbar länger arbeitsunfähig sein werden, soll so eine frühzeitige, freiwillige und flexible Teilhabe am Arbeitsleben ermöglicht werden."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-17T17:13:56+00:00",
+   "links": [
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/neues-gesetz-soll-beschaftigte-im-gesundheitswesen-besser-schutzen-8db2b5dc-1da6-4754-bdbe-afe833d5ed31"
+    },
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/gemeinsamer-bundesausschuss-beschliesst-details-zur-teilarbeitsunfahigkeit-eb8b5e22-342e-4fda-9ff5-8258cdd566ea"
+    }
+   ],
+   "details": [
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "url": "https://www.aerzteblatt.de/news/neues-gesetz-soll-beschaftigte-im-gesundheitswesen-besser-schutzen-8db2b5dc-1da6-4754-bdbe-afe833d5ed31",
+     "title": "",
+     "text": [
+      "Der Bundestag hat gestern erstmals über einen Gesetzentwurf der Regierung zur Stärkung des strafrechtlichen Schutzes des Gemeinwesens beraten."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "url": "https://www.aerzteblatt.de/news/gemeinsamer-bundesausschuss-beschliesst-details-zur-teilarbeitsunfahigkeit-eb8b5e22-342e-4fda-9ff5-8258cdd566ea",
+     "title": "Gemeinsamer Bundesausschuss beschließt Details zur Teilarbeitsunfähigkeit",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "topic": "gesundheit",
+   "title": "Große Einigkeit mit Kliniken: Bremen weist Leistungsgruppen zu",
+   "summary": [
+    "Verhandelt wird für rund 60.000 Ärzte der kommunalen Kliniken.",
+    "Damit setzt das Bundesland die Vorgaben der bundesweiten Krankenhausreform zum 1.",
+    "Bisherige Versorgungsaufträge laufen bis zum 30."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-17T17:09:22+00:00",
+   "links": [
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/grosse-einigkeit-mit-kliniken-bremen-weist-leistungsgruppen-zu-af680e30-e7ac-481a-8f05-cd18e0c79b76"
+    },
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/arztegewerkschaft-tarifrunde-dreht-sich-um-gehalt-rufbereitschaft-und-schichtdienst-658f15b4-7795-41ad-8454-606f633aa48b"
+    }
+   ],
+   "details": [
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "url": "https://www.aerzteblatt.de/news/grosse-einigkeit-mit-kliniken-bremen-weist-leistungsgruppen-zu-af680e30-e7ac-481a-8f05-cd18e0c79b76",
+     "title": "",
+     "text": [
+      "Bremen – Der Stadtstaat Bremen hat erstmalig den Krankenhäusern Leistungsgruppen zugeteilt.",
+      "Über die Zuweisung informierte gestern die Bremer Gesundheitssenatorin.",
+      "Januar 2027 um.",
+      "Juni 2027 weiter."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "url": "https://www.aerzteblatt.de/news/arztegewerkschaft-tarifrunde-dreht-sich-um-gehalt-rufbereitschaft-und-schichtdienst-658f15b4-7795-41ad-8454-606f633aa48b",
+     "title": "Ärztegewerkschaft: Tarifrunde dreht sich um Gehalt, Rufbereitschaft und Schichtdienst",
+     "text": [
+      "Berlin – Der Marburger Bund (MB) will mit Forderungen nach mehr Gehalt sowie besseren Bedingungen für Rufbereitschaft und Schichtdienst in die Tarifgespräche mit der Vereinigung der kommunalen Arbeitgeberverbände (VKA) im kommenden Jahr gehen."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "topic": "gesundheit",
+   "title": "Intensivstation: Zweifel am Nutzen von Oseltamivir bei schwerer Influenza",
+   "summary": [
+    "Vancouver – Bei kritisch kranken Personen mit Influenza bringt eine Therapie mit Oseltamivir wohl nichts."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-17T17:07:22+00:00",
+   "links": [
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/intensivstation-zweifel-am-nutzen-von-oseltamivir-bei-schwerer-influenza-26f303df-ff02-4300-be41-2bc20ddaca98"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 24,
+   "topic": "kultur",
+   "title": "Neue Keramik aus Ghana in Hamburg: Erinnerung ist Sandarbeit",
+   "summary": [
+    "Gefäße des Keramikkünstlers Kobina Adusah zeigt Hamburgs Museum für Kunst und Gewerbe: Ihr Rohmaterial sind Böden Ghanas, die viel bezeugen können."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-18T08:32:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Neue-Keramik-aus-Ghana-in-Hamburg/!6225756/"
+    }
+   ],
+   "details": []
+  }
+ ],
+ "sources": [
+  {
+   "name": "ZDFheute",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "taz",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Genossenschaft",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Golem",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "privat",
+   "ok": true,
+   "items": 38,
+   "reason": ""
+  },
+  {
+   "name": "Euronews",
+   "country": "Frankreich",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Carbon Brief",
+   "country": "Großbritannien",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 12,
+   "reason": ""
+  },
+  {
+   "name": "NPR",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "TechCrunch",
+   "country": "USA",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 20,
+   "reason": ""
+  },
+  {
+   "name": "Al Jazeera",
+   "country": "Katar",
+   "language": "en",
+   "ownership": "staatlich finanziert",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "MercoPress",
+   "country": "Uruguay",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Daily Maverick",
+   "country": "Südafrika",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Dawn",
+   "country": "Pakistan",
+   "language": "en",
+   "ownership": "privat",
+   "ok": false,
+   "items": 0,
+   "reason": "HTTP 403"
+  },
+  {
+   "name": "ABC News Australia",
+   "country": "Australien",
+   "language": "en",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "Deutsches Ärzteblatt",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Verbandsverlag",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "KFF Health News",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Premium Times",
+   "country": "Nigeria",
+   "language": "en",
+   "ownership": "privat",
+   "ok": false,
+   "items": 0,
+   "reason": "keine lesbaren Einträge"
+  }
+ ],
+ "markets": {
+  "available": false,
+  "source": "Yahoo Finance, Kurse verzögert und ohne Gewähr",
+  "failed": [
+   "DAX",
+   "MDAX",
+   "Euro Stoxx 50",
+   "S&P 500",
+   "Nasdaq 100",
+   "Nikkei 225",
+   "Hang Seng",
+   "Euro in US-Dollar",
+   "Gold (Feinunze)",
+   "Brent-Öl (Barrel)",
+   "US-Anleihe 10 Jahre (Rendite)",
+   "Bitcoin",
+   "SAP",
+   "Siemens",
+   "Siemens Energy",
+   "Allianz",
+   "Munich Re",
+   "Deutsche Telekom",
+   "Deutsche Bank",
+   "Rheinmetall",
+   "Hensoldt",
+   "Infineon",
+   "Mercedes-Benz",
+   "BMW",
+   "Volkswagen",
+   "BASF",
+   "Bayer",
+   "DHL Group",
+   "Airbus",
+   "ASML",
+   "Novo Nordisk",
+   "Vestas",
+   "Shell",
+   "BAE Systems",
+   "Nvidia",
+   "Microsoft",
+   "Apple",
+   "Alphabet (Google)",
+   "Amazon",
+   "Meta",
+   "Tesla",
+   "Broadcom",
+   "Palantir",
+   "JPMorgan Chase",
+   "Eli Lilly",
+   "Lockheed Martin",
+   "TSMC",
+   "Alibaba",
+   "BYD"
+  ]
+ }
+}
