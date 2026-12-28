@@ -1,0 +1,2942 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T12:26:19.952149+00:00",
+ "window_hours": 24,
+ "top_count": 5,
+ "translator": "Argos Translate",
+ "embedder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "warnings": [],
+ "topics": [
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "europa",
+   "label": "Europa"
+  },
+  {
+   "id": "weltpolitik",
+   "label": "Weltpolitik"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft & Finanzen"
+  },
+  {
+   "id": "wissenschaft",
+   "label": "Wissenschaft"
+  },
+  {
+   "id": "technologie",
+   "label": "Technologie & KI"
+  },
+  {
+   "id": "klima",
+   "label": "Klima & Umwelt"
+  },
+  {
+   "id": "gesundheit",
+   "label": "Gesundheit"
+  },
+  {
+   "id": "kultur",
+   "label": "Kultur"
+  },
+  {
+   "id": "sport",
+   "label": "Sport"
+  }
+ ],
+ "stories": [
+  {
+   "rank": 1,
+   "topic": "weltpolitik",
+   "title": "Bundesregierung ruft zu Deeskalation auf",
+   "summary": [
+    "Das US-Militär hat laut Präsident Trump Ziele in Kuba angegriffen.",
+    "Die USA haben in der vergangenen Nacht Kuba angegriffen.",
+    "Dabei geht es US-Präsident Trump nicht nur um militärische Ziele oder wirtschaftliche Interessen."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 10,
+   "region_count": 7,
+   "published": "2026-12-28T12:15:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/kuba-usa-angriff-trump-reaktionen-spd-linke-parteien-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/usa-trump-ziele-kuba-was-erreichen-faq-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html"
+    },
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+    },
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+    },
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/28/us-strikes-havana-port-trump-says-cuban-drone-programme-destroyed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2054345/trump-says-us-military-launched-precision-strike-against-cuba-targeting-drone-missile-programme"
+    },
+    {
+     "source": "Daily Maverick",
+     "country": "Südafrika",
+     "ownership": "privat",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-28-us-hit-military-targets-in-cuba-says-trump/"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2054356/the-united-states-history-of-military-interventions-in-latin-america"
+    },
+    {
+     "source": "Premium Times",
+     "country": "Nigeria",
+     "ownership": "privat",
+     "url": "https://www.premiumtimesng.com/news/headlines/935216-updated-us-attacks-cuba.html"
+    },
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2026/12/28/us-builds-up-military-presence-near-cuba-as-trump-speaks-of-liberating-the-island?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2054258/us-lawmakers-oppose-cuba-action"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Eskalation-in-der-Karibik/!6240998/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/US-Drohgebaerden-in-der-Karibik/!6241081/"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression"
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/drohnenprogramm-usa-haben-kuba-angegriffen-2612-216758.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/kuba-usa-angriff-trump-reaktionen-spd-linke-parteien-100.html",
+     "title": "",
+     "text": [
+      "Scharfe Kritik an den US-Militärschlägen auf Ziele in Kuba: SPD, Linke und Grüne sprechen von einem Bruch des Völkerrechts.",
+      "Die Bundesregierung mahnt eine diplomatische Lösung an."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/ausland/usa-trump-ziele-kuba-was-erreichen-faq-100.html",
+     "title": "Was Donald Trump in Kuba wirklich erreichen will",
+     "text": [],
+     "machine_translated": false
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
+     "title": "US-Angriff auf Kuba: Havanna beklagt Völkerrechtsbruch",
+     "text": [
+      "Alle aktuellen Entwicklungen im News-Ticker."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html",
+     "title": "Was zum US-Angriff auf Kuba bekannt ist",
+     "text": [
+      "Es handle sich um gezielte Schläge gegen das Drohnen- und Raketenprogramm des Karibikstaats."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Eskalation-in-der-Karibik/!6240998/",
+     "title": "Eskalation in der Karibik: Kuba als Bühne für Trumps Ego",
+     "text": [
+      "Obwohl Havanna längst Wirtschaftsreformen einleitet, verschärfen die USA die Drohkulisse.",
+      "Trump geht es nicht um Wandel, sondern um seinen Triumph."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/US-Drohgebaerden-in-der-Karibik/!6241081/",
+     "title": "US-Drohgebärden in der Karibik: Mehr als penetrantes Provozieren Kubas?",
+     "text": [
+      "Die USA ziehen alle Register, um Kubas autoritäre Führung zur Kapitulation zu zwingen.",
+      "Doch die Menschen dort wollen über ihre Zukunft mitentscheiden."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "url": "https://www.golem.de/news/drohnenprogramm-usa-haben-kuba-angegriffen-2612-216758.html",
+     "title": "Drohnenprogramm: USA haben Kuba angegriffen",
+     "text": [
+      "Ziel sei das Raketen- und Drohnenprogramm gewesen, so US-Präsident Donald Trump.",
+      "Er warnt Kuba davor, zurückzuschlagen."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "topic": "weltpolitik",
+   "title": "Schwere Kämpfe im Osten Sudans: Die Kriege in Sudan und Äthiopien werden zum Flächenbrand",
+   "summary": [
+    "Sudans RSF-Miliz eröffnet von Äthiopien aus eine neue Kriegsfront.",
+    "Sudan und Äthiopien werfen sich gegenseitig die Unterstützung von Rebellen vor."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 3,
+   "published": "2026-12-28T06:00:52+00:00",
+   "links": [
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Schwere-Kaempfe-im-Osten-Sudans/!6241078/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 3,
+   "topic": "weltpolitik",
+   "title": "Serbien: Chemieprofessor Saičić gewinnt Präsidentenwahl",
+   "summary": [
+    "Radomir Saičić, Kandidat der Studentenbewegung, kommt auf 85 Prozent der Stimmen.",
+    "Die Wahlbeteiligung fällt mit 34 Prozent auf ein historisches Tief.",
+    "Radomir Saičić folgt in Serbien auf Aleksandar Vučić als neuer Präsident."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 4,
+   "region_count": 3,
+   "published": "2026-12-28T11:40:55+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-radomir-saicic-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Praesidentenwahl-in-Serbien/!6241179/"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-radomir-saicic-100.html",
+     "title": "",
+     "text": [
+      "Der Chemieprofessor holt laut Hochrechnung den nächsten Wahlerfolg für die Studentenliste."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Praesidentenwahl-in-Serbien/!6241179/",
+     "title": "Präsidentenwahl in Serbien: Ein überwältigender Sieg",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "topic": "gesundheit",
+   "title": "Ebola: Zahl der erfassten Todesfälle in DR Kongo steigt auf mehr als 7.000",
+   "summary": [
+    "Kinshasa – Die Ebola-Epidemie in der Demokratischen Republik (DR) Kongo hat inzwischen mehr als 7.000 Menschen das Leben gekostet.",
+    "Nach Angaben der kongolesischen Gesundheitsbehörden wurden seit Bekanntwerden des Ausbruchs Mitte Mai 7.021 Todesfälle erfasst."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 3,
+   "region_count": 3,
+   "published": "2026-12-28T11:54:34+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+    },
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/ebola-zahl-der-erfassten-todesfalle-in-dr-kongo-steigt-auf-mehr-als-7000-42f7627f-e0ab-4bc5-91c0-853cf9e5c345"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 5,
+   "topic": "weltpolitik",
+   "title": "Hisbollah-Militärchef getötet: Neue Regierung, alte Ziele",
+   "summary": [
+    "Das könnte die Proteste gegen die libanesische Regierung weiter anheizen.",
+    "Die neue israelische Regierung tötet einen hochrangigen Hisbollah-Kommandeur."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-27T14:56:47+00:00",
+   "links": [
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Hisbollah-Militaerchef-getoetet/!6241045/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 6,
+   "topic": "technologie",
+   "title": "KI-Chip-Exporte nach China: Trump lehnt neue Exportkontrollen ab, will sie aber nicht verhindern",
+   "summary": [
+    "Der US-Präsident Donald Trump warnt laut Medienberichten vor einem dritten Weltkrieg und bezeichnet Taiwan-Chips als chinesisch."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2026-12-28T07:51:02+00:00",
+   "links": [
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/ki-chip-exporte-nach-china-trump-lehnt-neue-exportkontrollen-ab-will-sie-aber-nicht-verhindern-2612-216755.html"
+    },
+    {
+     "source": "TechCrunch",
+     "country": "USA",
+     "ownership": "privat",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 7,
+   "topic": "deutschland",
+   "title": "Chef der Rentenkommission: \"Droht ein historisches Versagen\"",
+   "summary": [
+    "Heftige Kritik an den Renten-Plänen der Regierung: Renten-Kommissionschef Frank-Jürgen Weise fordert rasche Entscheidungen.",
+    "Auch die Arbeitgeber erhöhen den Druck auf die SPD."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-28T08:22:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/deutschland/rentenreform-union-spd-warnung-weise-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 8,
+   "topic": "deutschland",
+   "title": "Ausblick auf 2027: Rot-Rot-Grün ist nicht nur in Berlin möglich",
+   "summary": [
+    "2027 sind die Chancen für Mehrheiten links der Mitte so groß wie lange nicht.",
+    "Die Union ist in der Krise und die SPD punktet mit Manuela Schwesig.",
+    "Berlin bezahlbar machen und dabei sparen müssen: Bald wissen wir, wie das Linksbündnis das schaffen will."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-28T11:43:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Ausblick-auf-2027/!6235315/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Endspurt-fuer-Rot-Gruen-Rot-in-Berlin/!6240989/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Endspurt-fuer-Rot-Gruen-Rot-in-Berlin/!6240989/",
+     "title": "Endspurt für Rot-Grün-Rot in Berlin: Zum Erfolg verdammt",
+     "text": [
+      "Und ob die Basis da überhaupt mitspielt."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "topic": "deutschland",
+   "title": "Gemischte WWF-Bilanz beim Artenschutz: Pinguine verlieren Boden unter den Füßen",
+   "summary": [
+    "Was haben Tiger in Nepal, Luchse in Deutschland und nordamerikanische Monarchfalter gemeinsam?",
+    "Sie sind die Gewinner der WWF-Jahresbilanz."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-28T08:50:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Gemischte-WWF-Bilanz-beim-Artenschutz/!6241161/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 10,
+   "topic": "deutschland",
+   "title": "Vorläufige Bilanz für 2026: Deutsche Rüstungsexporte erreichen Rekordwert",
+   "summary": [
+    "Der Ukraine-Krieg treibt die deutschen Rüstungsexporte in die Höhe.",
+    "Besonders heikel sind aber die Lieferungen in ein anderes Land."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-28T08:45:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Vorlaeufige-Bilanz-fuer-2026/!6241159/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 11,
+   "topic": "gesundheit",
+   "title": "Aktuelle Pressemitteilungen des ZDF",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-28T12:25:59+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://presseportal.zdf.de/pressemitteilungen/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 12,
+   "topic": "wirtschaft",
+   "title": "Was Wirtschaftsverbände für 2027 erwarten",
+   "summary": [
+    "Zum Jahreswechsel überwiegt in der Wirtschaft laut einer Umfrage die Zuversicht.",
+    "Viele Branchen rechnen mit mehr Produktion.",
+    "Am Arbeitsmarkt trübt sich der Ausblick dagegen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-28T00:39:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 13,
+   "topic": "gesundheit",
+   "title": "Rechnungshof beklagt Ärztemangel in Brandenburger Gefängnissen",
+   "summary": [
+    "Potsdam – Brandenburgs Landesrechnungshof hat auf einen erheblichen Mangel an medizinischem Personal in den Justizvollzugsanstalten des Landes hingewiesen.",
+    "Von den fünf Stellen für Ärztinnen und Ärzte sei zum Zeitpunkt der Prüfung nur noch eine besetzt gewesen, schreiben die Prüfer in ihrem kürzlich vorgestellten Jahresbericht.",
+    "Berlin – Hausärzte befürchten wachsenden Druck auf Versicherte, die Krankengeld beziehen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-28T12:21:43+00:00",
+   "links": [
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/rechnungshof-beklagt-arztemangel-in-brandenburger-gefangnissen-4f6c924a-0fc5-4cf5-84f7-7f5325acf631"
+    },
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/krankengeld-hausarzte-kritisieren-druck-auf-betroffene-bc6aefcd-0ad9-4852-9079-ab35160d7dcd"
+    }
+   ],
+   "details": [
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "url": "https://www.aerzteblatt.de/news/krankengeld-hausarzte-kritisieren-druck-auf-betroffene-bc6aefcd-0ad9-4852-9079-ab35160d7dcd",
+     "title": "Krankengeld: Hausärzte kritisieren Druck auf Betroffene",
+     "text": [
+      "Sie bemängeln die bisherige Praxis einiger Krankenkassen."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "topic": "gesundheit",
+   "title": "USA: Gesundheitspolitischer Kurswechsel nach Mid-Term-Wahlen in Ansätzen möglich",
+   "summary": [
+    "London – Die Demokraten sollten ihre bei den US-Zwischenwahlen im November errungenen Mehrheiten in beiden Kammern des Kongresses nutzen, um die Gesundheits- und Wissenschaftspolitik der Regierung von US-Präsident Donald Trump stärker zu kontrollieren."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-28T12:21:12+00:00",
+   "links": [
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/usa-gesundheitspolitischer-kurswechsel-nach-mid-term-wahlen-in-ansatzen-moglich-fd774632-1ebe-4653-b765-fb8d725c3e15"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 15,
+   "topic": "gesundheit",
+   "title": "Krankenhausreform: Interaktive Karte zur künftigen Versorgung",
+   "summary": [
+    "Heidelberg – Ab Januar 2027 wird sich die Krankenhausplanung in vielen Bundesländern ändern.",
+    "Die bundesweite Krankenhausreform sieht eine Planung der stationären Leistungen künftig nach Leistungsgruppen vor.",
+    "Berlin – Die über Jahre ausgehandelte Krankenhausreform soll die Versorgung effizienter und besser machen – doch die gesetzliche Krankenversicherung (GKV) zieht nun eine verheerende Bilanz."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-28T12:17:53+00:00",
+   "links": [
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/krankenhausreform-interaktive-karte-zur-kunftigen-versorgung-86ed63f9-6db4-458e-b200-968555e86b90"
+    },
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "ownership": "Verbandsverlag",
+     "url": "https://www.aerzteblatt.de/news/krankenkassen-rugen-klinikreform-nichts-andert-sich-ccee0e71-4860-45fa-895e-d724f889a044"
+    }
+   ],
+   "details": [
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "url": "https://www.aerzteblatt.de/news/krankenhausreform-interaktive-karte-zur-kunftigen-versorgung-86ed63f9-6db4-458e-b200-968555e86b90",
+     "title": "",
+     "text": [
+      "So sollen Kliniken nur noch die Leistung anbieten, die sie auch mit entsprechenden personellen und technischen Ressourcen leisten können."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "Deutsches Ärzteblatt",
+     "country": "Deutschland",
+     "url": "https://www.aerzteblatt.de/news/krankenkassen-rugen-klinikreform-nichts-andert-sich-ccee0e71-4860-45fa-895e-d724f889a044",
+     "title": "Krankenkassen rügen Klinikreform: Nichts ändert sich",
+     "text": [
+      "„Es ändert sich genau: nichts."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "topic": "wirtschaft",
+   "title": "Wenn nicht alle im Gruppenchat dieselbe Nachricht bekommen",
+   "summary": [
+    "Forscher zeigen: Wer in einer Chatgruppe ist, kann einzelnen Mitgliedern unterschiedliche Nachrichten schicken.",
+    "Die Anbieter wissen seit Monaten von dem Manipulationsrisiko."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-27T20:59:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/gruppenchats-luecke-whatsapp-signal-chaos-communication-congress-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 17,
+   "topic": "europa",
+   "title": "Letzte Staffel Emily in Paris: Endlich zu Ende?",
+   "summary": [
+    "Diese Serie wird zugleich gehasst und geliebt."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-27T19:22:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Letzte-Staffel-Emily-in-Paris/!6235420/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 18,
+   "topic": "deutschland",
+   "title": "AfD-Antrag gegen Gebet in Velten: Muslime verboten",
+   "summary": [
+    "Die brandenburgische Stadt versperrt Muslimen nach einem AfD-Antrag den Zugang zum Bürgerhaus.",
+    "Auch die evangelische Gemeinde spricht von Ausgrenzung."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-27T19:18:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/AfD-Antrag-gegen-Gebet-in-Velten/!6239104/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 19,
+   "topic": "deutschland",
+   "title": "Deutsche Prüfungsangst: Zehn Gründe für ein AfD-Verbot",
+   "summary": [
+    "Alle sorgen sich um die Folgen eines Prüfverfahrens.",
+    "Aber sie vergessen dabei die Folgen des Nicht-Prüfens.",
+    "Lasst Ju­ris­t:in­nen endlich ihren Job machen!"
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-27T16:28:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Deutsche-Pruefungsangst/!6240988/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 20,
+   "topic": "deutschland",
+   "title": "Bundeswehrpläne geschrumpft: Kasernenausbau in Aachen wird kleiner als geplant",
+   "summary": [
+    "Umstrittenes Rüstungsvorhaben wird nach Protest eingedampft: kein Übungsplatz für die Bundeswehr."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-27T15:19:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Bundeswehrplaene-geschrumpft/!6241000/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Bundeswehrplaene-geschrumpft/!6241000/",
+     "title": "",
+     "text": [
+      "Die Stadt will trotzdem klagen."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "topic": "wissenschaft",
+   "title": "Fischhotels: Kleine Kästen, große Hoffnung",
+   "summary": [
+    "Die Meeresschützer Fortin und Ensargueix versehen Häfen mit Fischhotels.",
+    "Ihr Ziel: zugebaute Küsten für Fische und andere Meerestiere wieder lebenswerter machen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-27T16:38:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wissen/naturschutz-meeresschutz-fische-biohuts-monaco-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 22,
+   "topic": "wissenschaft",
+   "title": "Studie zu E-Autos und Verbrennern: Hohe Nachfrage verteuert Elektroautos",
+   "summary": [
+    "E-Autos waren in den vergangenen Monaten ziemlich stark gefragt.",
+    "Das hat ihre Preise in die Höhe schießen lassen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-27T12:36:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Studie-zu-E-Autos-und-Verbrennern/!6241065/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 23,
+   "topic": "kultur",
+   "title": "Die Wahrheit: Fünf Euro für ein Lächeln",
+   "summary": [
+    "Über die Kunst des Gebens: Armut ist keine Benimmschule und das Bettelwesen keine Wärmestube."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-28T08:17:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Die-Wahrheit/!6240971/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 24,
+   "topic": "kultur",
+   "title": "Ausstellung William Kentridge und Antike: Ob Eurydike aus der Unterwelt hätte zurückkommen wollen?",
+   "summary": [
+    "Im Archäologischen Nationalmuseum Athen meditiert William Kentridge mit Rainer Maria Rilke über den Schlaf der Steine."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2026-12-27T13:48:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Ausstellung-William-Kentridge-und-Antike/!6240351/"
+    }
+   ],
+   "details": []
+  }
+ ],
+ "sources": [
+  {
+   "name": "ZDFheute",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "taz",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Genossenschaft",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Golem",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Euronews",
+   "country": "Frankreich",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Carbon Brief",
+   "country": "Großbritannien",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": false,
+   "items": 12,
+   "reason": "veraltet"
+  },
+  {
+   "name": "NPR",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "TechCrunch",
+   "country": "USA",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 20,
+   "reason": ""
+  },
+  {
+   "name": "Al Jazeera",
+   "country": "Katar",
+   "language": "en",
+   "ownership": "staatlich finanziert",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "MercoPress",
+   "country": "Uruguay",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Daily Maverick",
+   "country": "Südafrika",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Dawn",
+   "country": "Pakistan",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "ABC News Australia",
+   "country": "Australien",
+   "language": "en",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "Deutsches Ärzteblatt",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Verbandsverlag",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "KFF Health News",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": false,
+   "items": 10,
+   "reason": "veraltet"
+  },
+  {
+   "name": "Premium Times",
+   "country": "Nigeria",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 15,
+   "reason": ""
+  }
+ ],
+ "markets": {
+  "available": true,
+  "source": "Yahoo Finance, Kurse verzögert und ohne Gewähr",
+  "as_of": "2026-12-28",
+  "summary": "Gemischtes Bild: 5 von 7 Indizes im Plus. Stärkster Markt: S&P 500 (+0,7 %), schwächster: Hang Seng (−1,4 %).",
+  "groups": [
+   {
+    "label": "Aktienindizes",
+    "items": [
+     {
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 26318.539062,
+      "date": "2026-12-28",
+      "change_1d": 0.05,
+      "change_1w": 4.54,
+      "change_1m": 6.54,
+      "change_ytd": 7.46,
+      "change_1y": 8.08,
+      "from_high": -1.7,
+      "from_low": 18.0,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": 0.0,
+      "spark": [
+       25231.0,
+       25254.0,
+       25449.0,
+       25104.0,
+       24807.0,
+       25087.0,
+       25278.0,
+       25260.0,
+       25299.0,
+       25383.0,
+       25623.0,
+       25320.0,
+       25304.0,
+       25645.0,
+       25372.0,
+       25182.0,
+       25411.0,
+       25591.0,
+       25704.0,
+       26040.0,
+       25818.0,
+       25981.0,
+       25865.0,
+       26438.0,
+       26325.0,
+       25820.0,
+       26267.0,
+       26347.0,
+       26663.0,
+       26772.0,
+       26750.0,
+       26599.0,
+       26045.0,
+       25736.0,
+       25464.0,
+       24803.0,
+       25337.0,
+       25018.0,
+       24702.0,
+       25216.0,
+       25441.0,
+       25374.0,
+       25559.0,
+       25801.0,
+       25813.0,
+       25917.0,
+       25799.0,
+       25759.0,
+       25975.0,
+       25605.0,
+       25316.0,
+       25358.0,
+       25142.0,
+       24823.0,
+       25176.0,
+       25465.0,
+       25787.0,
+       25940.0,
+       26306.0,
+       26319.0
+      ]
+     },
+     {
+      "symbol": "^MDAXI",
+      "name": "MDAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 31243.050781,
+      "date": "2026-12-28",
+      "change_1d": 0.08,
+      "change_1w": 4.38,
+      "change_1m": 9.26,
+      "change_ytd": 2.04,
+      "change_1y": 2.6,
+      "from_high": -6.3,
+      "from_low": 13.0,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.1,
+      "spark": [
+       30450.0,
+       30427.0,
+       30543.0,
+       30112.0,
+       29507.0,
+       29990.0,
+       30104.0,
+       30020.0,
+       30050.0,
+       30216.0,
+       30657.0,
+       30513.0,
+       30392.0,
+       30651.0,
+       30086.0,
+       29876.0,
+       30288.0,
+       30495.0,
+       30425.0,
+       30799.0,
+       30472.0,
+       30855.0,
+       30743.0,
+       31178.0,
+       30892.0,
+       30642.0,
+       31073.0,
+       31034.0,
+       31075.0,
+       30858.0,
+       30700.0,
+       30528.0,
+       30147.0,
+       29879.0,
+       29505.0,
+       28740.0,
+       29296.0,
+       28792.0,
+       28595.0,
+       29264.0,
+       29706.0,
+       29677.0,
+       29994.0,
+       30312.0,
+       30436.0,
+       30545.0,
+       30394.0,
+       30132.0,
+       30622.0,
+       30320.0,
+       30330.0,
+       30226.0,
+       30073.0,
+       29779.0,
+       29932.0,
+       30217.0,
+       30604.0,
+       30832.0,
+       31219.0,
+       31243.0
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Euro Stoxx 50",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 6252.0,
+      "date": "2026-12-28",
+      "change_1d": 0.17,
+      "change_1w": 3.32,
+      "change_1m": 6.07,
+      "change_ytd": 7.86,
+      "change_1y": 8.7,
+      "from_high": -4.6,
+      "from_low": 13.6,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": 0.2,
+      "spark": [
+       6238.5,
+       6242.1,
+       6272.2,
+       6180.3,
+       6126.7,
+       6173.4,
+       6201.2,
+       6167.0,
+       6190.4,
+       6168.3,
+       6204.2,
+       6144.8,
+       6121.7,
+       6207.5,
+       6087.0,
+       6068.2,
+       6116.2,
+       6164.7,
+       6167.8,
+       6207.1,
+       6131.3,
+       6176.1,
+       6144.6,
+       6265.7,
+       6231.5,
+       6170.5,
+       6290.5,
+       6327.9,
+       6393.4,
+       6399.0,
+       6386.9,
+       6348.4,
+       6212.1,
+       6154.4,
+       6113.9,
+       5942.0,
+       6074.5,
+       6003.8,
+       5894.5,
+       6014.7,
+       6089.2,
+       6092.1,
+       6137.4,
+       6210.6,
+       6221.0,
+       6201.5,
+       6188.4,
+       6173.9,
+       6210.3,
+       6121.0,
+       6075.4,
+       6075.1,
+       6008.3,
+       5948.7,
+       6051.3,
+       6120.6,
+       6160.3,
+       6173.0,
+       6241.5,
+       6252.0
+      ]
+     },
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 7430.930176,
+      "date": "2026-12-24",
+      "change_1d": 0.71,
+      "change_1w": 3.26,
+      "change_1m": 3.19,
+      "change_ytd": 8.55,
+      "change_1y": 7.23,
+      "from_high": -5.0,
+      "from_low": 17.1,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": 0.5,
+      "spark": [
+       7666.5,
+       7722.7,
+       7774.0,
+       7818.9,
+       7801.8,
+       7765.4,
+       7811.5,
+       7807.2,
+       7805.5,
+       7718.9,
+       7744.1,
+       7659.4,
+       7690.7,
+       7712.6,
+       7757.2,
+       7663.4,
+       7623.7,
+       7676.8,
+       7722.6,
+       7744.0,
+       7720.4,
+       7580.1,
+       7541.4,
+       7568.9,
+       7688.6,
+       7353.7,
+       7376.9,
+       7549.9,
+       7520.9,
+       7619.4,
+       7592.4,
+       7561.7,
+       7416.6,
+       7340.5,
+       7323.6,
+       7175.8,
+       6910.4,
+       7237.2,
+       7201.1,
+       7182.8,
+       7297.5,
+       7344.7,
+       7404.2,
+       7401.3,
+       7406.0,
+       7297.1,
+       7222.5,
+       7257.1,
+       7258.1,
+       7046.6,
+       7066.2,
+       6984.6,
+       6893.5,
+       6974.1,
+       7196.6,
+       7301.3,
+       7349.2,
+       7318.1,
+       7378.4,
+       7430.9
+      ]
+     },
+     {
+      "symbol": "^NDX",
+      "name": "Nasdaq 100",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 28003.509766,
+      "date": "2026-12-24",
+      "change_1d": 0.5,
+      "change_1w": 2.18,
+      "change_1m": 6.83,
+      "change_ytd": 10.91,
+      "change_1y": 9.2,
+      "from_high": -10.3,
+      "from_low": 22.0,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.2,
+      "spark": [
+       30502.0,
+       30808.0,
+       31076.0,
+       31224.0,
+       31160.0,
+       30726.0,
+       30883.0,
+       30665.0,
+       30569.0,
+       29951.0,
+       29936.0,
+       29188.0,
+       29529.0,
+       29490.0,
+       29823.0,
+       28959.0,
+       28958.0,
+       29273.0,
+       29651.0,
+       29813.0,
+       29403.0,
+       28385.0,
+       27990.0,
+       28180.0,
+       28437.0,
+       26630.0,
+       26990.0,
+       27908.0,
+       27741.0,
+       28374.0,
+       28289.0,
+       27944.0,
+       27197.0,
+       27002.0,
+       27116.0,
+       26517.0,
+       25029.0,
+       26746.0,
+       26214.0,
+       26047.0,
+       26726.0,
+       27065.0,
+       27524.0,
+       27368.0,
+       27611.0,
+       26895.0,
+       26454.0,
+       26691.0,
+       26852.0,
+       25980.0,
+       26313.0,
+       25952.0,
+       25728.0,
+       26253.0,
+       27406.0,
+       27827.0,
+       27898.0,
+       27528.0,
+       27865.0,
+       28004.0
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 59947.269531,
+      "date": "2026-12-28",
+      "change_1d": -0.49,
+      "change_1w": -2.43,
+      "change_1m": 2.11,
+      "change_ytd": 19.09,
+      "change_1y": 18.64,
+      "from_high": -17.2,
+      "from_low": 19.1,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.2,
+      "spark": [
+       68957.0,
+       68309.0,
+       69947.0,
+       70684.0,
+       70036.0,
+       69042.0,
+       69031.0,
+       67778.0,
+       67744.0,
+       64426.0,
+       65324.0,
+       64917.0,
+       64075.0,
+       64621.0,
+       62908.0,
+       62693.0,
+       62190.0,
+       63268.0,
+       63954.0,
+       64659.0,
+       63290.0,
+       63082.0,
+       62189.0,
+       61078.0,
+       57435.0,
+       58776.0,
+       60460.0,
+       61249.0,
+       60819.0,
+       61142.0,
+       59662.0,
+       58860.0,
+       59024.0,
+       59444.0,
+       56437.0,
+       58645.0,
+       57012.0,
+       57499.0,
+       58711.0,
+       60071.0,
+       60356.0,
+       60633.0,
+       61610.0,
+       59945.0,
+       59623.0,
+       60012.0,
+       59355.0,
+       59814.0,
+       57565.0,
+       58684.0,
+       58198.0,
+       58033.0,
+       59766.0,
+       60482.0,
+       61439.0,
+       61014.0,
+       60197.0,
+       60615.0,
+       60245.0,
+       59947.0
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 22383.550781,
+      "date": "2026-12-28",
+      "change_1d": -1.38,
+      "change_1w": 1.71,
+      "change_1m": 0.7,
+      "change_ytd": -12.67,
+      "change_1y": -12.68,
+      "from_high": -20.0,
+      "from_low": 2.3,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 1.2,
+      "spark": [
+       23972.0,
+       24040.0,
+       24281.0,
+       24130.0,
+       23786.0,
+       24211.0,
+       24271.0,
+       24345.0,
+       24314.0,
+       24063.0,
+       24187.0,
+       23868.0,
+       23652.0,
+       22935.0,
+       23093.0,
+       23212.0,
+       23041.0,
+       23095.0,
+       22959.0,
+       23294.0,
+       23393.0,
+       23526.0,
+       23920.0,
+       24797.0,
+       24482.0,
+       24449.0,
+       24557.0,
+       24316.0,
+       24009.0,
+       23638.0,
+       23754.0,
+       23508.0,
+       23295.0,
+       22842.0,
+       22411.0,
+       22384.0,
+       22220.0,
+       21966.0,
+       22227.0,
+       22695.0,
+       22902.0,
+       22801.0,
+       22663.0,
+       22537.0,
+       22273.0,
+       22352.0,
+       22553.0,
+       22443.0,
+       22424.0,
+       22227.0,
+       22332.0,
+       22126.0,
+       21957.0,
+       21873.0,
+       22007.0,
+       22215.0,
+       22231.0,
+       22593.0,
+       22697.0,
+       22384.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Devisen, Rohstoffe, Zinsen & Krypto",
+    "items": [
+     {
+      "symbol": "EURUSD=X",
+      "name": "Euro in US-Dollar",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 4,
+      "price": 1.06792,
+      "date": "2026-12-28",
+      "change_1d": 0.04,
+      "change_1w": -0.48,
+      "change_1m": -2.65,
+      "change_ytd": -9.09,
+      "change_1y": -9.29,
+      "from_high": -11.1,
+      "from_low": 0.1,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.1,
+      "spark": [
+       1.1255,
+       1.1217,
+       1.1254,
+       1.1201,
+       1.1213,
+       1.1205,
+       1.116,
+       1.1204,
+       1.1195,
+       1.1213,
+       1.1225,
+       1.1216,
+       1.1227,
+       1.1235,
+       1.1221,
+       1.1218,
+       1.1174,
+       1.113,
+       1.1156,
+       1.1183,
+       1.1157,
+       1.1192,
+       1.1207,
+       1.1235,
+       1.1228,
+       1.1147,
+       1.1222,
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0822,
+       1.0871,
+       1.0866,
+       1.0892,
+       1.0762,
+       1.0785,
+       1.0743,
+       1.076,
+       1.0672,
+       1.0731,
+       1.0681,
+       1.0707,
+       1.0703,
+       1.0675,
+       1.0679
+      ]
+     },
+     {
+      "symbol": "GC=F",
+      "name": "Gold (Feinunze)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 3605.0,
+      "date": "2026-12-28",
+      "change_1d": -1.14,
+      "change_1w": -1.98,
+      "change_1m": 1.96,
+      "change_ytd": -16.96,
+      "change_1y": -17.0,
+      "from_high": -32.2,
+      "from_low": 2.5,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.7,
+      "spark": [
+       4162.3,
+       4156.8,
+       4187.1,
+       4140.7,
+       4157.0,
+       4216.3,
+       4190.6,
+       4177.3,
+       4107.9,
+       4170.1,
+       4181.1,
+       4160.1,
+       4142.6,
+       4150.0,
+       4060.4,
+       4007.9,
+       4038.4,
+       4074.6,
+       4051.6,
+       4031.4,
+       3898.9,
+       3969.6,
+       3940.4,
+       4073.0,
+       4113.5,
+       4074.9,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.9,
+       3685.5,
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3784.8,
+       3797.1,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6,
+       3738.1,
+       3638.8,
+       3734.6,
+       3677.9,
+       3635.9,
+       3607.3,
+       3618.6,
+       3646.7,
+       3605.0
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent-Öl (Barrel)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 88.269997,
+      "date": "2026-12-28",
+      "change_1d": -2.79,
+      "change_1w": -1.94,
+      "change_1m": -6.7,
+      "change_ytd": 45.06,
+      "change_1y": 42.51,
+      "from_high": -25.4,
+      "from_low": 47.2,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 1.0,
+      "spark": [
+       102.25,
+       100.32,
+       100.58,
+       100.2,
+       104.28,
+       104.72,
+       106.65,
+       105.69,
+       106.06,
+       105.92,
+       109.86,
+       109.55,
+       108.79,
+       108.82,
+       113.17,
+       116.72,
+       115.81,
+       113.88,
+       115.32,
+       114.88,
+       117.64,
+       104.77,
+       103.6,
+       94.62,
+       98.29,
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18,
+       89.66,
+       90.02,
+       90.61,
+       93.9,
+       90.65,
+       90.8,
+       88.27
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "US-Anleihe 10 Jahre (Rendite)",
+      "kind": "yield",
+      "unit": "%",
+      "decimals": 2,
+      "price": 5.028,
+      "date": "2026-12-24",
+      "change_1d": 0.0,
+      "change_1w": 0.06,
+      "change_1m": 0.12,
+      "change_ytd": 0.86,
+      "change_1y": 0.89,
+      "from_high": -5.3,
+      "from_low": 26.9,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": null,
+      "spark": [
+       5.237,
+       5.277,
+       5.311,
+       5.269,
+       5.277,
+       5.231,
+       5.244,
+       5.24,
+       5.217,
+       5.19,
+       5.089,
+       5.098,
+       5.136,
+       5.117,
+       5.146,
+       4.953,
+       4.988,
+       4.986,
+       4.993,
+       5.045,
+       4.989,
+       4.929,
+       4.894,
+       4.952,
+       4.894,
+       4.837,
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895,
+       4.971,
+       4.979,
+       5.01,
+       5.011,
+       5.028,
+       5.028
+      ]
+     },
+     {
+      "symbol": "BTC-EUR",
+      "name": "Bitcoin",
+      "kind": "price",
+      "unit": "€",
+      "decimals": 0,
+      "price": 45116.261719,
+      "date": "2026-12-28",
+      "change_1d": -1.97,
+      "change_1w": 2.46,
+      "change_1m": 3.47,
+      "change_ytd": -39.51,
+      "change_1y": -39.53,
+      "from_high": -41.3,
+      "from_low": 13.6,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.5,
+      "spark": [
+       68899.0,
+       69141.0,
+       70136.0,
+       68504.0,
+       69016.0,
+       71568.0,
+       67637.0,
+       67956.0,
+       67957.0,
+       66908.0,
+       67030.0,
+       66007.0,
+       66669.0,
+       64566.0,
+       61912.0,
+       58174.0,
+       59236.0,
+       58967.0,
+       59034.0,
+       57408.0,
+       56441.0,
+       53586.0,
+       54790.0,
+       55745.0,
+       56117.0,
+       54505.0,
+       55038.0,
+       55147.0,
+       54700.0,
+       54193.0,
+       54844.0,
+       54706.0,
+       54912.0,
+       54289.0,
+       48795.0,
+       41880.0,
+       39729.0,
+       42886.0,
+       43602.0,
+       43531.0,
+       46299.0,
+       43559.0,
+       43504.0,
+       44150.0,
+       44123.0,
+       42536.0,
+       41111.0,
+       41221.0,
+       41726.0,
+       42819.0,
+       44099.0,
+       43451.0,
+       42025.0,
+       44834.0,
+       44035.0,
+       45926.0,
+       46458.0,
+       46055.0,
+       46024.0,
+       45116.0
+      ]
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "symbol": "HAG.DE",
+    "name": "Hensoldt",
+    "unit": "€",
+    "decimals": 2,
+    "price": 97.68,
+    "change_1d": 1.54,
+    "change_1w": 8.97,
+    "change_1m": 26.5,
+    "change_ytd": 33.08,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-28",
+    "sector": "Rüstung",
+    "score": 3.27,
+    "reasons": [
+     "+26,5 % in einem Monat",
+     "Neues Jahreshoch"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "META",
+    "name": "Meta",
+    "unit": "$",
+    "decimals": 2,
+    "price": 736.890015,
+    "change_1d": 0.91,
+    "change_1w": 4.7,
+    "change_1m": 24.93,
+    "change_ytd": 11.63,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-24",
+    "sector": "Internet",
+    "score": 3.26,
+    "reasons": [
+     "+24,9 % in einem Monat",
+     "In 1 Artikel von heute erwähnt"
+    ],
+    "mentions": 1,
+    "stories": []
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 141.830002,
+    "change_1d": 0.72,
+    "change_1w": 2.95,
+    "change_1m": -8.72,
+    "change_ytd": -23.95,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-24",
+    "sector": "Halbleiter",
+    "score": 2.2,
+    "reasons": [
+     "In 2 Artikeln von heute erwähnt"
+    ],
+    "mentions": 2,
+    "stories": []
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "unit": "$",
+    "decimals": 2,
+    "price": 398.380005,
+    "change_1d": -0.32,
+    "change_1w": 2.4,
+    "change_1m": 32.32,
+    "change_ytd": 15.11,
+    "trend": "uneinheitlich",
+    "date": "2026-12-24",
+    "sector": "Halbleiter",
+    "score": 2.15,
+    "reasons": [
+     "+32,3 % in einem Monat"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "unit": "$",
+    "decimals": 2,
+    "price": 208.160004,
+    "change_1d": 0.16,
+    "change_1w": 6.86,
+    "change_1m": 29.15,
+    "change_ytd": 17.11,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-24",
+    "sector": "Software",
+    "score": 1.94,
+    "reasons": [
+     "+29,1 % in einem Monat"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft",
+    "unit": "$",
+    "decimals": 2,
+    "price": 466.630005,
+    "change_1d": 1.4,
+    "change_1w": 6.25,
+    "change_1m": -5.95,
+    "change_ytd": -3.51,
+    "trend": "uneinheitlich",
+    "date": "2026-12-24",
+    "sector": "Software",
+    "score": 1.6,
+    "reasons": [
+     "In 1 Artikel von heute erwähnt"
+    ],
+    "mentions": 1,
+    "stories": []
+   }
+  ],
+  "companies": [
+   {
+    "symbol": "AIR.PA",
+    "name": "Airbus",
+    "unit": "€",
+    "decimals": 2,
+    "price": 209.800003,
+    "change_1d": -0.19,
+    "change_1w": 5.17,
+    "change_1m": 8.23,
+    "change_ytd": 5.75,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-28",
+    "sector": "Luftfahrt"
+   },
+   {
+    "symbol": "BABA",
+    "name": "Alibaba",
+    "unit": "$",
+    "decimals": 2,
+    "price": 85.290001,
+    "change_1d": 0.2,
+    "change_1w": 2.05,
+    "change_1m": 0.51,
+    "change_ytd": -41.81,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-24",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "ALV.DE",
+    "name": "Allianz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 483.0,
+    "change_1d": 0.08,
+    "change_1w": 6.39,
+    "change_1m": 6.5,
+    "change_ytd": 23.69,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-28",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet (Google)",
+    "unit": "$",
+    "decimals": 2,
+    "price": 292.910004,
+    "change_1d": 1.21,
+    "change_1w": 4.64,
+    "change_1m": 4.97,
+    "change_ytd": -6.42,
+    "trend": "uneinheitlich",
+    "date": "2026-12-24",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "AMZN",
+    "name": "Amazon",
+    "unit": "$",
+    "decimals": 2,
+    "price": 274.209991,
+    "change_1d": 0.35,
+    "change_1w": 5.7,
+    "change_1m": 8.69,
+    "change_ytd": 18.8,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-24",
+    "sector": "Handel & Cloud"
+   },
+   {
+    "symbol": "AAPL",
+    "name": "Apple",
+    "unit": "$",
+    "decimals": 2,
+    "price": 345.670013,
+    "change_1d": 0.95,
+    "change_1w": 5.15,
+    "change_1m": -2.37,
+    "change_ytd": 27.15,
+    "trend": "uneinheitlich",
+    "date": "2026-12-24",
+    "sector": "Technik"
+   },
+   {
+    "symbol": "ASML.AS",
+    "name": "ASML",
+    "unit": "€",
+    "decimals": 2,
+    "price": 1254.400024,
+    "change_1d": -1.37,
+    "change_1w": -5.16,
+    "change_1m": 7.38,
+    "change_ytd": 36.14,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-28",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "BA.L",
+    "name": "BAE Systems",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 2163.0,
+    "change_1d": 0.19,
+    "change_1w": 6.39,
+    "change_1m": 17.62,
+    "change_ytd": 26.2,
+    "trend": "uneinheitlich",
+    "date": "2026-12-24",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "BAS.DE",
+    "name": "BASF",
+    "unit": "€",
+    "decimals": 2,
+    "price": 50.599998,
+    "change_1d": 0.9,
+    "change_1w": 3.29,
+    "change_1m": 2.85,
+    "change_ytd": 13.89,
+    "trend": "uneinheitlich",
+    "date": "2026-12-28",
+    "sector": "Chemie"
+   },
+   {
+    "symbol": "BAYN.DE",
+    "name": "Bayer",
+    "unit": "€",
+    "decimals": 2,
+    "price": 55.560001,
+    "change_1d": -0.5,
+    "change_1w": 2.58,
+    "change_1m": 9.63,
+    "change_ytd": 50.12,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-28",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "BMW.DE",
+    "name": "BMW",
+    "unit": "€",
+    "decimals": 2,
+    "price": 61.880001,
+    "change_1d": -1.31,
+    "change_1w": 6.21,
+    "change_1m": 12.02,
+    "change_ytd": -33.56,
+    "trend": "uneinheitlich",
+    "date": "2026-12-28",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "unit": "$",
+    "decimals": 2,
+    "price": 398.380005,
+    "change_1d": -0.32,
+    "change_1w": 2.4,
+    "change_1m": 32.32,
+    "change_ytd": 15.11,
+    "trend": "uneinheitlich",
+    "date": "2026-12-24",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "1211.HK",
+    "name": "BYD",
+    "unit": "HK$",
+    "decimals": 2,
+    "price": 55.0,
+    "change_1d": -3.51,
+    "change_1w": 0.09,
+    "change_1m": -3.34,
+    "change_ytd": -42.17,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-28",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "DBK.DE",
+    "name": "Deutsche Bank",
+    "unit": "€",
+    "decimals": 2,
+    "price": 30.684999,
+    "change_1d": 0.54,
+    "change_1w": 5.43,
+    "change_1m": 5.56,
+    "change_ytd": -7.32,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-28",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "DTE.DE",
+    "name": "Deutsche Telekom",
+    "unit": "€",
+    "decimals": 2,
+    "price": 29.17,
+    "change_1d": 0.0,
+    "change_1w": 6.62,
+    "change_1m": 8.72,
+    "change_ytd": 5.46,
+    "trend": "uneinheitlich",
+    "date": "2026-12-28",
+    "sector": "Telekommunikation"
+   },
+   {
+    "symbol": "DHL.DE",
+    "name": "DHL Group",
+    "unit": "€",
+    "decimals": 2,
+    "price": 58.48,
+    "change_1d": -0.14,
+    "change_1w": 4.24,
+    "change_1m": 4.32,
+    "change_ytd": 25.14,
+    "trend": "uneinheitlich",
+    "date": "2026-12-28",
+    "sector": "Logistik"
+   },
+   {
+    "symbol": "LLY",
+    "name": "Eli Lilly",
+    "unit": "$",
+    "decimals": 2,
+    "price": 1349.810059,
+    "change_1d": 1.55,
+    "change_1w": 1.87,
+    "change_1m": -4.1,
+    "change_ytd": 25.6,
+    "trend": "uneinheitlich",
+    "date": "2026-12-24",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "HAG.DE",
+    "name": "Hensoldt",
+    "unit": "€",
+    "decimals": 2,
+    "price": 97.68,
+    "change_1d": 1.54,
+    "change_1w": 8.97,
+    "change_1m": 26.5,
+    "change_ytd": 33.08,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-28",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "IFX.DE",
+    "name": "Infineon",
+    "unit": "€",
+    "decimals": 2,
+    "price": 48.790001,
+    "change_1d": -0.87,
+    "change_1w": 1.73,
+    "change_1m": 19.31,
+    "change_ytd": 29.31,
+    "trend": "uneinheitlich",
+    "date": "2026-12-28",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase",
+    "unit": "$",
+    "decimals": 2,
+    "price": 311.5,
+    "change_1d": 0.81,
+    "change_1w": 3.52,
+    "change_1m": -1.77,
+    "change_ytd": -3.33,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-24",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "LMT",
+    "name": "Lockheed Martin",
+    "unit": "$",
+    "decimals": 2,
+    "price": 624.789978,
+    "change_1d": 0.68,
+    "change_1w": 7.23,
+    "change_1m": 6.5,
+    "change_ytd": 29.18,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-24",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "MBG.DE",
+    "name": "Mercedes-Benz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 39.509998,
+    "change_1d": -0.68,
+    "change_1w": 8.5,
+    "change_1m": 5.25,
+    "change_ytd": -34.23,
+    "trend": "uneinheitlich",
+    "date": "2026-12-28",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "META",
+    "name": "Meta",
+    "unit": "$",
+    "decimals": 2,
+    "price": 736.890015,
+    "change_1d": 0.91,
+    "change_1w": 4.7,
+    "change_1m": 24.93,
+    "change_ytd": 11.63,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-24",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft",
+    "unit": "$",
+    "decimals": 2,
+    "price": 466.630005,
+    "change_1d": 1.4,
+    "change_1w": 6.25,
+    "change_1m": -5.95,
+    "change_ytd": -3.51,
+    "trend": "uneinheitlich",
+    "date": "2026-12-24",
+    "sector": "Software"
+   },
+   {
+    "symbol": "MUV2.DE",
+    "name": "Munich Re",
+    "unit": "€",
+    "decimals": 2,
+    "price": 597.599976,
+    "change_1d": 0.3,
+    "change_1w": 5.1,
+    "change_1m": 2.15,
+    "change_ytd": 6.3,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-28",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "NOVO-B.CO",
+    "name": "Novo Nordisk",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 279.649994,
+    "change_1d": 2.08,
+    "change_1w": 0.16,
+    "change_1m": 1.95,
+    "change_ytd": -14.02,
+    "trend": "uneinheitlich",
+    "date": "2026-12-28",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 141.830002,
+    "change_1d": 0.72,
+    "change_1w": 2.95,
+    "change_1m": -8.72,
+    "change_ytd": -23.95,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-24",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "unit": "$",
+    "decimals": 2,
+    "price": 208.160004,
+    "change_1d": 0.16,
+    "change_1w": 6.86,
+    "change_1m": 29.15,
+    "change_ytd": 17.11,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-24",
+    "sector": "Software"
+   },
+   {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "unit": "€",
+    "decimals": 2,
+    "price": 847.900024,
+    "change_1d": 2.86,
+    "change_1w": 7.7,
+    "change_1m": 15.24,
+    "change_ytd": -45.68,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-28",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "SAP.DE",
+    "name": "SAP",
+    "unit": "€",
+    "decimals": 2,
+    "price": 190.460007,
+    "change_1d": 0.39,
+    "change_1w": 3.88,
+    "change_1m": 0.34,
+    "change_ytd": -8.59,
+    "trend": "uneinheitlich",
+    "date": "2026-12-28",
+    "sector": "Software"
+   },
+   {
+    "symbol": "SHEL.L",
+    "name": "Shell",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 3836.0,
+    "change_1d": 0.38,
+    "change_1w": 7.0,
+    "change_1m": 7.89,
+    "change_ytd": 40.0,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-24",
+    "sector": "Öl & Gas"
+   },
+   {
+    "symbol": "SIE.DE",
+    "name": "Siemens",
+    "unit": "€",
+    "decimals": 2,
+    "price": 262.850006,
+    "change_1d": -0.27,
+    "change_1w": 3.22,
+    "change_1m": 7.07,
+    "change_ytd": 9.91,
+    "trend": "uneinheitlich",
+    "date": "2026-12-28",
+    "sector": "Industrie"
+   },
+   {
+    "symbol": "ENR.DE",
+    "name": "Siemens Energy",
+    "unit": "€",
+    "decimals": 2,
+    "price": 136.479996,
+    "change_1d": -0.26,
+    "change_1w": 4.34,
+    "change_1m": 21.36,
+    "change_ytd": 13.36,
+    "trend": "uneinheitlich",
+    "date": "2026-12-28",
+    "sector": "Energietechnik"
+   },
+   {
+    "symbol": "TSLA",
+    "name": "Tesla",
+    "unit": "$",
+    "decimals": 2,
+    "price": 393.519989,
+    "change_1d": -0.13,
+    "change_1w": 4.65,
+    "change_1m": 2.3,
+    "change_ytd": -12.5,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-24",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "TSM",
+    "name": "TSMC",
+    "unit": "$",
+    "decimals": 2,
+    "price": 348.109985,
+    "change_1d": -0.5,
+    "change_1w": -2.51,
+    "change_1m": -0.31,
+    "change_ytd": 14.55,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-24",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "VWS.CO",
+    "name": "Vestas",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 170.699997,
+    "change_1d": 1.19,
+    "change_1w": 1.4,
+    "change_1m": 4.72,
+    "change_ytd": -1.56,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-28",
+    "sector": "Windkraft"
+   },
+   {
+    "symbol": "VOW3.DE",
+    "name": "Volkswagen",
+    "unit": "€",
+    "decimals": 2,
+    "price": 68.68,
+    "change_1d": -1.09,
+    "change_1w": 6.41,
+    "change_1m": 5.27,
+    "change_ytd": -33.67,
+    "trend": "uneinheitlich",
+    "date": "2026-12-28",
+    "sector": "Autos"
+   }
+  ],
+  "trends": [
+   {
+    "id": "ruestung",
+    "label": "Rüstung & Verteidigung",
+    "mentions": 12,
+    "average": 5.3,
+    "direction": "mehr als üblich",
+    "basket_1w": 7.6,
+    "basket_1m": 16.5,
+    "members": [
+     {
+      "name": "Rheinmetall",
+      "change_1m": 15.24
+     },
+     {
+      "name": "Hensoldt",
+      "change_1m": 26.5
+     },
+     {
+      "name": "BAE Systems",
+      "change_1m": 17.62
+     },
+     {
+      "name": "Lockheed Martin",
+      "change_1m": 6.5
+     }
+    ],
+    "stories": [
+     {
+      "title": "Bundesregierung ruft zu Deeskalation auf",
+      "url": "https://en.mercopress.com/2026/12/28/us-strikes-havana-port-trump-says-cuban-drone-programme-destroyed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     },
+     {
+      "title": "Schwere Kämpfe im Osten Sudans: Die Kriege in Sudan und Äthiopien werden zum Flächenbrand",
+      "url": "https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border"
+     }
+    ]
+   },
+   {
+    "id": "ki",
+    "label": "Künstliche Intelligenz",
+    "mentions": 13,
+    "average": 17.1,
+    "direction": "etwa wie üblich",
+    "basket_1w": 3.5,
+    "basket_1m": 7.4,
+    "members": [
+     {
+      "name": "Nvidia",
+      "change_1m": -8.72
+     },
+     {
+      "name": "Microsoft",
+      "change_1m": -5.95
+     },
+     {
+      "name": "Alphabet (Google)",
+      "change_1m": 4.97
+     },
+     {
+      "name": "Broadcom",
+      "change_1m": 32.32
+     },
+     {
+      "name": "TSMC",
+      "change_1m": -0.31
+     },
+     {
+      "name": "Palantir",
+      "change_1m": 29.15
+     },
+     {
+      "name": "SAP",
+      "change_1m": 0.34
+     }
+    ],
+    "stories": [
+     {
+      "title": "KI-Chip-Exporte nach China: Trump lehnt neue Exportkontrollen ab, will sie aber nicht verhindern",
+      "url": "https://www.golem.de/news/ki-chip-exporte-nach-china-trump-lehnt-neue-exportkontrollen-ab-will-sie-aber-nicht-verhindern-2612-216755.html"
+     }
+    ]
+   },
+   {
+    "id": "handel",
+    "label": "Handel & Zölle",
+    "mentions": 7,
+    "average": 4.6,
+    "direction": "etwa wie üblich",
+    "basket_1w": 5.9,
+    "basket_1m": 4.6,
+    "members": [
+     {
+      "name": "Volkswagen",
+      "change_1m": 5.27
+     },
+     {
+      "name": "Mercedes-Benz",
+      "change_1m": 5.25
+     },
+     {
+      "name": "BMW",
+      "change_1m": 12.02
+     },
+     {
+      "name": "BASF",
+      "change_1m": 2.85
+     },
+     {
+      "name": "Apple",
+      "change_1m": -2.37
+     }
+    ],
+    "stories": [
+     {
+      "title": "KI-Chip-Exporte nach China: Trump lehnt neue Exportkontrollen ab, will sie aber nicht verhindern",
+      "url": "https://www.golem.de/news/ki-chip-exporte-nach-china-trump-lehnt-neue-exportkontrollen-ab-will-sie-aber-nicht-verhindern-2612-216755.html"
+     }
+    ]
+   },
+   {
+    "id": "chips",
+    "label": "Chips & Halbleiter",
+    "mentions": 5,
+    "average": 6.8,
+    "direction": "etwa wie üblich",
+    "basket_1w": -0.1,
+    "basket_1m": 10.0,
+    "members": [
+     {
+      "name": "Nvidia",
+      "change_1m": -8.72
+     },
+     {
+      "name": "Broadcom",
+      "change_1m": 32.32
+     },
+     {
+      "name": "TSMC",
+      "change_1m": -0.31
+     },
+     {
+      "name": "ASML",
+      "change_1m": 7.38
+     },
+     {
+      "name": "Infineon",
+      "change_1m": 19.31
+     }
+    ],
+    "stories": [
+     {
+      "title": "KI-Chip-Exporte nach China: Trump lehnt neue Exportkontrollen ab, will sie aber nicht verhindern",
+      "url": "https://www.golem.de/news/ki-chip-exporte-nach-china-trump-lehnt-neue-exportkontrollen-ab-will-sie-aber-nicht-verhindern-2612-216755.html"
+     }
+    ]
+   },
+   {
+    "id": "energiewende",
+    "label": "Energiewende & Klima",
+    "mentions": 2,
+    "average": 2.5,
+    "direction": "etwa wie üblich",
+    "basket_1w": 2.9,
+    "basket_1m": 13.0,
+    "members": [
+     {
+      "name": "Siemens Energy",
+      "change_1m": 21.36
+     },
+     {
+      "name": "Vestas",
+      "change_1m": 4.72
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "emobil",
+    "label": "Elektroautos & Batterien",
+    "mentions": 3,
+    "average": 2.7,
+    "direction": "etwa wie üblich",
+    "basket_1w": 4.3,
+    "basket_1m": 4.1,
+    "members": [
+     {
+      "name": "Tesla",
+      "change_1m": 2.3
+     },
+     {
+      "name": "BYD",
+      "change_1m": -3.34
+     },
+     {
+      "name": "Volkswagen",
+      "change_1m": 5.27
+     },
+     {
+      "name": "BMW",
+      "change_1m": 12.02
+     }
+    ],
+    "stories": [
+     {
+      "title": "Studie zu E-Autos und Verbrennern: Hohe Nachfrage verteuert Elektroautos",
+      "url": "https://taz.de/Studie-zu-E-Autos-und-Verbrennern/!6241065/"
+     }
+    ]
+   }
+  ],
+  "failed": []
+ }
+}
