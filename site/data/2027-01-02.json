@@ -1,0 +1,2617 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T10:50:23.586840+00:00",
+ "window_hours": 24,
+ "top_count": 5,
+ "translator": "Argos Translate",
+ "embedder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "warnings": [],
+ "topics": [
+  {
+   "id": "deutschland",
+   "label": "Deutschland"
+  },
+  {
+   "id": "europa",
+   "label": "Europa"
+  },
+  {
+   "id": "weltpolitik",
+   "label": "Weltpolitik"
+  },
+  {
+   "id": "wirtschaft",
+   "label": "Wirtschaft & Finanzen"
+  },
+  {
+   "id": "wissenschaft",
+   "label": "Wissenschaft"
+  },
+  {
+   "id": "technologie",
+   "label": "Technologie & KI"
+  },
+  {
+   "id": "klima",
+   "label": "Klima & Umwelt"
+  },
+  {
+   "id": "gesundheit",
+   "label": "Gesundheit"
+  },
+  {
+   "id": "kultur",
+   "label": "Kultur"
+  },
+  {
+   "id": "sport",
+   "label": "Sport"
+  }
+ ],
+ "stories": [
+  {
+   "rank": 1,
+   "topic": "weltpolitik",
+   "title": "Nach Angriffen: Teheran droht mit \"vernichtender Antwort\"",
+   "summary": [
+    "USA und Israel bombardieren erneut Ziele im Iran.",
+    "Iran meldet Tod von Ex-Außenminister.",
+    "Erstmals nach Monaten bombardieren die USA und Israel wieder massiv Ziele in Iran, darunter die Atomanlage Fordo."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 7,
+   "region_count": 6,
+   "published": "2027-01-02T10:00:45+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html"
+    },
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "country": "Katar",
+     "ownership": "staatlich finanziert",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss"
+    },
+    {
+     "source": "Dawn",
+     "country": "Pakistan",
+     "ownership": "privat",
+     "url": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull"
+    },
+    {
+     "source": "MercoPress",
+     "country": "Uruguay",
+     "ownership": "privat",
+     "url": "https://en.mercopress.com/2027/01/02/us-and-israel-launch-new-wave-of-strikes-on-iran-targeting-supreme-leader?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Israel-und-USA-greifen-Iran-an/!6242681/"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+    }
+   ],
+   "details": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "url": "https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html",
+     "title": "",
+     "text": [
+      "Irans Präsident Peseschkian droht mit Vergeltung."
+     ],
+     "machine_translated": false
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Israel-und-USA-greifen-Iran-an/!6242681/",
+     "title": "Israel und USA greifen Iran an: Explosionen im Iran, in Israel und arabischen Staaten",
+     "text": [
+      "Teheran schlägt zurück und attackiert Golfstaaten.",
+      "EU und Bundesregierung fordern Rückkehr zur Diplomatie."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "topic": "weltpolitik",
+   "title": "\"Mutter aller Bomben\" im Einsatz - Druck auf Trump wächst",
+   "summary": [
+    "Die USA und Israel greifen erneut Iran an, das US-Militär nutzt die \"Mutter aller Bomben\".",
+    "Was die Waffe kann und was für Trump auf dem Spiel steht."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2027-01-02T10:08:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/usa-israel-iran-angriffe-bombe-100.html"
+    },
+    {
+     "source": "NPR",
+     "country": "USA",
+     "ownership": "gemeinnützig",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 3,
+   "topic": "weltpolitik",
+   "title": "Gazastreifen: Offenbar viele Tote nach israelischen Angriffen",
+   "summary": [
+    "Israels Militär spricht von Angriffen auf Terroristen.",
+    "Trotz der im Gazastreifen geltenden Waffenruhe sind bei israelischen Angriffen offenbar zahlreiche Menschen getötet worden."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 2,
+   "published": "2027-01-01T20:28:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/gazastreifen-tote-angriffe-israel-nahost-100.html"
+    },
+    {
+     "source": "Euronews",
+     "country": "Frankreich",
+     "ownership": "privat",
+     "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 4,
+   "topic": "weltpolitik",
+   "title": "Angriff auf Iran: Offenbar US-Botschaft in Riad getroffen",
+   "summary": [
+    "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen.",
+    "Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
+    "Der Krieg mit Iran hat erneut begonnen, unsere Autorin muss in Tel Aviv in den Bunker flüchten."
+   ],
+   "machine_translated": false,
+   "single_source": false,
+   "source_count": 2,
+   "region_count": 1,
+   "published": "2027-01-02T10:00:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Krieg-zwischen-USA-Israel-und-Iran/!6242682/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Krieg-zwischen-USA-Israel-und-Iran/!6242682/",
+     "title": "Krieg zwischen USA, Israel und Iran: „Da sind wir wieder“, sagen die Leute im Schutzraum",
+     "text": [
+      "Dort trifft sie verängstigte Hunde und genervte Menschen."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "topic": "europa",
+   "title": "Eurovision – Europa auf links gedreht: Ein freies, gar soziales Europa – das wäre doch was!",
+   "summary": [
+    "2027 wird über Europas Zukunft abgestimmt.",
+    "Europa ist in Bewegung – in welche Richtung, entscheidet sich im Superwahljahr 2027, in dem 150 Millionen Europäer zur Urne gerufen werden.",
+    "Die einen predigen Hass, andere pflegen Umverteilungsutopien, die einen wollen sparen, die anderen aufrüsten."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-02T08:19:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Eurovision---Europa-auf-links-gedreht/!6236010/"
+    },
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Superwahljahr-2027-in-Europa/!6236035/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Superwahljahr-2027-in-Europa/!6236035/",
+     "title": "Superwahljahr 2027 in Europa: In der Summe eine Richtungsentscheidung",
+     "text": [],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "topic": "wirtschaft",
+   "title": "Wie bei Parfüms die Preise entstehen",
+   "summary": [
+    "Die Deutschen geben jedes Jahr mehr Geld für Parfüm aus.",
+    "Doch nur ein kleiner Teil davon fließt in den Duft an sich.",
+    "Wohin der Großteil des Preises geht."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-02T07:23:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/parfuem-preis-duft-chanel-no-5-parfum-dupes-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 7,
+   "topic": "deutschland",
+   "title": "Ein Jahr nach Stromanschlag in Berlin: Große Lücken bei den „Leuchttürmen“",
+   "summary": [
+    "Ein Jahr nach dem Blackout rüstet Berlin auf beim Schutz kritischer Infrastruktur.",
+    "Allerdings ist erst jeder zweite „Katastrophenschutz-Leuchtturm“ einsatzbereit."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-02T08:03:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Ein-Jahr-nach-dem-Stromanschlag/!6241670/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 8,
+   "topic": "gesundheit",
+   "title": "Aktuelle Pressemitteilungen des ZDF",
+   "summary": [],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-02T10:50:15+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://presseportal.zdf.de/pressemitteilungen/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 9,
+   "topic": "europa",
+   "title": "Großbritannien verbietet Tabakkauf für alle ab Jahrgang 2009",
+   "summary": [
+    "Rund 75.000 Menschen sterben in Großbritannien jährlich durchs Rauchen.",
+    "Ein neues Gesetz soll das ändern: Wer ab 2009 geboren ist, darf nie legal Tabak kaufen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-01T13:00:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/politik/ausland/grossbritannien-rauchen-gesetz-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 10,
+   "topic": "deutschland",
+   "title": "Silvester in Deutschland: Zwei Tote durch Feuerwerksunfälle",
+   "summary": [
+    "In ganz Deutschland haben Menschen das neue Jahr begrüßt.",
+    "Polizei und Feuerwehr waren vielerorts im Einsatz, in Niedersachsen erlitt ein Mann tödliche Verletzungen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-01T11:48:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 11,
+   "topic": "wirtschaft",
+   "title": "Teurer Sprit: Tankstellenverband spricht von Abzocke",
+   "summary": [
+    "Nach dem Ende des Tankrabatts sind die Spritpreise laut ADAC um rund 17 Cent gestiegen.",
+    "Der Tankstellenverband erhebt Vorwürfe gegen die Mineralölkonzerne."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-01T16:45:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/spritpreise-ende-tankrabatt-preisanstieg-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 12,
+   "topic": "wirtschaft",
+   "title": "Trump will Autozölle gegen Kanada deutlich erhöhen",
+   "summary": [
+    "US-Präsident Trump will die Zölle auf kanadische Autos von 25 auf 35 Prozent erhöhen.",
+    "Doch Trump deutet eine Einigung an.",
+    "Premier Carney droht mit Gegenmaßnahmen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-01T15:38:00+00:00",
+   "links": [
+    {
+     "source": "ZDFheute",
+     "country": "Deutschland",
+     "ownership": "öffentlich-rechtlich",
+     "url": "https://www.zdfheute.de/wirtschaft/trump-kanada-autos-zoll-2027-100.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 13,
+   "topic": "deutschland",
+   "title": "AfD und rechtsextreme Identitäre: Unvereinbar vereint",
+   "summary": [
+    "Laut Unvereinbarkeitsliste dürfte es keine Identitären bei der AfD geben, real ist das längst anders.",
+    "Das zeigt sich in der AfD-Regierung in Sachsen-Anhalt."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-01T18:35:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/AfD-und-rechtsextreme-Identitaere/!6241901/"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 14,
+   "topic": "technologie",
+   "title": "Server mit AMD Epyc 9006 Venice: Asus-Server verteilt 192 PCIe-Leitungen über Kupferkabel",
+   "summary": [
+    "Statt klassischer PCIe-Steckplätze verwendet das Asus-K16-SP8-DD32-Mainboard MCIO- und MXIO-Anschlüsse."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-02T10:25:02+00:00",
+   "links": [
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/server-mit-amd-epyc-9006-venice-asus-server-verteilt-192-pcie-leitungen-ueber-kupferkabel-2701-216869.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 15,
+   "topic": "technologie",
+   "title": "Kernel-Patch für AMD Zen 1 bis Zen 4: Linux beschleunigt Speicherfreigabe auf AMD-CPUs",
+   "summary": [
+    "Nur 67 gelöschte Codezeilen bringen in einem Einzeltest bis zu acht Prozent mehr Leistung, doch nicht alle Ryzen-Nutzer profitieren."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-02T09:44:02+00:00",
+   "links": [
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/kernel-patch-fuer-amd-zen-1-bis-zen-4-linux-beschleunigt-speicherfreigabe-auf-amd-cpus-2701-216867.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 16,
+   "topic": "technologie",
+   "title": "Google Gemini: Diebstahl von KI-Code lässt das FBI einschreiten",
+   "summary": [
+    "Google meldet einen schweren Cyberangriff, bei dem Code aus zwei Gemini-Modellen kopiert wurde."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-02T09:16:02+00:00",
+   "links": [
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/google-gemini-diebstahl-von-ki-code-laesst-das-fbi-einschreiten-2701-216866.html"
+    }
+   ],
+   "details": [
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "url": "https://www.golem.de/news/google-gemini-diebstahl-von-ki-code-laesst-das-fbi-einschreiten-2701-216866.html",
+     "title": "",
+     "text": [
+      "Nun ermittelt das FBI."
+     ],
+     "machine_translated": false
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "topic": "technologie",
+   "title": "Vorschau Spielejahr: Mit GTA 6 geht es 2027 so richtig los",
+   "summary": [
+    "Mit Metro 2039, Fable und Tomb Raider startet das Jahr 2027.",
+    "Hinzu kommen GTA Online, neue Konsolen und die Rückkehr eines alten Hexers."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-02T06:30:01+00:00",
+   "links": [
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/vorschau-spielejahr-mit-gta-6-geht-es-2027-so-richtig-los-2701-216774.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 18,
+   "topic": "technologie",
+   "title": "Mobilität: Bahn will mit KI das Durchsagechaos an Bahnhöfen beenden",
+   "summary": [
+    "Bei Störungen prasseln oft zahlreiche Ansagen auf Bahnreisende ein.",
+    "Bahn-Chefin Palla will das mit individuellen Informationen per KI ändern."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-01T12:37:02+00:00",
+   "links": [
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 19,
+   "topic": "technologie",
+   "title": "Netz: Ausgerechnet 4chan verbietet Pornos mit realen Menschen",
+   "summary": [
+    "Ein neues Gesetz in Kalifornien dürfte das für seine ungefilterte Internetkultur bekannte Imageboard 4chan zum Umdenken gezwungen haben."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-01T11:58:01+00:00",
+   "links": [
+    {
+     "source": "Golem",
+     "country": "Deutschland",
+     "ownership": "privat",
+     "url": "https://www.golem.de/news/netz-ausgerechnet-4chan-verbietet-pornos-mit-realen-menschen-2701-216863.html"
+    }
+   ],
+   "details": []
+  },
+  {
+   "rank": 20,
+   "topic": "kultur",
+   "title": "Ausstellung über Dichterin Mascha Kaléko: Verborgen glüht der freie Weltblick",
+   "summary": [
+    "Eine Ausstellung im Centrum Judaicum über die Dichterin Mascha Kaléko, die von den Nazis vertrieben wurde, kann traurig machen."
+   ],
+   "machine_translated": false,
+   "single_source": true,
+   "source_count": 1,
+   "region_count": 1,
+   "published": "2027-01-02T08:27:00+00:00",
+   "links": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "ownership": "Genossenschaft",
+     "url": "https://taz.de/Ausstellung-ueber-Dichterin-Mascha-Kaleko/!6235976/"
+    }
+   ],
+   "details": [
+    {
+     "source": "taz",
+     "country": "Deutschland",
+     "url": "https://taz.de/Ausstellung-ueber-Dichterin-Mascha-Kaleko/!6235976/",
+     "title": "",
+     "text": [
+      "Berlin muss geglänzt haben."
+     ],
+     "machine_translated": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "ZDFheute",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "taz",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Genossenschaft",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Golem",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Euronews",
+   "country": "Frankreich",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Carbon Brief",
+   "country": "Großbritannien",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 12,
+   "reason": ""
+  },
+  {
+   "name": "NPR",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "TechCrunch",
+   "country": "USA",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 20,
+   "reason": ""
+  },
+  {
+   "name": "Al Jazeera",
+   "country": "Katar",
+   "language": "en",
+   "ownership": "staatlich finanziert",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "MercoPress",
+   "country": "Uruguay",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "Daily Maverick",
+   "country": "Südafrika",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 40,
+   "reason": ""
+  },
+  {
+   "name": "Dawn",
+   "country": "Pakistan",
+   "language": "en",
+   "ownership": "privat",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "ABC News Australia",
+   "country": "Australien",
+   "language": "en",
+   "ownership": "öffentlich-rechtlich",
+   "ok": true,
+   "items": 25,
+   "reason": ""
+  },
+  {
+   "name": "Deutsches Ärzteblatt",
+   "country": "Deutschland",
+   "language": "de",
+   "ownership": "Verbandsverlag",
+   "ok": true,
+   "items": 10,
+   "reason": ""
+  },
+  {
+   "name": "KFF Health News",
+   "country": "USA",
+   "language": "en",
+   "ownership": "gemeinnützig",
+   "ok": false,
+   "items": 10,
+   "reason": "veraltet"
+  },
+  {
+   "name": "Premium Times",
+   "country": "Nigeria",
+   "language": "en",
+   "ownership": "privat",
+   "ok": false,
+   "items": 0,
+   "reason": "keine lesbaren Einträge"
+  }
+ ],
+ "markets": {
+  "available": true,
+  "source": "Yahoo Finance, Kurse verzögert und ohne Gewähr",
+  "as_of": "2027-01-02",
+  "summary": "Gemischtes Bild: 4 von 7 Indizes im Plus. Stärkster Markt: Nikkei 225 (+0,5 %), schwächster: Nasdaq 100 (−1,1 %). Auf oder nahe am Jahreshoch: DAX.",
+  "groups": [
+   {
+    "label": "Aktienindizes",
+    "items": [
+     {
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 26585.060547,
+      "date": "2026-12-30",
+      "change_1d": 0.35,
+      "change_1w": 3.09,
+      "change_1m": 4.5,
+      "change_ytd": 8.55,
+      "change_1y": 8.55,
+      "from_high": -0.7,
+      "from_low": 19.2,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": 0.3,
+      "spark": [
+       25449.0,
+       25104.0,
+       24807.0,
+       25087.0,
+       25278.0,
+       25260.0,
+       25299.0,
+       25383.0,
+       25623.0,
+       25320.0,
+       25304.0,
+       25645.0,
+       25372.0,
+       25182.0,
+       25411.0,
+       25591.0,
+       25704.0,
+       26040.0,
+       25818.0,
+       25981.0,
+       25865.0,
+       26438.0,
+       26325.0,
+       25820.0,
+       26267.0,
+       26347.0,
+       26663.0,
+       26772.0,
+       26750.0,
+       26599.0,
+       26045.0,
+       25736.0,
+       25464.0,
+       24803.0,
+       25337.0,
+       25018.0,
+       24702.0,
+       25216.0,
+       25441.0,
+       25374.0,
+       25559.0,
+       25801.0,
+       25813.0,
+       25917.0,
+       25799.0,
+       25759.0,
+       25975.0,
+       25605.0,
+       25316.0,
+       25358.0,
+       25142.0,
+       24823.0,
+       25176.0,
+       25465.0,
+       25787.0,
+       25940.0,
+       26306.0,
+       26455.0,
+       26494.0,
+       26585.0
+      ]
+     },
+     {
+      "symbol": "^MDAXI",
+      "name": "MDAX",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 31511.050781,
+      "date": "2026-12-30",
+      "change_1d": 0.01,
+      "change_1w": 2.97,
+      "change_1m": 6.08,
+      "change_ytd": 2.92,
+      "change_1y": 2.92,
+      "from_high": -5.5,
+      "from_low": 13.9,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.0,
+      "spark": [
+       30543.0,
+       30112.0,
+       29507.0,
+       29990.0,
+       30104.0,
+       30020.0,
+       30050.0,
+       30216.0,
+       30657.0,
+       30513.0,
+       30392.0,
+       30651.0,
+       30086.0,
+       29876.0,
+       30288.0,
+       30495.0,
+       30425.0,
+       30799.0,
+       30472.0,
+       30855.0,
+       30743.0,
+       31178.0,
+       30892.0,
+       30642.0,
+       31073.0,
+       31034.0,
+       31075.0,
+       30858.0,
+       30700.0,
+       30528.0,
+       30147.0,
+       29879.0,
+       29505.0,
+       28740.0,
+       29296.0,
+       28792.0,
+       28595.0,
+       29264.0,
+       29706.0,
+       29677.0,
+       29994.0,
+       30312.0,
+       30436.0,
+       30545.0,
+       30394.0,
+       30132.0,
+       30622.0,
+       30320.0,
+       30330.0,
+       30226.0,
+       30073.0,
+       29779.0,
+       29932.0,
+       30217.0,
+       30604.0,
+       30832.0,
+       31219.0,
+       31319.0,
+       31508.0,
+       31511.0
+      ]
+     },
+     {
+      "symbol": "^STOXX50E",
+      "name": "Euro Stoxx 50",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 6300.810059,
+      "date": "2026-12-31",
+      "change_1d": -0.17,
+      "change_1w": 2.07,
+      "change_1m": 3.43,
+      "change_ytd": 8.71,
+      "change_1y": 8.71,
+      "from_high": -3.8,
+      "from_low": 14.5,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": 0.2,
+      "spark": [
+       6180.3,
+       6126.7,
+       6173.4,
+       6201.2,
+       6167.0,
+       6190.4,
+       6168.3,
+       6204.2,
+       6144.8,
+       6121.7,
+       6207.5,
+       6087.0,
+       6068.2,
+       6116.2,
+       6164.7,
+       6167.8,
+       6207.1,
+       6131.3,
+       6176.1,
+       6144.6,
+       6265.7,
+       6231.5,
+       6170.5,
+       6290.5,
+       6327.9,
+       6393.4,
+       6399.0,
+       6386.9,
+       6348.4,
+       6212.1,
+       6154.4,
+       6113.9,
+       5942.0,
+       6074.5,
+       6003.8,
+       5894.5,
+       6014.7,
+       6089.2,
+       6092.1,
+       6137.4,
+       6210.6,
+       6221.0,
+       6201.5,
+       6188.4,
+       6173.9,
+       6210.3,
+       6121.0,
+       6075.4,
+       6075.1,
+       6008.3,
+       5948.7,
+       6051.3,
+       6120.6,
+       6160.3,
+       6173.0,
+       6241.5,
+       6290.6,
+       6296.9,
+       6311.3,
+       6300.8
+      ]
+     },
+     {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 2,
+      "price": 7265.609863,
+      "date": "2026-12-31",
+      "change_1d": -0.9,
+      "change_1w": -1.53,
+      "change_1m": -1.87,
+      "change_ytd": null,
+      "change_1y": 5.94,
+      "from_high": -7.1,
+      "from_low": 14.5,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.6,
+      "spark": [
+       7801.8,
+       7765.4,
+       7811.5,
+       7807.2,
+       7805.5,
+       7718.9,
+       7744.1,
+       7659.4,
+       7690.7,
+       7712.6,
+       7757.2,
+       7663.4,
+       7623.7,
+       7676.8,
+       7722.6,
+       7744.0,
+       7720.4,
+       7580.1,
+       7541.4,
+       7568.9,
+       7688.6,
+       7353.7,
+       7376.9,
+       7549.9,
+       7520.9,
+       7619.4,
+       7592.4,
+       7561.7,
+       7416.6,
+       7340.5,
+       7323.6,
+       7175.8,
+       6910.4,
+       7237.2,
+       7201.1,
+       7182.8,
+       7297.5,
+       7344.7,
+       7404.2,
+       7401.3,
+       7406.0,
+       7297.1,
+       7222.5,
+       7257.1,
+       7258.1,
+       7046.6,
+       7066.2,
+       6984.6,
+       6893.5,
+       6974.1,
+       7196.6,
+       7301.3,
+       7349.2,
+       7318.1,
+       7378.4,
+       7430.9,
+       7419.0,
+       7393.4,
+       7331.4,
+       7265.6
+      ]
+     },
+     {
+      "symbol": "^NDX",
+      "name": "Nasdaq 100",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 27264.359375,
+      "date": "2026-12-31",
+      "change_1d": -1.06,
+      "change_1w": -2.16,
+      "change_1m": -0.94,
+      "change_ytd": null,
+      "change_1y": 8.17,
+      "from_high": -12.7,
+      "from_low": 18.8,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.5,
+      "spark": [
+       31160.0,
+       30726.0,
+       30883.0,
+       30665.0,
+       30569.0,
+       29951.0,
+       29936.0,
+       29188.0,
+       29529.0,
+       29490.0,
+       29823.0,
+       28959.0,
+       28958.0,
+       29273.0,
+       29651.0,
+       29813.0,
+       29403.0,
+       28385.0,
+       27990.0,
+       28180.0,
+       28437.0,
+       26630.0,
+       26990.0,
+       27908.0,
+       27741.0,
+       28374.0,
+       28289.0,
+       27944.0,
+       27197.0,
+       27002.0,
+       27116.0,
+       26517.0,
+       25029.0,
+       26746.0,
+       26214.0,
+       26047.0,
+       26726.0,
+       27065.0,
+       27524.0,
+       27368.0,
+       27611.0,
+       26895.0,
+       26454.0,
+       26691.0,
+       26852.0,
+       25980.0,
+       26313.0,
+       25952.0,
+       25728.0,
+       26253.0,
+       27406.0,
+       27827.0,
+       27898.0,
+       27528.0,
+       27865.0,
+       28004.0,
+       27925.0,
+       27756.0,
+       27555.0,
+       27264.0
+      ]
+     },
+     {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 61060.460938,
+      "date": "2026-12-30",
+      "change_1d": 0.5,
+      "change_1w": 1.44,
+      "change_1m": 1.17,
+      "change_ytd": 21.3,
+      "change_1y": 21.3,
+      "from_high": -15.6,
+      "from_low": 21.3,
+      "new_high": false,
+      "new_low": false,
+      "trend": "uneinheitlich",
+      "unusual": 0.3,
+      "spark": [
+       69947.0,
+       70684.0,
+       70036.0,
+       69042.0,
+       69031.0,
+       67778.0,
+       67744.0,
+       64426.0,
+       65324.0,
+       64917.0,
+       64075.0,
+       64621.0,
+       62908.0,
+       62693.0,
+       62190.0,
+       63268.0,
+       63954.0,
+       64659.0,
+       63290.0,
+       63082.0,
+       62189.0,
+       61078.0,
+       57435.0,
+       58776.0,
+       60460.0,
+       61249.0,
+       60819.0,
+       61142.0,
+       59662.0,
+       58860.0,
+       59024.0,
+       59444.0,
+       56437.0,
+       58645.0,
+       57012.0,
+       57499.0,
+       58711.0,
+       60071.0,
+       60356.0,
+       60633.0,
+       61610.0,
+       59945.0,
+       59623.0,
+       60012.0,
+       59355.0,
+       59814.0,
+       57565.0,
+       58684.0,
+       58198.0,
+       58033.0,
+       59766.0,
+       60482.0,
+       61439.0,
+       61014.0,
+       60197.0,
+       60615.0,
+       60245.0,
+       59947.0,
+       60756.0,
+       61060.0
+      ]
+     },
+     {
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "kind": "price",
+      "unit": "Pkt.",
+      "decimals": 0,
+      "price": 22773.480469,
+      "date": "2026-12-31",
+      "change_1d": 0.22,
+      "change_1w": 0.8,
+      "change_1m": -0.12,
+      "change_ytd": -11.15,
+      "change_1y": -11.15,
+      "from_high": -18.6,
+      "from_low": 4.1,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.2,
+      "spark": [
+       24130.0,
+       23786.0,
+       24211.0,
+       24271.0,
+       24345.0,
+       24314.0,
+       24063.0,
+       24187.0,
+       23868.0,
+       23652.0,
+       22935.0,
+       23093.0,
+       23212.0,
+       23041.0,
+       23095.0,
+       22959.0,
+       23294.0,
+       23393.0,
+       23526.0,
+       23920.0,
+       24797.0,
+       24482.0,
+       24449.0,
+       24557.0,
+       24316.0,
+       24009.0,
+       23638.0,
+       23754.0,
+       23508.0,
+       23295.0,
+       22842.0,
+       22411.0,
+       22384.0,
+       22220.0,
+       21966.0,
+       22227.0,
+       22695.0,
+       22902.0,
+       22801.0,
+       22663.0,
+       22537.0,
+       22273.0,
+       22352.0,
+       22553.0,
+       22443.0,
+       22424.0,
+       22227.0,
+       22332.0,
+       22126.0,
+       21957.0,
+       21873.0,
+       22007.0,
+       22215.0,
+       22231.0,
+       22593.0,
+       22697.0,
+       22384.0,
+       22496.0,
+       22724.0,
+       22773.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Devisen, Rohstoffe, Zinsen & Krypto",
+    "items": [
+     {
+      "symbol": "EURUSD=X",
+      "name": "Euro in US-Dollar",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 4,
+      "price": 1.059715,
+      "date": "2026-12-31",
+      "change_1d": -0.3,
+      "change_1w": -0.99,
+      "change_1m": -2.63,
+      "change_ytd": null,
+      "change_1y": -9.82,
+      "from_high": -11.8,
+      "from_low": 0.0,
+      "new_high": false,
+      "new_low": true,
+      "trend": "Abwärtstrend",
+      "unusual": 0.9,
+      "spark": [
+       1.1201,
+       1.1213,
+       1.1205,
+       1.116,
+       1.1204,
+       1.1195,
+       1.1213,
+       1.1225,
+       1.1216,
+       1.1227,
+       1.1235,
+       1.1221,
+       1.1218,
+       1.1174,
+       1.113,
+       1.1156,
+       1.1183,
+       1.1157,
+       1.1192,
+       1.1207,
+       1.1235,
+       1.1228,
+       1.1147,
+       1.1222,
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0822,
+       1.0871,
+       1.0866,
+       1.0892,
+       1.0762,
+       1.0785,
+       1.0743,
+       1.076,
+       1.0672,
+       1.0731,
+       1.0681,
+       1.0707,
+       1.0703,
+       1.0675,
+       1.0698,
+       1.0676,
+       1.0629,
+       1.0597
+      ]
+     },
+     {
+      "symbol": "GC=F",
+      "name": "Gold (Feinunze)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 3596.699951,
+      "date": "2026-12-31",
+      "change_1d": 1.79,
+      "change_1w": -0.61,
+      "change_1m": -0.85,
+      "change_ytd": null,
+      "change_1y": -16.93,
+      "from_high": -32.4,
+      "from_low": 2.3,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 1.1,
+      "spark": [
+       4140.7,
+       4157.0,
+       4216.3,
+       4190.6,
+       4177.3,
+       4107.9,
+       4170.1,
+       4181.1,
+       4160.1,
+       4142.6,
+       4150.0,
+       4060.4,
+       4007.9,
+       4038.4,
+       4074.6,
+       4051.6,
+       4031.4,
+       3898.9,
+       3969.6,
+       3940.4,
+       4073.0,
+       4113.5,
+       4074.9,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.9,
+       3685.5,
+       3515.4,
+       3651.4,
+       3561.9,
+       3535.8,
+       3639.6,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.9,
+       3783.3,
+       3784.8,
+       3797.1,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6,
+       3738.1,
+       3638.8,
+       3734.6,
+       3677.9,
+       3635.9,
+       3607.3,
+       3618.6,
+       3646.7,
+       3603.1,
+       3564.2,
+       3533.6,
+       3596.7
+      ]
+     },
+     {
+      "symbol": "BZ=F",
+      "name": "Brent-Öl (Barrel)",
+      "kind": "price",
+      "unit": "$",
+      "decimals": 2,
+      "price": 90.330002,
+      "date": "2026-12-31",
+      "change_1d": 3.79,
+      "change_1w": -0.35,
+      "change_1m": -4.71,
+      "change_ytd": null,
+      "change_1y": 48.69,
+      "from_high": -23.7,
+      "from_low": 50.7,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 1.3,
+      "spark": [
+       100.2,
+       104.28,
+       104.72,
+       106.65,
+       105.69,
+       106.06,
+       105.92,
+       109.86,
+       109.55,
+       108.79,
+       108.82,
+       113.17,
+       116.72,
+       115.81,
+       113.88,
+       115.32,
+       114.88,
+       117.64,
+       104.77,
+       103.6,
+       94.62,
+       98.29,
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18,
+       89.66,
+       90.02,
+       90.61,
+       93.9,
+       90.65,
+       90.8,
+       90.15,
+       89.37,
+       87.03,
+       90.33
+      ]
+     },
+     {
+      "symbol": "^TNX",
+      "name": "US-Anleihe 10 Jahre (Rendite)",
+      "kind": "yield",
+      "unit": "%",
+      "decimals": 2,
+      "price": 5.2,
+      "date": "2026-12-31",
+      "change_1d": 0.14,
+      "change_1w": 0.17,
+      "change_1m": 0.15,
+      "change_ytd": 1.04,
+      "change_1y": 1.04,
+      "from_high": -2.1,
+      "from_low": 31.2,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Aufwärtstrend",
+      "unusual": null,
+      "spark": [
+       5.277,
+       5.231,
+       5.244,
+       5.24,
+       5.217,
+       5.19,
+       5.089,
+       5.098,
+       5.136,
+       5.117,
+       5.146,
+       4.953,
+       4.988,
+       4.986,
+       4.993,
+       5.045,
+       4.989,
+       4.929,
+       4.894,
+       4.952,
+       4.894,
+       4.837,
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895,
+       4.971,
+       4.979,
+       5.01,
+       5.011,
+       5.028,
+       5.028,
+       5.036,
+       5.064,
+       5.056,
+       5.2
+      ]
+     },
+     {
+      "symbol": "BTC-EUR",
+      "name": "Bitcoin",
+      "kind": "price",
+      "unit": "€",
+      "decimals": 0,
+      "price": 44720.519531,
+      "date": "2027-01-02",
+      "change_1d": -0.31,
+      "change_1w": -2.52,
+      "change_1m": 1.29,
+      "change_ytd": -4.39,
+      "change_1y": -41.7,
+      "from_high": -41.8,
+      "from_low": 12.6,
+      "new_high": false,
+      "new_low": false,
+      "trend": "Abwärtstrend",
+      "unusual": 0.1,
+      "spark": [
+       71568.0,
+       67637.0,
+       67956.0,
+       67957.0,
+       66908.0,
+       67030.0,
+       66007.0,
+       66669.0,
+       64566.0,
+       61912.0,
+       58174.0,
+       59236.0,
+       58967.0,
+       59034.0,
+       57408.0,
+       56441.0,
+       53586.0,
+       54790.0,
+       55745.0,
+       56117.0,
+       54505.0,
+       55038.0,
+       55147.0,
+       54700.0,
+       54193.0,
+       54844.0,
+       54706.0,
+       54912.0,
+       54289.0,
+       48795.0,
+       41880.0,
+       39729.0,
+       42886.0,
+       43602.0,
+       43531.0,
+       46299.0,
+       43559.0,
+       43504.0,
+       44150.0,
+       44123.0,
+       42536.0,
+       41111.0,
+       41221.0,
+       41726.0,
+       42819.0,
+       44099.0,
+       43451.0,
+       42025.0,
+       44834.0,
+       44035.0,
+       45926.0,
+       46458.0,
+       46055.0,
+       46024.0,
+       45879.0,
+       45197.0,
+       47124.0,
+       46774.0,
+       44858.0,
+       44721.0
+      ]
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "symbol": "HAG.DE",
+    "name": "Hensoldt",
+    "unit": "€",
+    "decimals": 2,
+    "price": 98.779999,
+    "change_1d": 0.06,
+    "change_1w": 4.91,
+    "change_1m": 18.7,
+    "change_ytd": 34.58,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-30",
+    "sector": "Rüstung",
+    "score": 2.75,
+    "reasons": [
+     "+18,7 % in einem Monat",
+     "Neues Jahreshoch"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet (Google)",
+    "unit": "$",
+    "decimals": 2,
+    "price": 281.25,
+    "change_1d": -0.28,
+    "change_1w": -2.82,
+    "change_1m": -6.24,
+    "change_ytd": null,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Internet",
+    "score": 1.6,
+    "reasons": [
+     "In 1 Artikel von heute erwähnt"
+    ],
+    "mentions": 1,
+    "stories": [
+     {
+      "title": "Google Gemini: Diebstahl von KI-Code lässt das FBI einschreiten",
+      "url": "https://www.golem.de/news/google-gemini-diebstahl-von-ki-code-laesst-das-fbi-einschreiten-2701-216866.html"
+     }
+    ]
+   },
+   {
+    "symbol": "ALV.DE",
+    "name": "Allianz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 486.399994,
+    "change_1d": 0.19,
+    "change_1w": 4.09,
+    "change_1m": 4.96,
+    "change_ytd": 24.56,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-30",
+    "sector": "Versicherung",
+    "score": 1.5,
+    "reasons": [
+     "Neues Jahreshoch"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "MUV2.DE",
+    "name": "Munich Re",
+    "unit": "€",
+    "decimals": 2,
+    "price": 600.0,
+    "change_1d": 0.27,
+    "change_1w": 3.27,
+    "change_1m": 2.49,
+    "change_ytd": 6.72,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-30",
+    "sector": "Versicherung",
+    "score": 1.5,
+    "reasons": [
+     "Neues Jahreshoch"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "ENR.DE",
+    "name": "Siemens Energy",
+    "unit": "€",
+    "decimals": 2,
+    "price": 139.960007,
+    "change_1d": -0.27,
+    "change_1w": 4.48,
+    "change_1m": 17.44,
+    "change_ytd": 16.25,
+    "trend": "uneinheitlich",
+    "date": "2026-12-30",
+    "sector": "Energietechnik",
+    "score": 1.16,
+    "reasons": [
+     "+17,4 % in einem Monat"
+    ],
+    "mentions": 0,
+    "stories": []
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "unit": "$",
+    "decimals": 2,
+    "price": 210.539993,
+    "change_1d": -1.12,
+    "change_1w": 1.3,
+    "change_1m": 16.61,
+    "change_ytd": null,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Software",
+    "score": 1.11,
+    "reasons": [
+     "+16,6 % in einem Monat"
+    ],
+    "mentions": 0,
+    "stories": []
+   }
+  ],
+  "companies": [
+   {
+    "symbol": "AIR.PA",
+    "name": "Airbus",
+    "unit": "€",
+    "decimals": 2,
+    "price": 209.449997,
+    "change_1d": -0.05,
+    "change_1w": -0.43,
+    "change_1m": 9.99,
+    "change_ytd": 5.57,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Luftfahrt"
+   },
+   {
+    "symbol": "BABA",
+    "name": "Alibaba",
+    "unit": "$",
+    "decimals": 2,
+    "price": 82.190002,
+    "change_1d": 0.75,
+    "change_1w": -3.44,
+    "change_1m": -7.18,
+    "change_ytd": null,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "ALV.DE",
+    "name": "Allianz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 486.399994,
+    "change_1d": 0.19,
+    "change_1w": 4.09,
+    "change_1m": 4.96,
+    "change_ytd": 24.56,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-30",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet (Google)",
+    "unit": "$",
+    "decimals": 2,
+    "price": 281.25,
+    "change_1d": -0.28,
+    "change_1w": -2.82,
+    "change_1m": -6.24,
+    "change_ytd": null,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "AMZN",
+    "name": "Amazon",
+    "unit": "$",
+    "decimals": 2,
+    "price": 270.019989,
+    "change_1d": -0.67,
+    "change_1w": -1.18,
+    "change_1m": 2.87,
+    "change_ytd": null,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Handel & Cloud"
+   },
+   {
+    "symbol": "AAPL",
+    "name": "Apple",
+    "unit": "$",
+    "decimals": 2,
+    "price": 337.329987,
+    "change_1d": -0.78,
+    "change_1w": -1.49,
+    "change_1m": -3.95,
+    "change_ytd": null,
+    "trend": "uneinheitlich",
+    "date": "2026-12-31",
+    "sector": "Technik"
+   },
+   {
+    "symbol": "ASML.AS",
+    "name": "ASML",
+    "unit": "€",
+    "decimals": 2,
+    "price": 1290.199951,
+    "change_1d": -0.34,
+    "change_1w": 2.22,
+    "change_1m": 6.08,
+    "change_ytd": 40.03,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "BA.L",
+    "name": "BAE Systems",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 2175.0,
+    "change_1d": 0.46,
+    "change_1w": 1.83,
+    "change_1m": 12.99,
+    "change_ytd": 26.9,
+    "trend": "uneinheitlich",
+    "date": "2026-12-31",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "BAS.DE",
+    "name": "BASF",
+    "unit": "€",
+    "decimals": 2,
+    "price": 50.84,
+    "change_1d": 0.39,
+    "change_1w": 2.35,
+    "change_1m": 0.59,
+    "change_ytd": 14.43,
+    "trend": "uneinheitlich",
+    "date": "2026-12-30",
+    "sector": "Chemie"
+   },
+   {
+    "symbol": "BAYN.DE",
+    "name": "Bayer",
+    "unit": "€",
+    "decimals": 2,
+    "price": 55.740002,
+    "change_1d": 0.65,
+    "change_1w": 2.09,
+    "change_1m": 5.45,
+    "change_ytd": 50.61,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-30",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "BMW.DE",
+    "name": "BMW",
+    "unit": "€",
+    "decimals": 2,
+    "price": 62.740002,
+    "change_1d": 0.1,
+    "change_1w": 4.57,
+    "change_1m": 6.96,
+    "change_ytd": -32.64,
+    "trend": "uneinheitlich",
+    "date": "2026-12-30",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "unit": "$",
+    "decimals": 2,
+    "price": 386.850006,
+    "change_1d": -1.74,
+    "change_1w": -3.2,
+    "change_1m": 13.16,
+    "change_ytd": null,
+    "trend": "uneinheitlich",
+    "date": "2026-12-31",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "1211.HK",
+    "name": "BYD",
+    "unit": "HK$",
+    "decimals": 2,
+    "price": 59.849998,
+    "change_1d": 1.01,
+    "change_1w": 5.84,
+    "change_1m": -0.08,
+    "change_ytd": -37.07,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "DBK.DE",
+    "name": "Deutsche Bank",
+    "unit": "€",
+    "decimals": 2,
+    "price": 31.25,
+    "change_1d": 0.66,
+    "change_1w": 5.01,
+    "change_1m": 2.86,
+    "change_ytd": -5.62,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-30",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "DTE.DE",
+    "name": "Deutsche Telekom",
+    "unit": "€",
+    "decimals": 2,
+    "price": 29.370001,
+    "change_1d": 0.03,
+    "change_1w": 3.16,
+    "change_1m": 7.5,
+    "change_ytd": 6.18,
+    "trend": "uneinheitlich",
+    "date": "2026-12-30",
+    "sector": "Telekommunikation"
+   },
+   {
+    "symbol": "DHL.DE",
+    "name": "DHL Group",
+    "unit": "€",
+    "decimals": 2,
+    "price": 59.360001,
+    "change_1d": 0.64,
+    "change_1w": 4.1,
+    "change_1m": 3.23,
+    "change_ytd": 27.03,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-30",
+    "sector": "Logistik"
+   },
+   {
+    "symbol": "LLY",
+    "name": "Eli Lilly",
+    "unit": "$",
+    "decimals": 2,
+    "price": 1326.72998,
+    "change_1d": -0.93,
+    "change_1w": -0.19,
+    "change_1m": -3.65,
+    "change_ytd": null,
+    "trend": "uneinheitlich",
+    "date": "2026-12-31",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "HAG.DE",
+    "name": "Hensoldt",
+    "unit": "€",
+    "decimals": 2,
+    "price": 98.779999,
+    "change_1d": 0.06,
+    "change_1w": 4.91,
+    "change_1m": 18.7,
+    "change_ytd": 34.58,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-30",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "IFX.DE",
+    "name": "Infineon",
+    "unit": "€",
+    "decimals": 2,
+    "price": 49.435001,
+    "change_1d": 0.54,
+    "change_1w": -0.72,
+    "change_1m": 13.67,
+    "change_ytd": 31.02,
+    "trend": "uneinheitlich",
+    "date": "2026-12-30",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase",
+    "unit": "$",
+    "decimals": 2,
+    "price": 305.290009,
+    "change_1d": -0.95,
+    "change_1w": -1.2,
+    "change_1m": -5.81,
+    "change_ytd": null,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Banken"
+   },
+   {
+    "symbol": "LMT",
+    "name": "Lockheed Martin",
+    "unit": "$",
+    "decimals": 2,
+    "price": 628.869995,
+    "change_1d": -0.86,
+    "change_1w": 1.34,
+    "change_1m": 4.94,
+    "change_ytd": null,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "MBG.DE",
+    "name": "Mercedes-Benz",
+    "unit": "€",
+    "decimals": 2,
+    "price": 39.900002,
+    "change_1d": 0.47,
+    "change_1w": 4.89,
+    "change_1m": 2.44,
+    "change_ytd": -33.58,
+    "trend": "uneinheitlich",
+    "date": "2026-12-30",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "META",
+    "name": "Meta",
+    "unit": "$",
+    "decimals": 2,
+    "price": 703.130005,
+    "change_1d": -0.29,
+    "change_1w": -3.71,
+    "change_1m": 8.51,
+    "change_ytd": null,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Internet"
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft",
+    "unit": "$",
+    "decimals": 2,
+    "price": 457.309998,
+    "change_1d": -1.05,
+    "change_1w": -0.63,
+    "change_1m": -3.82,
+    "change_ytd": null,
+    "trend": "uneinheitlich",
+    "date": "2026-12-31",
+    "sector": "Software"
+   },
+   {
+    "symbol": "MUV2.DE",
+    "name": "Munich Re",
+    "unit": "€",
+    "decimals": 2,
+    "price": 600.0,
+    "change_1d": 0.27,
+    "change_1w": 3.27,
+    "change_1m": 2.49,
+    "change_ytd": 6.72,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-30",
+    "sector": "Versicherung"
+   },
+   {
+    "symbol": "NOVO-B.CO",
+    "name": "Novo Nordisk",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 283.200012,
+    "change_1d": 0.41,
+    "change_1w": 5.04,
+    "change_1m": 0.93,
+    "change_ytd": -12.93,
+    "trend": "uneinheitlich",
+    "date": "2026-12-30",
+    "sector": "Pharma"
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "unit": "$",
+    "decimals": 2,
+    "price": 134.850006,
+    "change_1d": -1.33,
+    "change_1w": -4.23,
+    "change_1m": -13.93,
+    "change_ytd": null,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "unit": "$",
+    "decimals": 2,
+    "price": 210.539993,
+    "change_1d": -1.12,
+    "change_1w": 1.3,
+    "change_1m": 16.61,
+    "change_ytd": null,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Software"
+   },
+   {
+    "symbol": "RHM.DE",
+    "name": "Rheinmetall",
+    "unit": "€",
+    "decimals": 2,
+    "price": 863.0,
+    "change_1d": 0.13,
+    "change_1w": 9.03,
+    "change_1m": 9.09,
+    "change_ytd": -44.71,
+    "trend": "uneinheitlich",
+    "date": "2026-12-30",
+    "sector": "Rüstung"
+   },
+   {
+    "symbol": "SAP.DE",
+    "name": "SAP",
+    "unit": "€",
+    "decimals": 2,
+    "price": 195.5,
+    "change_1d": 1.21,
+    "change_1w": 2.81,
+    "change_1m": -0.07,
+    "change_ytd": -6.17,
+    "trend": "uneinheitlich",
+    "date": "2026-12-30",
+    "sector": "Software"
+   },
+   {
+    "symbol": "SHEL.L",
+    "name": "Shell",
+    "unit": "GBp",
+    "decimals": 2,
+    "price": 3924.0,
+    "change_1d": 0.96,
+    "change_1w": 2.95,
+    "change_1m": 6.3,
+    "change_ytd": 43.21,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Öl & Gas"
+   },
+   {
+    "symbol": "SIE.DE",
+    "name": "Siemens",
+    "unit": "€",
+    "decimals": 2,
+    "price": 266.649994,
+    "change_1d": 0.79,
+    "change_1w": 3.37,
+    "change_1m": 5.56,
+    "change_ytd": 11.5,
+    "trend": "uneinheitlich",
+    "date": "2026-12-30",
+    "sector": "Industrie"
+   },
+   {
+    "symbol": "ENR.DE",
+    "name": "Siemens Energy",
+    "unit": "€",
+    "decimals": 2,
+    "price": 139.960007,
+    "change_1d": -0.27,
+    "change_1w": 4.48,
+    "change_1m": 17.44,
+    "change_ytd": 16.25,
+    "trend": "uneinheitlich",
+    "date": "2026-12-30",
+    "sector": "Energietechnik"
+   },
+   {
+    "symbol": "TSLA",
+    "name": "Tesla",
+    "unit": "$",
+    "decimals": 2,
+    "price": 389.98999,
+    "change_1d": 0.63,
+    "change_1w": -1.02,
+    "change_1m": -8.12,
+    "change_ytd": null,
+    "trend": "Aufwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Autos"
+   },
+   {
+    "symbol": "TSM",
+    "name": "TSMC",
+    "unit": "$",
+    "decimals": 2,
+    "price": 339.089996,
+    "change_1d": -0.67,
+    "change_1w": -3.08,
+    "change_1m": -10.37,
+    "change_ytd": null,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-31",
+    "sector": "Halbleiter"
+   },
+   {
+    "symbol": "VWS.CO",
+    "name": "Vestas",
+    "unit": "DKK",
+    "decimals": 2,
+    "price": 172.550003,
+    "change_1d": -0.46,
+    "change_1w": 5.25,
+    "change_1m": 1.23,
+    "change_ytd": -0.49,
+    "trend": "Abwärtstrend",
+    "date": "2026-12-30",
+    "sector": "Windkraft"
+   },
+   {
+    "symbol": "VOW3.DE",
+    "name": "Volkswagen",
+    "unit": "€",
+    "decimals": 2,
+    "price": 69.739998,
+    "change_1d": 0.23,
+    "change_1w": 3.63,
+    "change_1m": 1.66,
+    "change_ytd": -32.65,
+    "trend": "uneinheitlich",
+    "date": "2026-12-30",
+    "sector": "Autos"
+   }
+  ],
+  "trends": [
+   {
+    "id": "ruestung",
+    "label": "Rüstung & Verteidigung",
+    "mentions": 12,
+    "average": 6.4,
+    "direction": "mehr als üblich",
+    "basket_1w": 4.3,
+    "basket_1m": 11.4,
+    "members": [
+     {
+      "name": "Rheinmetall",
+      "change_1m": 9.09
+     },
+     {
+      "name": "Hensoldt",
+      "change_1m": 18.7
+     },
+     {
+      "name": "BAE Systems",
+      "change_1m": 12.99
+     },
+     {
+      "name": "Lockheed Martin",
+      "change_1m": 4.94
+     }
+    ],
+    "stories": [
+     {
+      "title": "Nach Angriffen: Teheran droht mit \"vernichtender Antwort\"",
+      "url": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull"
+     }
+    ]
+   },
+   {
+    "id": "handel",
+    "label": "Handel & Zölle",
+    "mentions": 2,
+    "average": 3.8,
+    "direction": "etwa wie üblich",
+    "basket_1w": 2.8,
+    "basket_1m": 1.5,
+    "members": [
+     {
+      "name": "Volkswagen",
+      "change_1m": 1.66
+     },
+     {
+      "name": "Mercedes-Benz",
+      "change_1m": 2.44
+     },
+     {
+      "name": "BMW",
+      "change_1m": 6.96
+     },
+     {
+      "name": "BASF",
+      "change_1m": 0.59
+     },
+     {
+      "name": "Apple",
+      "change_1m": -3.95
+     }
+    ],
+    "stories": [
+     {
+      "title": "Trump will Autozölle gegen Kanada deutlich erhöhen",
+      "url": "https://www.zdfheute.de/wirtschaft/trump-kanada-autos-zoll-2027-100.html"
+     }
+    ]
+   },
+   {
+    "id": "energiewende",
+    "label": "Energiewende & Klima",
+    "mentions": 0,
+    "average": 0.8,
+    "direction": "etwa wie üblich",
+    "basket_1w": 4.9,
+    "basket_1m": 9.3,
+    "members": [
+     {
+      "name": "Siemens Energy",
+      "change_1m": 17.44
+     },
+     {
+      "name": "Vestas",
+      "change_1m": 1.23
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "energie",
+    "label": "Öl",
+    "mentions": 2,
+    "average": null,
+    "direction": "",
+    "basket_1w": 1.3,
+    "basket_1m": 0.8,
+    "members": [
+     {
+      "name": "Shell",
+      "change_1m": 6.3
+     },
+     {
+      "name": "Brent-Öl (Barrel)",
+      "change_1m": -4.71
+     }
+    ],
+    "stories": []
+   },
+   {
+    "id": "ki",
+    "label": "Künstliche Intelligenz",
+    "mentions": 2,
+    "average": 12.6,
+    "direction": "weniger als üblich",
+    "basket_1w": -1.4,
+    "basket_1m": -0.7,
+    "members": [
+     {
+      "name": "Nvidia",
+      "change_1m": -13.93
+     },
+     {
+      "name": "Microsoft",
+      "change_1m": -3.82
+     },
+     {
+      "name": "Alphabet (Google)",
+      "change_1m": -6.24
+     },
+     {
+      "name": "Broadcom",
+      "change_1m": 13.16
+     },
+     {
+      "name": "TSMC",
+      "change_1m": -10.37
+     },
+     {
+      "name": "Palantir",
+      "change_1m": 16.61
+     },
+     {
+      "name": "SAP",
+      "change_1m": -0.07
+     }
+    ],
+    "stories": [
+     {
+      "title": "Google Gemini: Diebstahl von KI-Code lässt das FBI einschreiten",
+      "url": "https://www.golem.de/news/google-gemini-diebstahl-von-ki-code-laesst-das-fbi-einschreiten-2701-216866.html"
+     },
+     {
+      "title": "Mobilität: Bahn will mit KI das Durchsagechaos an Bahnhöfen beenden",
+      "url": "https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html"
+     }
+    ]
+   },
+   {
+    "id": "krypto",
+    "label": "Krypto",
+    "mentions": 1,
+    "average": 1.0,
+    "direction": "etwa wie üblich",
+    "basket_1w": -2.5,
+    "basket_1m": 1.3,
+    "members": [
+     {
+      "name": "Bitcoin",
+      "change_1m": 1.29
+     }
+    ],
+    "stories": []
+   }
+  ],
+  "failed": []
+ }
+}
